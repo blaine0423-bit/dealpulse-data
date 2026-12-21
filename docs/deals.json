@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-21T15:37:00+08:00",
+  "updatedAt": "2026-12-21T15:42:00+08:00",
   "dateStr": "2026-12-21",
-  "count": 51,
+  "count": 60,
   "deals": [
     {
       "id": "dp_20261221_9",
@@ -174,36 +174,36 @@
       "score": 96
     },
     {
-      "id": "dp_20261221_49",
+      "id": "dp_20261221_58",
       "brand": "星巴克",
       "domains": [
         "starbucks.com.tw"
       ],
       "category": "餐飲咖啡",
-      "badge": "買一送一",
+      "badge": "好友分享",
       "tone": "hot",
-      "title": "星巴克好友分享日！指定時段特選飲品買一送一",
-      "summary": "星巴克限時推出好友分享日活動，活動期間至全台門市購買兩杯容量/冰熱/口味皆一致的指定飲料，其中一杯由星巴克招待。",
+      "title": "星巴克指定品項好友分享日：全台門市買一送一",
+      "summary": "星巴克舉辦耶誕跨年限定好友分享日，活動當天購買兩杯容量、風味、冰熱皆一致的飲料，其中一杯由星巴克招待。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
           "name": "特選那堤",
-          "sub": "冰熱不拘，容量一致",
-          "price": "買一送一",
+          "sub": "大杯容量買一送一",
+          "price": "150元",
           "image": ""
         },
         {
           "name": "焦糖瑪奇朵",
-          "sub": "好友分享優惠",
-          "price": "買一送一",
+          "sub": "特大杯買一送一",
+          "price": "170元",
           "image": ""
         },
         {
-          "name": "美式咖啡",
-          "sub": "限時買一送一",
-          "price": "買一送一",
+          "name": "冷萃咖啡",
+          "sub": "大杯好友分享",
+          "price": "160元",
           "image": ""
         }
       ],
@@ -211,7 +211,7 @@
       "startDate": "2026-12-21",
       "endDate": "2026-12-23",
       "url": "https://www.starbucks.com.tw/",
-      "source": "星巴克咖啡同好會",
+      "source": "星巴克台灣官網",
       "score": 96
     },
     {
@@ -221,30 +221,30 @@
         "shopee.tw"
       ],
       "category": "電商網購",
-      "badge": "商城折價",
+      "badge": "免運狂購",
       "tone": "gold",
-      "title": "蝦皮商城12.25超級狂購日 搶先暖身",
-      "summary": "即日起上線商城85折、9折神券，消費滿額搭配國泰世華等指定信用卡享最高15%回饋。",
+      "title": "蝦皮購物 12.25商城狂購節超強大牌跨年免運券搶先領",
+      "summary": "即日起可領取25號商城專屬85折券，跨年購物免運吃到飽。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "蝦皮商城 85折券",
-          "sub": "低消2,000折抵300",
-          "price": "限時搶券",
-          "image": ""
-        },
-        {
-          "name": "蝦皮商城 9折券",
-          "sub": "低消1,000折抵100",
-          "price": "限量領取",
-          "image": ""
-        },
-        {
-          "name": "免運店家免運券",
+          "name": "蝦皮店到店免運券",
           "sub": "指定超商滿額免運",
-          "price": "0元起",
+          "price": "0元",
+          "image": ""
+        },
+        {
+          "name": "商城85折折價券",
+          "sub": "最高折抵2,000元",
+          "price": "限量搶領",
+          "image": ""
+        },
+        {
+          "name": "羅技 G 系列電競滑鼠",
+          "sub": "G304 炫彩輕量版",
+          "price": "899元",
           "image": ""
         }
       ],
@@ -264,62 +264,33 @@
       "category": "超商",
       "badge": "買一送一",
       "tone": "hot",
-      "title": "7-11 CITY CAFE 特大杯美式買一送一",
-      "summary": "歡慶冬至與耶誕佳節，7-ELEVEN推出CITY CAFE特大杯美式咖啡限時買一送一優惠，趕快囤貨！",
+      "title": "7-ELEVEN CITY CAFE 指定咖啡買一送一",
+      "summary": "歡慶冬至與年末，7-ELEVEN推出CITY CAFE特大杯美式、拿鐵等多款指定飲品同品項買一送一優惠。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
           "name": "CITY CAFE 特大杯美式",
-          "sub": "冰熱不限 / 同品項",
+          "sub": "冰熱不拘，同品項",
           "price": "買一送一",
           "image": ""
         },
         {
           "name": "CITY CAFE 特大杯拿鐵",
-          "sub": "冰熱不限 / 同品項",
-          "price": "第二杯半價",
-          "image": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-25",
-      "url": "https://www.7-11.com.tw/",
-      "source": "7-ELEVEN 官方活動公告",
-      "score": 95
-    },
-    {
-      "id": "dp_20261221_43",
-      "brand": "麥當勞",
-      "domains": [
-        "mcdonalds.com"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "買一送一",
-      "tone": "hot",
-      "title": "麥當勞APP全球版週一優惠券！指定品項買一送一與超值回饋",
-      "summary": "麥當勞APP本週推出多款超值優惠券，包含麥克鷄塊與指定飲品買一送一，立即打開APP領取。",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "6塊麥克鷄塊",
-          "sub": "使用麥當勞APP優惠券",
+          "sub": "冰熱不拘，同品項",
           "price": "買一送一",
           "image": ""
         },
         {
-          "name": "經典美式咖啡",
-          "sub": "冰熱任選，限時特惠",
+          "name": "CITY PEARL 黑糖珍珠撞奶",
+          "sub": "限量優惠，同品項",
           "price": "買一送一",
           "image": ""
         },
         {
-          "name": "金黃地瓜條",
-          "sub": "APP專屬優惠",
+          "name": "CITY TEA 現萃茶青梅冰茶",
+          "sub": "同品項優惠",
           "price": "買一送一",
           "image": ""
         }
@@ -327,8 +298,55 @@
       "codes": [],
       "startDate": "2026-12-21",
       "endDate": "2026-12-27",
-      "url": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/app.html",
-      "source": "官方APP公告",
+      "url": "https://www.7-11.com.tw/",
+      "source": "7-ELEVEN官方公告",
+      "score": 95
+    },
+    {
+      "id": "dp_20261221_51",
+      "brand": "麥當勞",
+      "domains": [
+        "mcdonalds.com"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "麥當勞APP每週優惠：指定品項買一送一與超值點數回饋",
+      "summary": "麥當勞官方APP推出最新每週優惠券，多款經典人氣點心與飲品享買一送一超值好康。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "經典大薯",
+          "sub": "同品項買一送一",
+          "price": "66元",
+          "image": ""
+        },
+        {
+          "name": "麥克鷄塊",
+          "sub": "4塊同品項買一送一",
+          "price": "49元",
+          "image": ""
+        },
+        {
+          "name": "金黃地瓜條",
+          "sub": "同品項買一送一",
+          "price": "68元",
+          "image": ""
+        },
+        {
+          "name": "中杯可口可樂",
+          "sub": "同品項買一送一",
+          "price": "38元",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.mcdonalds.com.tw/s/n5J2e",
+      "source": "麥當勞官方APP",
       "score": 95
     },
     {
@@ -502,87 +520,102 @@
     },
     {
       "id": "dp_20261221_39",
-      "brand": "7-ELEVEN",
+      "brand": "全家便利商店",
       "domains": [
-        "7-11.com.tw"
+        "family.com.tw"
       ],
       "category": "超商",
-      "badge": "集點換購",
-      "tone": "gold",
-      "title": "7-11冬季最新集點送：限量品牌聯名精品加價購",
-      "summary": "7-ELEVEN推出全新冬季集點活動，攜手知名品牌推出保溫杯、收納包等實用生活精品，滿額即可加價換購！",
+      "badge": "康康五",
+      "tone": "hot",
+      "title": "全家康康五週末買一送一優惠活動",
+      "summary": "全家便利商店週末康康五優惠開跑，多款人氣冰品、飲料與小吃限時同品項買一送一。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "不鏽鋼真空保溫杯",
-          "sub": "指定款式 / 限量發售",
-          "price": "集滿6點 + 399元",
+          "name": "Fami!ce 霜淇淋",
+          "sub": "不限口味，不定期優惠",
+          "price": "第2支10元",
           "image": ""
         },
         {
-          "name": "多功能大容量收納包",
-          "sub": "防潑水材質",
-          "price": "集滿6點 + 299元",
+          "name": "特濃美式咖啡",
+          "sub": "大杯，同品項",
+          "price": "買一送一",
           "image": ""
         },
         {
-          "name": "質感陶瓷泡茶杯組",
-          "sub": "附濾網與杯蓋",
-          "price": "集滿6點 + 499元",
+          "name": "Let's Café 特濃拿鐵",
+          "sub": "大杯，同品項",
+          "price": "買一送一",
+          "image": ""
+        },
+        {
+          "name": "UCC 咖啡職人深焙咖啡",
+          "sub": "指定瓶裝飲料",
+          "price": "買一送一",
+          "image": ""
+        },
+        {
+          "name": "WA!COOKIES 伯爵可可奶蓋雪糕",
+          "sub": "同品項",
+          "price": "買一送一",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
-      "endDate": "2027-01-10",
-      "url": "https://www.7-11.com.tw/",
-      "source": "7-ELEVEN 集點活動專區",
+      "endDate": "2026-12-27",
+      "url": "https://www.family.com.tw/",
+      "source": "全家便利商店官網",
       "score": 94
     },
     {
-      "id": "dp_20261221_44",
-      "brand": "肯德基",
+      "id": "dp_20261221_55",
+      "brand": "漢堡王",
       "domains": [
-        "kfc.com.tw"
+        "burgerking.com.tw"
       ],
       "category": "餐飲咖啡",
-      "badge": "限時特惠",
-      "tone": "gold",
-      "title": "肯德基冬至歡聚5碼優惠券！咔啦脆雞與蛋撻超值組合",
-      "summary": "肯德基推出冬季限定5碼優惠代碼，咔啦脆雞搭配原味蛋撻與百事可樂，享受超狂省錢折扣。",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "漢堡王歲末激省優惠券：經典華堡與點心買一送一",
+      "summary": "漢堡王祭出冬季最新優惠券，多款漢堡、點心與飲料通通享有買一送一超省優惠。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "咔啦脆雞x2+原味蛋撻x1+百事可樂",
-          "sub": "輸入優惠代碼 40567",
-          "price": "$135起",
+          "name": "小華堡",
+          "sub": "同品項買一送一",
+          "price": "105元",
           "image": ""
         },
         {
-          "name": "上校雞塊x4+香酥脆薯+可樂",
-          "sub": "輸入優惠代碼 40568",
-          "price": "$88起",
+          "name": "酥嫩雞塊",
+          "sub": "4塊同品項買一送一",
+          "price": "49元",
           "image": ""
         },
         {
-          "name": "原味蛋撻禮盒",
-          "sub": "6入裝優惠價",
-          "price": "$220",
+          "name": "大杯可樂",
+          "sub": "同品項買一送一",
+          "price": "45元",
+          "image": ""
+        },
+        {
+          "name": "辣薯球",
+          "sub": "中份同品項買一送一",
+          "price": "52元",
           "image": ""
         }
       ],
-      "codes": [
-        "40567",
-        "40568"
-      ],
+      "codes": [],
       "startDate": "2026-12-21",
-      "endDate": "2026-12-31",
-      "url": "https://www.kfc.com.tw/",
-      "source": "官方優惠專區",
+      "endDate": "2027-01-04",
+      "url": "https://www.burgerking.com.tw/",
+      "source": "漢堡王官方網站",
       "score": 94
     },
     {
@@ -990,77 +1023,36 @@
       "score": 93
     },
     {
-      "id": "dp_20261221_45",
-      "brand": "必勝客",
-      "domains": [
-        "pizzahut.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "買大送大",
-      "tone": "hot",
-      "title": "必勝客外帶大比薩買大送大！精選口味全面熱銷中",
-      "summary": "必勝客經典買大送大優惠持續進行中，多款熱門大比薩任選，滿足多人聚餐省錢需求。",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "外帶大比薩買大送大",
-          "sub": "指定口味任選",
-          "price": "依原價計算",
-          "image": ""
-        },
-        {
-          "name": "BBQ烤雞",
-          "sub": "加購優惠",
-          "price": "$99",
-          "image": ""
-        },
-        {
-          "name": "薯星星",
-          "sub": "加價購",
-          "price": "$59",
-          "image": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-31",
-      "url": "https://www.pizzahut.com.tw/",
-      "source": "官方網站公告",
-      "score": 93
-    },
-    {
       "id": "dp_20261221_28",
       "brand": "momo購物網",
       "domains": [
         "momoshop.com.tw"
       ],
       "category": "電商網購",
-      "badge": "登記送mo幣",
+      "badge": "年終狂歡",
       "tone": "hot",
-      "title": "momo年終歲末盛典 滿額登記送mo幣",
-      "summary": "活動期間下單指定品類，滿額登記最高回饋10%mo幣，刷指定信用卡再享額外加碼！",
+      "title": "momo購物網 1221年終盛典跨年暖身慶滿額登記送mo幣",
+      "summary": "全站消費滿額登記最高回饋10%mo幣，指定品類加碼送折價券。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "Dyson 跨年超值組",
-          "sub": "指定吸塵器加空氣清淨機",
-          "price": "年終特惠價",
+          "name": "Apple iPhone 16 Pro",
+          "sub": "256G 指定色限時優惠",
+          "price": "35,900元",
           "image": ""
         },
         {
-          "name": "iPhone 16 Pro",
-          "sub": "256G 限量現折",
-          "price": "官網價再折1200",
+          "name": "Dyson Supersonic 吹風機",
+          "sub": "HD15 專用收納架組",
+          "price": "12,999元",
           "image": ""
         },
         {
-          "name": "蘭蔻 超未來肌因賦活露",
-          "sub": "115ml 大容量組",
-          "price": "3,999元",
+          "name": "L'OREAL Paris 巴黎萊雅",
+          "sub": "青春露超值囤貨組",
+          "price": "1,199元",
           "image": ""
         }
       ],
@@ -1073,131 +1065,270 @@
     },
     {
       "id": "dp_20261221_37",
-      "brand": "全家便利商店",
+      "brand": "7-ELEVEN",
       "domains": [
-        "family.com.tw"
+        "7-11.com.tw"
       ],
       "category": "超商",
-      "badge": "康康五",
-      "tone": "hot",
-      "title": "全家康康五週末五六日精選夯品買一送一",
-      "summary": "全家便利商店週末康康五優惠開跑，多款指定人氣飲品、冰品與零食同品項買一送一，限時特惠。",
+      "badge": "集點換購",
+      "tone": "gold",
+      "title": "7-ELEVEN 冬季精品集點送活動",
+      "summary": "7-ELEVEN最新全店精品集點送登場，推出多款知名卡通與質感生活家電，會員指定消費滿額即可加價換購。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "Fami!ce 霜淇淋",
-          "sub": "不限口味 / 憑指定支付",
-          "price": "第二支10元",
+          "name": "限定款多功能微電腦調理鍋",
+          "sub": "集滿6點",
+          "price": "加價 899元",
           "image": ""
         },
         {
-          "name": "特濃美式咖啡",
-          "sub": "大杯 / 同品項",
-          "price": "買一送一",
+          "name": "無線美型吸塵器",
+          "sub": "集滿6點",
+          "price": "加價 1,299元",
           "image": ""
         },
         {
-          "name": "指定進口氣泡水",
-          "sub": "500ml / 同品項",
-          "price": "買一送一",
-          "image": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-21",
-      "url": "https://www.family.com.tw/",
-      "source": "全家便利商店官方公告",
-      "score": 92
-    },
-    {
-      "id": "dp_20261221_46",
-      "brand": "漢堡王",
-      "domains": [
-        "burgerkingimages.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "買一送一",
-      "tone": "hot",
-      "title": "漢堡王歲末激省優惠券！華堡與指定點心買一送一",
-      "summary": "漢堡王推出全新激省優惠券，多款人氣漢堡、大杯飲料及點心通通享有買一送一優惠。",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "小華堡",
-          "sub": "同品項買一送一",
-          "price": "$109",
+          "name": "限量大容量陶瓷保溫杯",
+          "sub": "集滿6點",
+          "price": "加價 399元",
           "image": ""
         },
         {
-          "name": "脆洋蔥牛肉堡",
-          "sub": "買一送一",
-          "price": "$125",
-          "image": ""
-        },
-        {
-          "name": "中杯可口可樂",
-          "sub": "買一送一",
-          "price": "$45",
-          "image": ""
-        },
-        {
-          "name": "四塊雞塊",
-          "sub": "買一送一",
-          "price": "$55",
+          "name": "折疊收納推車",
+          "sub": "集滿6點",
+          "price": "加價 699元",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
-      "endDate": "2027-01-04",
-      "url": "https://www.burgerking.com.tw/",
-      "source": "官方粉絲團公告",
+      "endDate": "2026-12-31",
+      "url": "https://www.7-11.com.tw/",
+      "source": "7-ELEVEN官方活動",
       "score": 92
     },
     {
-      "id": "dp_20261221_40",
-      "brand": "全家便利商店",
+      "id": "dp_20261221_43",
+      "brand": "好市多",
       "domains": [
-        "family.com.tw"
+        "costco.com.tw"
       ],
-      "category": "超商",
-      "badge": "隨買跨店",
-      "tone": "blue",
-      "title": "全家隨買跨店取年終感恩回饋寄杯買多送多",
-      "summary": "全家會員限定隨買跨店取推出年終感恩回饋，經典美式、拿鐵咖啡多組數優惠，最高享買大送大！",
+      "category": "超市量販",
+      "badge": "會員特惠",
+      "tone": "hot",
+      "title": "好市多線上購物精選年末折扣",
+      "summary": "精選多款人氣保健食品、進口家電與日常消耗品限時降價，會員專屬優惠。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "Let's Café 大杯美式",
-          "sub": "同品項 66杯專案",
-          "price": "特價 1,888元",
+          "name": "克蘭詩黃金雙激萃",
+          "sub": "50ml 兩入組",
+          "price": "特價 $5,899",
           "image": ""
         },
         {
-          "name": "Let's Café 大杯拿鐵",
-          "sub": "同品項 55杯專案",
-          "price": "特價 1,888元",
+          "name": "威猛先生排水管疏通膠",
+          "sub": "1000g x 3入",
+          "price": "特價 $329",
           "image": ""
         },
         {
-          "name": "私品茶 65元系列",
-          "sub": "任選 20杯專案",
-          "price": "特價 888元",
+          "name": "Kirkland Signature 三層抽取式衛生紙",
+          "sub": "120抽 x 72包",
+          "price": "特價 $969",
+          "image": ""
+        },
+        {
+          "name": "PHILIPS 奈米級空氣清淨機",
+          "sub": "適用 22-38坪",
+          "price": "特價 $15,999",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
       "endDate": "2026-12-27",
-      "url": "https://www.family.com.tw/",
-      "source": "全家 App 隨買跨店取",
+      "url": "https://www.costco.com.tw/",
+      "source": "好市多官方線上商城",
+      "score": 92
+    },
+    {
+      "id": "dp_20261221_53",
+      "brand": "肯德基",
+      "domains": [
+        "kfc.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "5碼優惠券",
+      "tone": "hot",
+      "title": "肯德基人氣激省5碼優惠券：咔啦脆雞與蛋撻組合特價",
+      "summary": "肯德基推出冬季超值5碼優惠套餐，咔啦脆雞、原味蛋撻搭配超殺折扣，美味不打折。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "咔啦脆雞x2+原味蛋撻x1+百事可樂",
+          "sub": "優惠代碼套餐",
+          "price": "155元",
+          "image": ""
+        },
+        {
+          "name": "上校雞塊x4+香酥脆薯+可樂",
+          "sub": "點心超值組",
+          "price": "89元",
+          "image": ""
+        },
+        {
+          "name": "原味蛋撻",
+          "sub": "6入禮盒裝",
+          "price": "239元",
+          "image": ""
+        }
+      ],
+      "codes": [
+        "40552"
+      ],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-31",
+      "url": "https://www.kfc.com.tw/",
+      "source": "肯德基官方網站",
+      "score": 92
+    },
+    {
+      "id": "dp_20261221_41",
+      "brand": "萊爾富",
+      "domains": [
+        "hilife.com.tw"
+      ],
+      "category": "超商",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "萊爾富 Hi Café 大杯美式拿鐵買一送一",
+      "summary": "萊爾富 Hi Café 推出指定咖啡限時買一送一優惠，溫暖陪伴消費者度過寒冬。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "Hi Café 大杯美式咖啡",
+          "sub": "冰熱不拘，同品項",
+          "price": "買一送一",
+          "image": ""
+        },
+        {
+          "name": "Hi Café 大杯拿鐵咖啡",
+          "sub": "冰熱不拘，同品項",
+          "price": "買一送一",
+          "image": ""
+        },
+        {
+          "name": "指定巧克力飲品",
+          "sub": "熱飲系列",
+          "price": "買一送一",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.hilife.com.tw/",
+      "source": "萊爾富官方公告",
+      "score": 91
+    },
+    {
+      "id": "dp_20261221_46",
+      "brand": "LOPIA 樂比亞",
+      "domains": [
+        "lopia.jp"
+      ],
+      "category": "超市量販",
+      "badge": "肉之日特惠",
+      "tone": "hot",
+      "title": "LOPIA 樂比亞精選和牛與壽司特賣",
+      "summary": "日本直營肉品專賣，嚴選黑毛和牛與人氣現做手作壽司優惠。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "日本黑毛和牛燒肉片",
+          "sub": "200g 產地直送",
+          "price": "特價 $599",
+          "image": ""
+        },
+        {
+          "name": "現做鮭魚干貝豪華壽司拼盤",
+          "sub": "10貫裝",
+          "price": "特價 $380",
+          "image": ""
+        },
+        {
+          "name": "LOPIA 自製手工拿坡里披薩",
+          "sub": "9吋現烤",
+          "price": "特價 $199",
+          "image": ""
+        },
+        {
+          "name": "日本進口草莓",
+          "sub": "一パック 250g",
+          "price": "特價 $450",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.lopia.jp/",
+      "source": "LOPIA 台灣各分店公告",
+      "score": 91
+    },
+    {
+      "id": "dp_20261221_54",
+      "brand": "必勝客",
+      "domains": [
+        "pizzahut.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買大送大",
+      "tone": "gold",
+      "title": "必勝客經典比薩優惠：指定大比薩買大送大再折百",
+      "summary": "必勝客推出年終歡聚優惠，外帶或外送指定口味大比薩享買大送大，滿足多人聚會。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "超級總匯大比薩",
+          "sub": "買大送大優惠組",
+          "price": "720元",
+          "image": ""
+        },
+        {
+          "name": "夏威夷大比薩",
+          "sub": "經典口味買大送大",
+          "price": "630元",
+          "image": ""
+        },
+        {
+          "name": "鐵板牛柳大比薩",
+          "sub": "濃郁肉香雙拼組合",
+          "price": "790元",
+          "image": ""
+        }
+      ],
+      "codes": [
+        "12345"
+      ],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-31",
+      "url": "https://www.pizzahut.com.tw/",
+      "source": "必勝客官方網站",
       "score": 91
     },
     {
@@ -1209,188 +1340,302 @@
       "category": "電商網購",
       "badge": "年終特惠",
       "tone": "hot",
-      "title": "PChome 24h 聖誕跨年慶 3折起",
-      "summary": "全站指定家電、筆電下殺3折起，消費滿萬元登記抽萬元P幣，聯名卡友最高享6%回饋。",
+      "title": "PChome 24h 3C家電年終封關特賣指定品最高折5000",
+      "summary": "筆電、相機、生活家電聯合促銷，刷指定信用卡再享刷卡金回饋。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "ASUS 14吋輕薄筆電",
-          "sub": "i5/16G/512G SSD",
-          "price": "19,999元",
+          "name": "ASUS TUF Gaming 筆電",
+          "sub": "15.6吋 RTX4060電競筆電",
+          "price": "31,999元",
           "image": ""
         },
         {
-          "name": "Philips 奈米級空氣清淨機",
-          "sub": "適用14-16坪",
-          "price": "7,999元",
+          "name": "Philips 飛利浦 4K智慧顯示器",
+          "sub": "65吋 聯網液晶電視",
+          "price": "16,900元",
           "image": ""
         },
         {
-          "name": "Sony WH-1000XM5",
-          "sub": "無線藍牙降噪耳機",
-          "price": "9,900元",
+          "name": "SAMSUNG Galaxy Tab S9",
+          "sub": "11吋 旗艦平板電腦",
+          "price": "21,900元",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
-      "endDate": "2026-12-28",
+      "endDate": "2026-12-27",
       "url": "https://24h.pchome.com.tw",
-      "source": "PChome 24h官方活動",
+      "source": "PChome 24h購物網",
       "score": 90
     },
     {
       "id": "dp_20261221_38",
-      "brand": "萊爾富",
-      "domains": [
-        "hilife.com.tw"
-      ],
-      "category": "超商",
-      "badge": "咖啡優惠",
-      "tone": "gold",
-      "title": "萊爾富 Hi Café 大杯美式/拿鐵買一送一",
-      "summary": "萊爾富 Hi Café 推出冬季暖心咖啡優惠，大杯美式與拿鐵同品項限時買一送一，趕快來一杯！",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "Hi Café 大杯美式咖啡",
-          "sub": "冰熱不限 / 同品項",
-          "price": "買一送一",
-          "image": ""
-        },
-        {
-          "name": "Hi Café 大杯拿鐵咖啡",
-          "sub": "冰熱不限 / 同品項",
-          "price": "買一送一",
-          "image": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-27",
-      "url": "https://www.hilife.com.tw/",
-      "source": "萊爾富官方公告",
-      "score": 90
-    },
-    {
-      "id": "dp_20261221_47",
-      "brand": "達美樂",
-      "domains": [
-        "dominos.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "超值特惠",
-      "tone": "gold",
-      "title": "達美樂外帶大比薩極省優惠！指定口味超甜特價",
-      "summary": "達美樂推出歲末外帶大比薩限時優惠，多種人氣口味通通享有超低折扣。",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "外帶大比薩",
-          "sub": "指定口味限時特惠",
-          "price": "$399起",
-          "image": ""
-        },
-        {
-          "name": "香烤雞條",
-          "sub": "加購價",
-          "price": "$99",
-          "image": ""
-        },
-        {
-          "name": "烤滋滋可可酥卷",
-          "sub": "甜點加購",
-          "price": "$79",
-          "image": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-27",
-      "url": "https://www.dominos.com.tw/",
-      "source": "官方網站",
-      "score": 90
-    },
-    {
-      "id": "dp_20261221_41",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
       ],
       "category": "超商",
-      "badge": "行動隨時取",
+      "badge": "寄杯優惠",
       "tone": "hot",
-      "title": "7-11 OPENPOINT 行動隨時取冬至吃湯圓優惠",
-      "summary": "迎接冬至佳節，7-ELEVEN行動隨時取推出指定甜品與熱飲組合優惠，溫暖過冬省荷包。",
+      "title": "OPENPOINT 行動隨時取超值寄杯優惠",
+      "summary": "OPENPOINT行動隨時取祭出歲末寄杯專屬優惠，多款人氣咖啡與茶飲組合超值下殺，買多省更多。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "御料小館指定甜湯",
-          "sub": "紅豆湯圓 / 桂圓糯米粥任選",
-          "price": "4入特價 138元",
+          "name": "CITY CAFE 濃萃美式",
+          "sub": "同品項 10杯組合",
+          "price": "特價 380元",
           "image": ""
         },
         {
-          "name": "CITY PEARL 黑糖珍珠撞奶",
-          "sub": "大杯 / 不限冰熱",
-          "price": "6杯特價 300元",
+          "name": "CITY CAFE 濃萃拿鐵",
+          "sub": "同品項 10杯組合",
+          "price": "特價 480元",
+          "image": ""
+        },
+        {
+          "name": "CITY PRIMA 精品美式",
+          "sub": "同品項 6杯組合",
+          "price": "特價 360元",
+          "image": ""
+        },
+        {
+          "name": "CITY TEA 珍珠奶茶",
+          "sub": "同品項 6杯組合",
+          "price": "特價 240元",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
-      "endDate": "2026-12-26",
+      "endDate": "2026-12-27",
       "url": "https://www.7-11.com.tw/",
-      "source": "7-ELEVEN OPENPOINT App",
-      "score": 89
+      "source": "OPENPOINT App",
+      "score": 90
     },
     {
-      "id": "dp_20261221_48",
-      "brand": "摩斯漢堡",
+      "id": "dp_20261221_44",
+      "brand": "家樂福",
       "domains": [
-        "mos.com.tw"
+        "carrefour.com.tw"
       ],
-      "category": "餐飲咖啡",
-      "badge": "會員特惠",
+      "category": "超市量販",
+      "badge": "買一送一",
       "tone": "gold",
-      "title": "摩斯漢堡冬季暖心早餐組！黃金蝦堡與咖啡超值組合",
-      "summary": "摩斯漢堡推出 MOS Café 與早餐系列優惠，會員專屬價享受美味早晨。",
+      "title": "家樂福量販店冬至與聖誕特賣",
+      "summary": "火鍋料、湯圓指定品項買一送一，量販店同步推出滿額贈折價券。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "黃金蝦堡 + アイス咖啡",
-          "sub": "MOS Café 早餐組合",
-          "price": "$99",
+          "name": "桂冠芝麻湯圓",
+          "sub": "200g",
+          "price": "第二件 58 折",
           "image": ""
         },
         {
-          "name": "元氣牛肉蛋堡 + 紅茶",
-          "sub": "指定早餐優惠",
-          "price": "$85",
+          "name": "義美綜合火鍋餃",
+          "sub": "120g",
+          "price": "任選買一送一",
           "image": ""
         },
         {
-          "name": "大成雞塊",
-          "sub": "5塊裝加購價",
-          "price": "$49",
+          "name": "日本青森蜜富士蘋果",
+          "sub": "單顆",
+          "price": "特價 $49",
+          "image": ""
+        },
+        {
+          "name": "五月花特級抽取式衛生紙",
+          "sub": "100抽x12包x6袋",
+          "price": "特價 $799",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.carrefour.com.tw/",
+      "source": "家樂福官網DM",
+      "score": 90
+    },
+    {
+      "id": "dp_20261221_52",
+      "brand": "麥當勞",
+      "domains": [
+        "mcdonalds.com"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "歡樂送優惠",
+      "tone": "gold",
+      "title": "麥當勞歡樂送網路訂餐限定：深夜食堂與指定餐點優惠",
+      "summary": "使用麥當勞歡樂送網路訂餐，輸入指定優惠碼即享特定人氣點心或飲品加碼優惠。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "經典那堤",
+          "sub": "冰熱任選買一送一",
+          "price": "75元",
+          "image": ""
+        },
+        {
+          "name": "薯餅",
+          "sub": "單點買一送一",
+          "price": "39元",
+          "image": ""
+        },
+        {
+          "name": "麥脆鷄腿",
+          "sub": "2塊組加碼優惠",
+          "price": "129元",
+          "image": ""
+        }
+      ],
+      "codes": [
+        "1221B"
+      ],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-31",
+      "url": "https://www.mcdonalds.com.tw/",
+      "source": "麥當勞歡樂送",
+      "score": 90
+    },
+    {
+      "id": "dp_20261221_40",
+      "brand": "全家便利商店",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "跨店取特惠",
+      "tone": "gold",
+      "title": "全家隨買跨店取咖啡年末特惠專案",
+      "summary": "全家隨買跨店取推出年末感恩回饋，多組數咖啡優惠組合，囤貨過冬最划算。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "Let's Café 大杯美式",
+          "sub": "30杯組合包",
+          "price": "特價 888元",
+          "image": ""
+        },
+        {
+          "name": "Let's Café 大杯拿鐵",
+          "sub": "22杯組合包",
+          "price": "特價 888元",
+          "image": ""
+        },
+        {
+          "name": "私品茶 65元系列",
+          "sub": "任選 10杯組合",
+          "price": "特價 499元",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.family.com.tw/",
+      "source": "全家會員App",
+      "score": 89
+    },
+    {
+      "id": "dp_20261221_47",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "年終特惠",
+      "tone": "gold",
+      "title": "好市多賣場精選烘焙與生鮮特價",
+      "summary": "年末派對必備大份量烤雞、起司蛋糕與進口海鮮同步折扣。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "好市多經典烤雞",
+          "sub": "整隻現烤",
+          "price": "特價 $189",
+          "image": ""
+        },
+        {
+          "name": "冷凍生食級干貝",
+          "sub": "1kg 箱裝",
+          "price": "特價 $1,499",
+          "image": ""
+        },
+        {
+          "name": "綜合莓果乳酪蛋糕",
+          "sub": "10吋",
+          "price": "特價 $499",
+          "image": ""
+        },
+        {
+          "name": "科克蘭冷凍大蝦仁",
+          "sub": "908g",
+          "price": "特價 $649",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.costco.com.tw/",
+      "source": "好市多賣場現場DM",
+      "score": 89
+    },
+    {
+      "id": "dp_20261221_59",
+      "brand": "路易莎咖啡",
+      "domains": [
+        "louisacoffee.co"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "咖啡優惠",
+      "tone": "blue",
+      "title": "路易莎咖啡黑卡會員專屬：全系列手沖咖啡超值回饋",
+      "summary": "路易莎咖啡針對黑卡會員祭出專屬優惠，指定時段飲品與輕食組合享專屬折扣。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "莊園級手沖咖啡",
+          "sub": "黑卡會員專屬價",
+          "price": "85折",
+          "image": ""
+        },
+        {
+          "name": "小農經典拿鐵",
+          "sub": "第二杯半價優惠",
+          "price": "65元起",
+          "image": ""
+        },
+        {
+          "name": "全麥三明治",
+          "sub": "搭配指定咖啡折15元",
+          "price": "110元起",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
       "endDate": "2026-12-31",
-      "url": "https://www.mos.com.tw/",
-      "source": "官方最新消息",
+      "url": "https://www.louisacoffee.co/",
+      "source": "路易莎咖啡官網",
       "score": 89
     },
     {
@@ -1850,82 +2095,176 @@
       "id": "dp_20261221_31",
       "brand": "酷澎 Coupang",
       "domains": [
-        "tw.coupang.com"
+        "coupang.tw"
       ],
       "category": "電商網購",
       "badge": "火箭速配",
       "tone": "blue",
-      "title": "酷澎火箭速配 歲末民生好物特惠",
-      "summary": "精選進口零食、母嬰用品及日用消耗品特價優惠，火箭速配隔日到貨免運費。",
+      "title": "酷澎 Coupang 火箭速配跨年日用備貨日百大進口品下殺",
+      "summary": "韓國直送零食、母嬰用品與美妝日用現折優惠，隔日快速到貨。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "韓國三養火辣雞肉麵",
-          "sub": "5包入/袋",
-          "price": "139元",
+          "name": "韓國 Market O リアルブラウニー",
+          "sub": "布朗尼蛋糕 20入裝",
+          "price": "299元",
           "image": ""
         },
         {
-          "name": "貝恩 嬰兒保養柔濕巾",
-          "sub": "80抽x24包箱購",
-          "price": "699元",
+          "name": "Uny 妙而舒 頂級舒爽紙尿褲",
+          "sub": "大箱量販組",
+          "price": "1,299元",
           "image": ""
         },
         {
-          "name": "滿意寶寶 輕巧褲",
-          "sub": "L/XL號 箱購",
-          "price": "特價優惠",
+          "name": "Mediheal 美迪惠爾",
+          "sub": "高效保濕導入面膜 10片入",
+          "price": "299元",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
       "endDate": "2026-12-27",
-      "url": "https://tw.coupang.com",
-      "source": "酷澎官方網站",
+      "url": "https://www.coupang.tw",
+      "source": "Coupang 酷澎官方",
       "score": 88
     },
     {
-      "id": "dp_20261221_50",
-      "brand": "路易莎咖啡",
+      "id": "dp_20261221_45",
+      "brand": "大潤發",
       "domains": [
-        "louisacoffee.co"
+        "rt-mart.com.tw"
       ],
-      "category": "餐飲咖啡",
-      "badge": "咖啡優惠",
+      "category": "超市量販",
+      "badge": "滿額現折",
       "tone": "blue",
-      "title": "路易莎黑卡會員獨享！全系列手沖咖啡與餐點優惠",
-      "summary": "路易莎黑卡會員獨享好康，全系列手沖咖啡與輕食享有專屬折扣，開啟美好的咖啡時光。",
+      "title": "大潤發跨年採購節強檔優惠",
+      "summary": "生鮮肉品、派對零食限時特惠，指定生鮮滿千送百。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "精選手沖咖啡",
-          "sub": "黑卡會員專屬價",
-          "price": "8折起",
+          "name": "美國牛排火鍋肉片組",
+          "sub": "500g",
+          "price": "特價 $299",
           "image": ""
         },
         {
-          "name": "輕食三明治",
-          "sub": "搭配指定飲品折",
-          "price": "$15",
+          "name": "樂事洋芋片大包裝",
+          "sub": "280g",
+          "price": "特價 $129",
           "image": ""
         },
         {
-          "name": "莊園級拿鐵",
-          "sub": "會員第二杯半價",
-          "price": "第二杯5折",
+          "name": "比利時進口巧克力禮盒",
+          "sub": "400g",
+          "price": "特價 $399",
+          "image": ""
+        },
+        {
+          "name": "朝日生啤酒",
+          "sub": "500ml x 6入",
+          "price": "特價 $269",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
-      "endDate": "2026-12-31",
-      "url": "https://www.louisacoffee.co/",
-      "source": "官方黑卡專區",
+      "endDate": "2026-12-27",
+      "url": "https://www.rt-mart.com.tw/",
+      "source": "大潤發官方活動",
+      "score": 88
+    },
+    {
+      "id": "dp_20261221_50",
+      "brand": "LOPIA 樂比亞",
+      "domains": [
+        "lopia.jp"
+      ],
+      "category": "超市量販",
+      "badge": "期間限定",
+      "tone": "gold",
+      "title": "LOPIA 樂比亞日本直輸零食菓子祭",
+      "summary": "多款日本超人氣零食、年節伴手禮盒同步上架，限時折扣優惠。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "北海道白色戀人巧克力",
+          "sub": "18枚入",
+          "price": "特價 $399",
+          "image": ""
+        },
+        {
+          "name": "日本 Calbee 鮮蝦條大包裝",
+          "sub": "90g",
+          "price": "特價 $89",
+          "image": ""
+        },
+        {
+          "name": "日本三立源氏派蝴蝶酥",
+          "sub": "28枚入",
+          "price": "特價 $159",
+          "image": ""
+        },
+        {
+          "name": "UHA 味覺糖果汁軟糖",
+          "sub": "綜合水果風味",
+          "price": "任選兩件 $99",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.lopia.jp/",
+      "source": "LOPIA 台灣各分店",
+      "score": 88
+    },
+    {
+      "id": "dp_20261221_56",
+      "brand": "達美樂",
+      "domains": [
+        "dominos.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "外帶特惠",
+      "tone": "gold",
+      "title": "達美樂大比薩超值特惠：指定口味外帶驚喜價",
+      "summary": "達美樂推出歲末限定外帶大比薩超低優惠，多種人氣口味自由挑選，省錢聚餐首選。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "夏威夷大比薩",
+          "sub": "外帶專屬特惠價",
+          "price": "399元",
+          "image": ""
+        },
+        {
+          "name": "皇家爐烤牛肉大比薩",
+          "sub": "外帶限定特價",
+          "price": "499元",
+          "image": ""
+        },
+        {
+          "name": "香烤雞條",
+          "sub": "加購特惠品項",
+          "price": "99元",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "url": "https://www.dominos.com.tw/",
+      "source": "達美樂官網",
       "score": 88
     },
     {
@@ -1978,29 +2317,35 @@
     },
     {
       "id": "dp_20261221_34",
-      "brand": "Yahoo奇摩購物中心",
+      "brand": "Yahoo購物中心",
       "domains": [
         "buy.yahoo.com.tw"
       ],
       "category": "電商網購",
-      "badge": "超贈點回饋",
+      "badge": "超值特惠",
       "tone": "hot",
-      "title": "Yahoo購物中心 跨年狂歡購 刷卡最高回饋10%",
-      "summary": "集結流行服飾、精品包款與3C家電，刷指定銀行信用卡最高享10%超贈點回饋。",
+      "title": "Yahoo購物中心 品牌旗艦聯合特賣刷卡最高回饋20%",
+      "summary": "精品服飾、流行鞋靴、美妝香水年末出清，滿額享銀行刷卡金回饋。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
           "name": "COACH 經典托特包",
-          "sub": "多款任選",
+          "sub": "多款色系限時特賣",
           "price": "4,999元",
           "image": ""
         },
         {
-          "name": "Apple iPad 10.9吋",
-          "sub": "64G Wi-Fi版",
-          "price": "13,900元",
+          "name": "NIKE 運動休閒鞋",
+          "sub": "Air Force 1 系列",
+          "price": "2,499元",
+          "image": ""
+        },
+        {
+          "name": "Estee Lauder 雅詩蘭黛",
+          "sub": "小棕瓶特惠組",
+          "price": "2,999元",
           "image": ""
         }
       ],
@@ -2008,7 +2353,136 @@
       "startDate": "2026-12-21",
       "endDate": "2026-12-27",
       "url": "https://buy.yahoo.com.tw",
-      "source": "Yahoo奇摩購物中心",
+      "source": "Yahoo購物中心",
+      "score": 87
+    },
+    {
+      "id": "dp_20261221_42",
+      "brand": "OK mart",
+      "domains": [
+        "okmart.com.tw"
+      ],
+      "category": "超商",
+      "badge": "咖啡優惠",
+      "tone": "blue",
+      "title": "OKCAFE 專屬指定咖啡超值特價",
+      "summary": "OK mart 推出 OKCAFE 莊園級咖啡系列優惠，指定規格享超值折扣。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "莊園級大杯美式",
+          "sub": "冰熱不拘",
+          "price": "特價 29元",
+          "image": ""
+        },
+        {
+          "name": "莊園級大杯拿鐵",
+          "sub": "冰熱不拘",
+          "price": "特價 39元",
+          "image": ""
+        },
+        {
+          "name": "OKCAFE 聯名暖心可可",
+          "sub": "單杯特價",
+          "price": "特價 45元",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.okmart.com.tw/",
+      "source": "OK mart官方資訊",
+      "score": 87
+    },
+    {
+      "id": "dp_20261221_48",
+      "brand": "家樂福",
+      "domains": [
+        "carrefour.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "集點換購",
+      "tone": "blue",
+      "title": "家樂福冬季小家電集點換購活動",
+      "summary": "會員獨享冬季暖心家電集點，指定品牌保暖毯與電暖器超低價加購。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "象印不鏽鋼保溫杯",
+          "sub": "480ml",
+          "price": "集點加價 $599",
+          "image": ""
+        },
+        {
+          "name": "陶瓷式瞬熱電暖器",
+          "sub": "直立式",
+          "price": "特價 $1,280",
+          "image": ""
+        },
+        {
+          "name": "雙人發熱保暖毯",
+          "sub": "180x200cm",
+          "price": "特價 $899",
+          "image": ""
+        },
+        {
+          "name": "日系美型快煮壺",
+          "sub": "1.2L",
+          "price": "特價 $699",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.carrefour.com.tw/",
+      "source": "家樂福會員中心",
+      "score": 87
+    },
+    {
+      "id": "dp_20261221_57",
+      "brand": "摩斯漢堡",
+      "domains": [
+        "mos.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "會員特惠",
+      "tone": "blue",
+      "title": "摩斯漢堡冬季溫暖早餐：經典蛋堡搭配咖啡超值組",
+      "summary": "摩斯漢堡推出暖心早餐優惠組合，嚴選黃金地瓜薯與摩斯咖啡，開啟活力早晨。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "元氣牛肉蛋堡",
+          "sub": "搭配冰紅茶(大)",
+          "price": "75元",
+          "image": ""
+        },
+        {
+          "name": "蕃茄豬排堡",
+          "sub": "搭配摩斯咖啡(中)",
+          "price": "85元",
+          "image": ""
+        },
+        {
+          "name": "黃金地瓜薯",
+          "sub": "S號暖心加購",
+          "price": "45元",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-31",
+      "url": "https://www.mos.com.tw/",
+      "source": "摩斯漢堡官網",
       "score": 87
     },
     {
@@ -2156,38 +2630,91 @@
       "score": 86
     },
     {
-      "id": "dp_20261221_42",
-      "brand": "萊爾富",
+      "id": "dp_20261221_33",
+      "brand": "東森購物網",
       "domains": [
-        "hilife.com.tw"
+        "etmall.com.tw"
       ],
-      "category": "超商",
-      "badge": "會員特惠",
-      "tone": "blue",
-      "title": "萊爾富 Hi-Life VIP 會員日指定商品超值特價",
-      "summary": "萊爾富會員專屬優惠，多款指定人氣御飯糰、麵包與茶飲搭配指定飲品享組合驚喜價。",
+      "category": "電商網購",
+      "badge": "年終狂歡",
+      "tone": "gold",
+      "title": "東森購物網 1221跨年倒數保健年菜早鳥預購大放送",
+      "summary": "嚴選年菜及養生保健禮盒早鳥優惠，下單登記抽金幣與東森幣。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "指定鮮食御飯糰",
-          "sub": "搭配指定 35元(含)以上飲料",
-          "price": "合購價 49元起",
+          "name": "老協珍 人蔘精禮盒",
+          "sub": "10入裝 養氣滋補組",
+          "price": "1,180元",
           "image": ""
         },
         {
-          "name": "光泉指定鮮乳",
-          "sub": "946ml 瓶裝",
-          "price": "單瓶特價 92元",
+          "name": "華膳中秋/年菜御膳組",
+          "sub": "頂級佛跳牆含豐富配料",
+          "price": "1,688元",
+          "image": ""
+        },
+        {
+          "name": "白蘭氏 鷄精禮盒",
+          "sub": "70g x 12瓶入",
+          "price": "999元",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
       "endDate": "2026-12-27",
-      "url": "https://www.hilife.com.tw/",
-      "source": "萊爾富會員活動",
+      "url": "https://www.etmall.com.tw",
+      "source": "東森購物網",
+      "score": 86
+    },
+    {
+      "id": "dp_20261221_49",
+      "brand": "大潤發",
+      "domains": [
+        "rt-mart.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "大潤發日用清潔與洗沐買一送一",
+      "summary": "精選多款熱銷洗髮精、洗衣精、牙膏等日常消耗品推出同品項買一送一。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "一匙靈抗菌EX洗衣精",
+          "sub": "1.5L補充包",
+          "price": "買一送一",
+          "image": ""
+        },
+        {
+          "name": "思波綺瞬亮潤澤洗髮乳",
+          "sub": "450ml",
+          "price": "買一送一",
+          "image": ""
+        },
+        {
+          "name": "黑人超氟牙膏",
+          "sub": "250g 雙入組",
+          "price": "特價 $149",
+          "image": ""
+        },
+        {
+          "name": "舒潔喀什米爾抽取衛生紙",
+          "sub": "90抽x8包",
+          "price": "特價 $199",
+          "image": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.rt-mart.com.tw/",
+      "source": "大潤發DM優惠",
       "score": 86
     },
     {
@@ -2199,40 +2726,64 @@
       "category": "電商網購",
       "badge": "會員特惠",
       "tone": "hot",
-      "title": "博客來 歲末中文書參展滿額折",
-      "summary": "精選年度百大暢銷好書參展，單筆訂單滿額即享現折優惠，最高再送會員折價券。",
+      "title": "博客來 12月會員日全館滿千折百再享點數狂飆回饋",
+      "summary": "指定圖書、百貨商品滿額享折扣，會員日結帳享專屬優惠價。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "年度暢銷文學套書",
-          "sub": "限量珍藏版",
-          "price": "79折起",
+          "name": "2027手帳/桌曆特輯",
+          "sub": "指定品牌全面8折起",
+          "price": "199元起",
           "image": ""
         },
         {
-          "name": "商業理財精選套書",
-          "sub": "3本合購優惠",
-          "price": "66折",
+          "name": "暢銷中文新書",
+          "sub": "單本79折、三本75折",
+          "price": "特惠中",
           "image": ""
         },
         {
-          "name": "2027手帳筆記本專區",
-          "sub": "指定品牌",
-          "price": "8折",
+          "name": "日系質感文具選物",
+          "sub": "指定品項買一送一",
+          "price": "150元起",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
-      "endDate": "2026-12-28",
+      "endDate": "2026-12-23",
       "url": "https://www.books.com.tw",
       "source": "博客來官方網站",
       "score": 85
     },
     {
       "id": "dp_20261221_11",
+      "brand": "全聯福利中心",
+      "domains": [
+        "pxmart.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "全聯活動",
+      "tone": "gold",
+      "title": "全聯活動｜2026.12福利任務",
+      "summary": "活動期間內，PX Pay會員完成APP內指定的3項個人化任務後，即可獲得專屬任務獎勵！ 點我前往→ 福利任務專區 點我更新→ PX Pay APP 最新版",
+      "detailText": "活動期間內，PX Pay會員完成APP內指定的3項個人化任務後，即可獲得專屬任務獎勵！ 點我前往→ 福利任務專區 點我更新→ PX Pay APP 最新版\n\n【福利任務】\n一、活動期間： 2026/12/1~12/31 二、活動方式： 活動期間內，PX Pay會員完成APP內指定的3項個人化任務後，即可獲得專屬任務獎勵。 三、獎勵說明： 每位PX Pay會員所獲得的任務內容及完成門檻皆不同，請依PX Pay APP「福利任務」專區所顯示之個人化任務為準。完成指定任務後，依個人任務內容可獲得以下獎勵： *實際獎項派發係依個人APP福利任務專區中所列為準 *本活動無須另外登錄。 抽獎機會 完成指定任務可獲得抽獎機會，有機會抽中： 1. 「iPhone Duo」共5名 2. 「全電商 消費滿新臺幣$5,001折$5,000元折價券」共1名 3. 「全電商 消費滿新臺幣$1,001折$1,000元折價券」共5名 4. 「全電商 消費滿新臺幣$1,001折$100元折價券」共1,000名 5. 「小時達 不限消費金額$100元折價券」共1,000名 主辦單位將於2027/1/25（一）前完成抽獎，並於全聯福利中心官網公告中獎名單，請得獎者逕自至官網查詢。 全聯購物金電子折價券 完成任務後，如獲得「購物金」電子折價券，獎勵將於次日23:59前派發至該PX Pay帳號中好康優惠券專區。請於兌換期限2027/1/12(二)前持好康優惠券至各門市使用，逾期恕無法補發。全聯購物金限單筆使用，不限商品可全額折抵無門檻。\n\n【抽獎領獎方式】\n（一）「iPhone Duo」 得獎者須於2027/2/12 (五) 前，將填寫完整之領獎申請書及匯款證明（影本）以掛號方式寄回。請務必確認資料填寫正確且完整，如有任何問題請洽全聯客服。 主辦單位進行得獎資格及資料檢核後，將於2027/2/26 (五) 前，以掛號方式將獎項寄送至得獎者於領獎申請書所填寫之聯絡地址。 （二）價值新臺幣1,000元（含）以上之折價券獎項，適用獎項如下： 「全電商 消費滿新臺幣5,001元折5,000元折價券」共1名。 「全電商",
+      "coverImage": "https://www.pxmart.com.tw/Api/Images/uploads/1005x696_1_7968789b08.webp",
+      "images": [
+        "https://www.pxmart.com.tw/Api/Images/uploads/1005x696_1_7968789b08.webp"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "url": "https://www.pxmart.com.tw/campaign/latest/2026.12%E7%A6%8F%E5%88%A9%E4%BB%BB%E5%8B%99",
+      "source": "全聯官網",
+      "score": 84
+    },
+    {
+      "id": "dp_20261221_12",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2257,173 +2808,48 @@
       "score": 84
     },
     {
-      "id": "dp_20261221_12",
-      "brand": "全聯福利中心",
-      "domains": [
-        "pxmart.com.tw"
-      ],
-      "category": "超市量販",
-      "badge": "全聯活動",
-      "tone": "gold",
-      "title": "全聯活動｜2026.12福利任務",
-      "summary": "活動期間內，PX Pay會員完成APP內指定的3項個人化任務後，即可獲得專屬任務獎勵！ 點我前往→ 福利任務專區 點我更新→ PX Pay APP 最新版",
-      "detailText": "活動期間內，PX Pay會員完成APP內指定的3項個人化任務後，即可獲得專屬任務獎勵！ 點我前往→ 福利任務專區 點我更新→ PX Pay APP 最新版\n\n【福利任務】\n一、活動期間： 2026/12/1~12/31 二、活動方式： 活動期間內，PX Pay會員完成APP內指定的3項個人化任務後，即可獲得專屬任務獎勵。 三、獎勵說明： 每位PX Pay會員所獲得的任務內容及完成門檻皆不同，請依PX Pay APP「福利任務」專區所顯示之個人化任務為準。完成指定任務後，依個人任務內容可獲得以下獎勵： *實際獎項派發係依個人APP福利任務專區中所列為準 *本活動無須另外登錄。 抽獎機會 完成指定任務可獲得抽獎機會，有機會抽中： 1. 「iPhone Duo」共5名 2. 「全電商 消費滿新臺幣$5,001折$5,000元折價券」共1名 3. 「全電商 消費滿新臺幣$1,001折$1,000元折價券」共5名 4. 「全電商 消費滿新臺幣$1,001折$100元折價券」共1,000名 5. 「小時達 不限消費金額$100元折價券」共1,000名 主辦單位將於2027/1/25（一）前完成抽獎，並於全聯福利中心官網公告中獎名單，請得獎者逕自至官網查詢。 全聯購物金電子折價券 完成任務後，如獲得「購物金」電子折價券，獎勵將於次日23:59前派發至該PX Pay帳號中好康優惠券專區。請於兌換期限2027/1/12(二)前持好康優惠券至各門市使用，逾期恕無法補發。全聯購物金限單筆使用，不限商品可全額折抵無門檻。\n\n【抽獎領獎方式】\n（一）「iPhone Duo」 得獎者須於2027/2/12 (五) 前，將填寫完整之領獎申請書及匯款證明（影本）以掛號方式寄回。請務必確認資料填寫正確且完整，如有任何問題請洽全聯客服。 主辦單位進行得獎資格及資料檢核後，將於2027/2/26 (五) 前，以掛號方式將獎項寄送至得獎者於領獎申請書所填寫之聯絡地址。 （二）價值新臺幣1,000元（含）以上之折價券獎項，適用獎項如下： 「全電商 消費滿新臺幣5,001元折5,000元折價券」共1名。 「全電商",
-      "coverImage": "https://www.pxmart.com.tw/Api/Images/uploads/1005x696_1_7968789b08.webp",
-      "images": [
-        "https://www.pxmart.com.tw/Api/Images/uploads/1005x696_1_7968789b08.webp"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "url": "https://www.pxmart.com.tw/campaign/latest/2026.12%E7%A6%8F%E5%88%A9%E4%BB%BB%E5%8B%99",
-      "source": "全聯官網",
-      "score": 84
-    },
-    {
-      "id": "dp_20261221_33",
-      "brand": "東森購物網",
-      "domains": [
-        "etmall.com.tw"
-      ],
-      "category": "電商網購",
-      "badge": "東森幣回饋",
-      "tone": "gold",
-      "title": "東森購物 年終尾牙季 東森幣大方送",
-      "summary": "全站消費滿千登記送東森幣，指定美妝與保健食品專區享限時特惠。",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "白蘭氏 養蔘飲",
-          "sub": "60入禮盒組",
-          "price": "2,888元",
-          "image": ""
-        },
-        {
-          "name": "SK-II 青春露",
-          "sub": "230ml 經典特惠",
-          "price": "3,499元",
-          "image": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-27",
-      "url": "https://www.etmall.com.tw",
-      "source": "東森購物官方公告",
-      "score": 84
-    },
-    {
       "id": "dp_20261221_35",
       "brand": "生活市集",
       "domains": [
         "buy123.com.tw"
       ],
       "category": "電商網購",
-      "badge": "滿額現折",
+      "badge": "限時秒殺",
       "tone": "blue",
-      "title": "生活市集 爆款日用品激省免運",
-      "summary": "精選衛生紙、洗衣膠囊等民生必備品破盤下殺，全館消費滿額直接現折。",
+      "title": "生活市集 日用消耗品年終團購節破盤免運瘋搶",
+      "summary": "衛生紙、洗衣球、清潔劑等民生耗品團購價，最低下殺3折起。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "Vono 濃湯包/抽取式衛生紙",
-          "sub": "箱購組",
-          "price": "399元起",
+          "name": "春風 抽取式衛生紙",
+          "sub": "100抽x72包箱購",
+          "price": "799元",
           "image": ""
         },
         {
-          "name": "3D 濃縮洗衣膠囊",
-          "sub": "50顆/盒",
-          "price": "199元",
+          "name": "Ariel 抗菌洗衣膠囊",
+          "sub": "超大容量補充包組合",
+          "price": "450元",
+          "image": ""
+        },
+        {
+          "name": "蘭諾 衣物柔軟芳香豆",
+          "sub": "多香氛任選 4入組",
+          "price": "599元",
           "image": ""
         }
       ],
       "codes": [],
       "startDate": "2026-12-21",
-      "endDate": "2026-12-28",
+      "endDate": "2026-12-27",
       "url": "https://www.buy123.com.tw",
-      "source": "生活市集官方活動",
-      "score": 82
+      "source": "生活市集官方",
+      "score": 84
     },
     {
       "id": "dp_20261221_19",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜隨時預約取 · 隨買跨店取",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-21",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261221_20",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜咖哩職人 · 全家咖哩職人－稻町家聯名新品上市",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1209_%E5%92%96%E5%93%A9%E8%81%B7%E4%BA%BA.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1209_%E5%92%96%E5%93%A9%E8%81%B7%E4%BA%BA.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-21",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/KingCurry/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261221_21",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜1201 · 健康幣 · 顧健康賺飽幣",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1201_%E5%81%A5%E5%BA%B7%E5%B9%A3.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1201_%E5%81%A5%E5%BA%B7%E5%B9%A3.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-21",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/FamilyMart_HPA_HealthGo",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261221_22",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2447,7 +2873,7 @@
       "score": 78
     },
     {
-      "id": "dp_20261221_24",
+      "id": "dp_20261221_20",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2455,23 +2881,47 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜人生巧克力 · 細嚐巧克力的酸甜苦辣鹹",
+      "title": "全家｜1201 · 健康幣 · 顧健康賺飽幣",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1209_%E4%BA%BA%E7%94%9F%E5%B7%A7%E5%85%8B%E5%8A%9B.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1201_%E5%81%A5%E5%BA%B7%E5%B9%A3.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1209_%E4%BA%BA%E7%94%9F%E5%B7%A7%E5%85%8B%E5%8A%9B.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1201_%E5%81%A5%E5%BA%B7%E5%B9%A3.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-21",
       "endDate": "",
-      "url": "https://nevent.family.com.tw/FMbakingchocolate/",
+      "url": "https://nevent.family.com.tw/FamilyMart_HPA_HealthGo",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261221_25",
+      "id": "dp_20261221_21",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜咖哩職人 · 全家咖哩職人－稻町家聯名新品上市",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1209_%E5%92%96%E5%93%A9%E8%81%B7%E4%BA%BA.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1209_%E5%92%96%E5%93%A9%E8%81%B7%E4%BA%BA.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/KingCurry/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261221_22",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2491,6 +2941,54 @@
       "startDate": "2026-12-21",
       "endDate": "",
       "url": "https://nevent.family.com.tw/One-Forty/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261221_24",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜隨時預約取 · 隨買跨店取",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261221_25",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜人生巧克力 · 細嚐巧克力的酸甜苦辣鹹",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1209_%E4%BA%BA%E7%94%9F%E5%B7%A7%E5%85%8B%E5%8A%9B.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1209_%E4%BA%BA%E7%94%9F%E5%B7%A7%E5%85%8B%E5%8A%9B.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/FMbakingchocolate/",
       "source": "全家官網",
       "score": 78
     },
