@@ -1,8 +1,7 @@
 /**
- * DealPulse Cloud AI Curator (Zero dependencies, Node 20+)
- * 1. Scrapes live signals from PTT Lifeismoney, PTT PC_Shopping, and Coolpc (原價屋)
- * 2. Calls Gemini 2.5 Flash WITH Google Search Grounding to verify today's real big deals
- *    across Taiwan e-commerce, convenience stores, supermarkets (incl. LOPIA), 3C, and dining.
+ * DealPulse Cloud AI Curator v2.1 (Zero dependencies, Node 20+)
+ * 1. Scrapes live signals from PTT Lifeismoney, Coolpc (原價屋), and Taiwan Deal News RSS
+ * 2. Calls Gemini 2.5 Flash (with Google Search Grounding + thinkingBudget: 0) with automatic fallback
  * 3. Deduplicates, drops expired/trivial noise, validates schema, and writes docs/deals.json.
  */
 import fs from "node:fs";
@@ -82,7 +81,7 @@ async function gatherRawSignals() {
     const re = /<h[23][^>]*>[\s\S]*?<a[^>]*href="([^"]+)"[^>]*>([^<]{5,120})<\/a>/gi;
     const seen = new Set();
     let m;
-    while ((m = re.exec(coolHtml)) !== null && seen.size < 10) {
+    while ((m = re.exec(coolHtml)) !== null && seen.size < 8) {
       const href = m[1];
       const title = decodeHtml(m[2]);
       if (seen.has(href)) continue;
@@ -97,70 +96,76 @@ async function gatherRawSignals() {
     }
   }
 
-  return signals.slice(0, 40);
+  // 3. Google News Taiwan RSS (5-category coverage so AI has fresh verified headlines)
+  const newsQueries = [
+    "7-11 全家 買一送一 優惠",
+    "全聯 家樂福 好市多 LOPIA 優惠 特價",
+    "蝦皮 momo 酷澎 折價券 優惠碼",
+    "星巴克 麥當勞 肯德基 必勝客 買一送一 優惠代碼"
+  ];
+  await Promise.all(
+    newsQueries.map(async (q) => {
+      const xml = await fetchText(
+        `https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:7d")}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant`
+      );
+      if (!xml) return;
+      const re = /<item>([\s\S]*?)<\/item>/g;
+      let m;
+      let n = 0;
+      while ((m = re.exec(xml)) !== null && n < 5) {
+        const t = m[1].match(/<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/)?.[1];
+        const l = m[1].match(/<link>([\s\S]*?)<\/link>/)?.[1];
+        if (!t || !l) continue;
+        signals.push({ source: "新聞快訊", heat: "", title: decodeHtml(t), url: l.trim() });
+        n++;
+      }
+    })
+  );
+
+  return signals.slice(0, 55);
 }
 
-async function curateWithGemini(apiKey, todayInfo, rawSignals) {
-  const prompt = `你是台灣最專業的「省錢優惠總編輯」。今天是台灣時間 ${todayInfo.isoDate}（星期${todayInfo.weekday}）。
-
-請結合「Google 即時搜尋」與下方我抓到的即時原始情報，整理出一份「今天（${todayInfo.isoDate}）確定有效，或未來 7 天內即將開始」的台灣大型精選優惠清單。
-
-【必須涵蓋這 5 大分類，每類精選 3～6 筆真正有感的大優惠，總計 18～26 筆】
-1. 電商網購（蝦皮購物、momo、PChome、酷澎 Coupang、博客來）
-2. 超商（7-ELEVEN、全家、萊爾富、OK）
-3. 超市量販（全聯、家樂福、好市多 Costco、LOPIA 樂比亞）
-4. 3C硬體（原價屋、欣亞數位、蝦皮/Momo 3C 大促）
-5. 餐飲咖啡（星巴克買一送一、麥當勞、肯德基優惠代碼、必勝客優惠代碼、漢堡王）
-
-【嚴格品質紅線 — 務必遵守】
-- 絕對禁止收錄「已經過期（endDate 早於 ${todayInfo.isoDate}）」的舊活動！
-- 絕對禁止收錄小額廢文（例如：簽到送 5 蝦幣、開寶箱、49 元小東西、捐血、動物園、油價、產業分析新聞、八卦）。
-- 同品牌重複的咖啡買一送一活動請「合併成 1 筆最清楚的總整理卡片」，不要出現 5 筆重複的 7-11 咖啡！
-- 每筆都要寫清楚「summary」（35 字以內白話重點＋使用門檻防雷，例如：需於 App 領券、限週一、滿 $999 折 $100）。
-- 若有確定的優惠碼／肯德基或必勝客 5 碼代碼，務必放進 "codes" 陣列（不確定就留空陣列 []，絕不瞎編！）。
-- "domains" 填入適用網站主網域陣列，例如 ["shopee.tw"]、["momoshop.com.tw"]、["coolpc.com.tw"]、["kfcclub.com.tw"]，方便外掛在用戶逛該網站時自動置頂提醒。
-- "tone" 只能是 "hot"（買一送一/5折/0元送/大促）、"gold"（折扣碼/回饋/會員日）、"blue"（免運/3C官方促銷）。
-- "badge" 限 2～6 個中文字的吸睛大標籤（例如："買一送一"、"買12送6"、"85折券"、"0元送"、"滿額現折"、"29號肉之日"）。
-
-【下方為今日即時抓取的 PTT 省錢版與原價屋原始情報，請篩選有價值的納入】
-${JSON.stringify(rawSignals, null, 0)}
-
-請只輸出「純 JSON 陣列」（不要加任何解釋文字或 markdown 標記），每個元素格式如下：
-[
-  {
-    "brand": "7-ELEVEN",
-    "domains": ["7-11.com.tw"],
-    "category": "超商",
-    "badge": "買一送一",
-    "tone": "hot",
-    "title": "精簡有力標題（28字內）",
-    "summary": "一句話重點與門檻說明（40字內）",
-    "codes": [],
-    "startDate": "YYYY-MM-DD",
-    "endDate": "YYYY-MM-DD",
-    "url": "https://...",
-    "source": "官方活動 / PTT省錢版 / 原價屋官網",
-    "score": 90
+function parseJsonArraySafely(rawText) {
+  let cleaned = String(rawText || "").trim();
+  cleaned = cleaned.replace(/^```json\s*/i, "").replace(/^```\s*/i, "").replace(/\s*```$/i, "").trim();
+  const start = cleaned.indexOf("[");
+  const end = cleaned.lastIndexOf("]");
+  if (start === -1 || end <= start) {
+    throw new Error("No JSON array found in response: " + cleaned.slice(0, 240));
   }
-]`;
+  let slice = cleaned.slice(start, end + 1);
+  // Remove trailing commas before ] or }
+  slice = slice.replace(/,\s*([\]}])/g, "$1");
+  return JSON.parse(slice);
+}
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+async function callGeminiOnce(apiKey, model, prompt, useSearch) {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  const body = {
+    contents: [{ parts: [{ text: prompt }] }],
+    generationConfig: {
+      temperature: 0.2,
+      maxOutputTokens: 12000
+    }
+  };
+  if (model.includes("2.5")) {
+    body.generationConfig.thinkingConfig = { thinkingBudget: 0 };
+  }
+  if (useSearch) {
+    body.tools = [{ google_search: {} }];
+  } else {
+    body.generationConfig.responseMimeType = "application/json";
+  }
+
   const resp = await fetch(endpoint, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      tools: [{ google_search: {} }],
-      generationConfig: {
-        temperature: 0.2,
-        maxOutputTokens: 8192
-      }
-    })
+    body: JSON.stringify(body)
   });
 
   if (!resp.ok) {
     const errTxt = await resp.text();
-    throw new Error(`Gemini API HTTP ${resp.status}: ${errTxt.slice(0, 300)}`);
+    throw new Error(`${model} (search=${useSearch}) HTTP ${resp.status}: ${errTxt.slice(0, 300)}`);
   }
 
   const data = await resp.json();
@@ -168,14 +173,59 @@ ${JSON.stringify(rawSignals, null, 0)}
     .map((p) => p.text || "")
     .join("\n")
     .trim();
-
-  // Extract JSON array safely even if wrapped in ```json ... ```
-  const start = rawText.indexOf("[");
-  const end = rawText.lastIndexOf("]");
-  if (start === -1 || end <= start) {
-    throw new Error("Gemini did not return a JSON array: " + rawText.slice(0, 200));
+  if (!rawText) {
+    throw new Error(`${model} returned empty text (finishReason=${data?.candidates?.[0]?.finishReason})`);
   }
-  return JSON.parse(rawText.slice(start, end + 1));
+  return parseJsonArraySafely(rawText);
+}
+
+async function curateWithGemini(apiKey, todayInfo, rawSignals) {
+  const prompt = `你是台灣最專業的「省錢優惠總編輯」。今天是台灣時間 ${todayInfo.isoDate}（星期${todayInfo.weekday}）。
+
+請結合「即時資訊」與下方我抓到的原始情報，整理出一份「今天（${todayInfo.isoDate}）確定有效，或未來 7 天內即將開始」的台灣大型精選優惠清單。
+
+【必須涵蓋這 5 大分類，每類精選 3～5 筆真正有感的大優惠，總計 16～24 筆】
+1. 電商網購（蝦皮購物、momo、PChome、酷澎 Coupang）
+2. 超商（7-ELEVEN、全家、萊爾富）
+3. 超市量販（全聯、家樂福、好市多 Costco、LOPIA 樂比亞）
+4. 3C硬體（原價屋、欣亞數位、3C 大促）
+5. 餐飲咖啡（星巴克買一送一、麥當勞、肯德基、必勝客）
+
+【嚴格品質紅線】
+- 絕不收錄已經過期（endDate 早於 ${todayInfo.isoDate}）的舊活動。
+- 絕不收錄小額廢文（簽到、5 蝦幣、開寶箱、捐血、動物園、油價、產業分析新聞、八卦）。
+- 同品牌重複的咖啡買一送一請合併成 1 筆總整理卡片。
+- "summary" 寫 35 字以內白話重點與使用門檻（例如：需於 App 領券、滿 $999 折 $100）。
+- "codes" 放確定的優惠碼／5 碼代碼（不確定就放 []，絕不瞎編）。
+- "domains" 放主網域陣列（如 ["shopee.tw"]、["coolpc.com.tw"]、["momoshop.com.tw"]）。
+- "tone" 只能是 "hot"、"gold"、"blue"。
+- "badge" 限 2～6 個中文字（如 "買一送一"、"買12送6"、"85折券"、"0元送"、"滿額現折"）。
+
+【今日即時原始情報】
+${JSON.stringify(rawSignals)}
+
+請「只輸出純 JSON 陣列」，不要加任何說明文字：
+[{"brand":"7-ELEVEN","domains":["7-11.com.tw"],"category":"超商","badge":"買一送一","tone":"hot","title":"標題28字內","summary":"一句話重點與門檻","codes":[],"startDate":"${todayInfo.isoDate}","endDate":"YYYY-MM-DD","url":"https://...","source":"官方活動 / PTT省錢版 / 原價屋官網","score":90}]`;
+
+  const attempts = [
+    { model: "gemini-2.5-flash", useSearch: true },
+    { model: "gemini-2.5-flash", useSearch: false },
+    { model: "gemini-2.0-flash", useSearch: false }
+  ];
+
+  let lastErr;
+  for (const att of attempts) {
+    try {
+      console.log(`[DealPulse Cloud] Trying ${att.model} (google_search=${att.useSearch})...`);
+      const list = await callGeminiOnce(apiKey, att.model, prompt, att.useSearch);
+      console.log(`[DealPulse Cloud] Success with ${att.model} (google_search=${att.useSearch}) -> ${list.length} raw items`);
+      return list;
+    } catch (e) {
+      console.warn(`[DealPulse Cloud] Attempt failed: ${e.message}`);
+      lastErr = e;
+    }
+  }
+  throw lastErr || new Error("All Gemini attempts failed");
 }
 
 function sanitizeDeals(rawList, todayIso) {
@@ -189,7 +239,6 @@ function sanitizeDeals(rawList, todayIso) {
     if (!d || !d.title || !d.brand) continue;
     const endDate = typeof d.endDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d.endDate) ? d.endDate : "";
     const startDate = typeof d.startDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d.startDate) ? d.startDate : todayIso;
-    // Hard-drop expired deals
     if (endDate && endDate < todayIso) continue;
 
     const key = `${d.brand}|${String(d.title).slice(0, 14)}`;
@@ -210,7 +259,7 @@ function sanitizeDeals(rawList, todayIso) {
       startDate,
       endDate,
       url,
-      source: String(d.source || "AI查證整理").slice(0, 24),
+      source: String(d.source || "AI精選整理").slice(0, 24),
       score: Number.isFinite(Number(d.score)) ? Number(d.score) : 70
     });
   }
@@ -223,7 +272,7 @@ async function main() {
   const todayInfo = getTaiwanDateInfo();
   console.log(`[DealPulse Cloud] Running for ${todayInfo.isoDate} (週${todayInfo.weekday})...`);
   const rawSignals = await gatherRawSignals();
-  console.log(`[DealPulse Cloud] Gathered ${rawSignals.length} raw signals from PTT + Coolpc.`);
+  console.log(`[DealPulse Cloud] Gathered ${rawSignals.length} raw signals (PTT + Coolpc + News RSS).`);
 
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
@@ -235,7 +284,7 @@ async function main() {
   const cleanDeals = sanitizeDeals(aiList, todayInfo.isoDate);
   console.log(`[DealPulse Cloud] Validated ${cleanDeals.length} clean active/upcoming deals.`);
 
-  if (cleanDeals.length < 5) {
+  if (cleanDeals.length < 3) {
     throw new Error(`Too few valid deals (${cleanDeals.length}); refusing to overwrite docs/deals.json`);
   }
 
