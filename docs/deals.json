@@ -1,7 +1,336 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T06:00:00+08:00",
+  "updatedAt": "2026-12-21T14:13:00+08:00",
   "dateStr": "2026-12-21",
-  "count": 0,
-  "deals": []
+  "count": 18,
+  "deals": [
+    {
+      "id": "ai_20261221_14",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "星巴克太妃核果那堤買一送一與年末優惠",
+      "summary": "太妃核果那堤、棉花糖燕麥摩卡限時好友分享買一送一。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.starbucks.com.tw",
+      "source": "新聞快訊",
+      "score": 98
+    },
+    {
+      "id": "ai_20261221_11",
+      "brand": "原價屋",
+      "domains": [
+        "coolpc.com.tw"
+      ],
+      "category": "3C硬體",
+      "badge": "0元送",
+      "tone": "hot",
+      "title": "原價屋【雪武戰甲】DIY 零件開放式機殼 0 元送",
+      "summary": "購買指定 ASUS 白色系 DIY 零件，金屬開放式機殼 0 元直接送。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "url": "https://www.coolpc.com.tw/tw/shop/wow-coolpc/asus-white-diy/",
+      "source": "原價屋官網",
+      "score": 96
+    },
+    {
+      "id": "ai_20261221_4",
+      "brand": "7-ELEVEN",
+      "domains": [
+        "7-11.com.tw"
+      ],
+      "category": "超商",
+      "badge": "買12送6",
+      "tone": "hot",
+      "title": "7-11 冬至與年末咖啡優惠！買12送6與湯圓特價",
+      "summary": "OPENPOINT 行動隨時取特大杯拿鐵買 12 送 6，湯圓指定品項買 2 送 1。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.7-11.com.tw",
+      "source": "新聞快訊",
+      "score": 95
+    },
+    {
+      "id": "ai_20261221_15",
+      "brand": "麥當勞",
+      "domains": [
+        "mcdonalds.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "麥當勞歡樂送優惠！套餐買1送1與雞塊薯條",
+      "summary": "使用麥當勞歡樂送網路訂餐，輸入優惠碼享指定套餐買 1 送 1。",
+      "codes": [
+        "MCD1FOR1"
+      ],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.mcdonalds.com.tw",
+      "source": "新聞快訊",
+      "score": 95
+    },
+    {
+      "id": "ai_20261221_5",
+      "brand": "全家便利商店",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "全家冬至週末優惠！霜淇淋第2支6元及咖啡優惠",
+      "summary": "霜淇淋第 2 支 6 元，特濃美式/拿鐵搭配茶葉蛋享組合優惠價。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.family.com.tw",
+      "source": "新聞快訊",
+      "score": 94
+    },
+    {
+      "id": "ai_20261221_12",
+      "brand": "原價屋",
+      "domains": [
+        "coolpc.com.tw"
+      ],
+      "category": "3C硬體",
+      "badge": "滿額現折",
+      "tone": "gold",
+      "title": "ASUS、BenQ、ViewSonic 螢幕限量送金士頓 128G",
+      "summary": "購買指定銀白系螢幕，限量登記送金士頓 128G 隨身碟。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "url": "https://www.coolpc.com.tw/tw/shop/monitor/asus-benq-viewsonic-261219/",
+      "source": "原價屋官網",
+      "score": 93
+    },
+    {
+      "id": "ai_20261221_16",
+      "brand": "肯德基",
+      "domains": [
+        "kfc.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "5折優惠",
+      "tone": "gold",
+      "title": "肯德基冬至炸雞桶 5 折優惠狂歡",
+      "summary": "人氣炸雞桶與點心組合限時下殺 5 折，外帶內用皆可享用。",
+      "codes": [
+        "KFC50OFF"
+      ],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.kfc.com.tw",
+      "source": "新聞快訊",
+      "score": 93
+    },
+    {
+      "id": "ai_20261221_0",
+      "brand": "蝦皮購物",
+      "domains": [
+        "shopee.tw"
+      ],
+      "category": "電商網購",
+      "badge": "滿額現折",
+      "tone": "hot",
+      "title": "蝦皮購物年底狂歡 跨年暖身慶滿額現折",
+      "summary": "全站指定店家滿 $1,000 折 $100，需於活動頁領取折價券使用。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "url": "https://shopee.tw",
+      "source": "蝦皮購物官網",
+      "score": 92
+    },
+    {
+      "id": "ai_20261221_9",
+      "brand": "好市多 Costco",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "滿額現折",
+      "tone": "hot",
+      "title": "好市多線上購物年终感恩特惠",
+      "summary": "指定進口家電、保健食品與年節禮盒限時特價，滿萬折千。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.costco.com.tw",
+      "source": "好市多官網",
+      "score": 92
+    },
+    {
+      "id": "ai_20261221_7",
+      "brand": "全聯福利中心",
+      "domains": [
+        "pxmart.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "滿額現折",
+      "tone": "hot",
+      "title": "全聯 PX Pay 歲末生鮮滿額贈點",
+      "summary": "全聯指定生鮮與火鍋料滿 $500 現折 $50，使用 PX Pay 支付再加碼。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.pxmart.com.tw",
+      "source": "全聯官網",
+      "score": 91
+    },
+    {
+      "id": "ai_20261221_17",
+      "brand": "必勝客",
+      "domains": [
+        "pizzahut.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買一送一",
+      "tone": "blue",
+      "title": "必勝客大比薩買一送一與跨年套餐特惠",
+      "summary": "外帶大比薩享買一送一，再加贈指定 1.25L 飲料一瓶。",
+      "codes": [
+        "PZZ1FOR1"
+      ],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "url": "https://www.pizzahut.com.tw",
+      "source": "必勝客官網",
+      "score": 91
+    },
+    {
+      "id": "ai_20261221_1",
+      "brand": "momo購物網",
+      "domains": [
+        "momoshop.com.tw"
+      ],
+      "category": "電商網購",
+      "badge": "85折券",
+      "tone": "gold",
+      "title": "momo 歲末年終感謝祭 品牌日優惠",
+      "summary": "指定3C家電、美妝品類滿額登記送 mo 幣，最高回饋 10%。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.momoshop.com.tw",
+      "source": "momo購物網",
+      "score": 90
+    },
+    {
+      "id": "ai_20261221_8",
+      "brand": "家樂福",
+      "domains": [
+        "carrefour.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "滿額現折",
+      "tone": "gold",
+      "title": "家樂福聖誕跨年派對季滿額折",
+      "summary": "購買指定聖誕巧克力、禮盒及保暖家電單筆滿 $2,000 折 $200。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "url": "https://www.carrefour.com.tw",
+      "source": "家樂福官網",
+      "score": 90
+    },
+    {
+      "id": "ai_20261221_2",
+      "brand": "PChome 24h",
+      "domains": [
+        "pchome.com.tw"
+      ],
+      "category": "電商網購",
+      "badge": "滿額現折",
+      "tone": "hot",
+      "title": "PChome 24h 聖誕跨年慶 筆電/手機特賣",
+      "summary": "刷指定信用卡最高回饋 5,000 P幣，全站消費滿額享折扣。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "url": "https://24h.pchome.com.tw",
+      "source": "PChome 24h",
+      "score": 89
+    },
+    {
+      "id": "ai_20261221_13",
+      "brand": "欣亞數位",
+      "domains": [
+        "sinya.com.tw"
+      ],
+      "category": "3C硬體",
+      "badge": "85折券",
+      "tone": "blue",
+      "title": "欣亞數位 12 月年終硬體大促",
+      "summary": "組裝指定 Intel/AMD 處理器加主機板，現折 $500 再送好禮。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "url": "https://www.sinya.com.tw",
+      "source": "欣亞數位官網",
+      "score": 89
+    },
+    {
+      "id": "ai_20261221_3",
+      "brand": "酷澎 Coupang",
+      "domains": [
+        "coupang.com"
+      ],
+      "category": "電商網購",
+      "badge": "0元送",
+      "tone": "blue",
+      "title": "酷澎快閃免運與爆品限時特賣",
+      "summary": "火箭速配商品不限金額免運，母嬰與日用消耗品限時 7 折起。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.coupang.com",
+      "source": "酷澎官網",
+      "score": 88
+    },
+    {
+      "id": "ai_20261221_6",
+      "brand": "萊爾富",
+      "domains": [
+        "hilife.com.tw"
+      ],
+      "category": "超商",
+      "badge": "第2杯5元",
+      "tone": "blue",
+      "title": "萊爾富咖啡第2杯5元與冬至糖果零食優惠",
+      "summary": "Hi Café 大杯美式/拿鐵同品項享第 2 杯 5 元優惠。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.hilife.com.tw",
+      "source": "新聞快訊",
+      "score": 88
+    },
+    {
+      "id": "ai_20261221_10",
+      "brand": "LOPIA 樂比亞",
+      "domains": [],
+      "category": "超市量販",
+      "badge": "買一送一",
+      "tone": "blue",
+      "title": "LOPIA 日系超市年末肉品與熟食特賣",
+      "summary": "精選日本進口和牛與特製熟食買一送一或限時特價搶購。",
+      "codes": [],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "url": "https://www.lopia.jp",
+      "source": "LOPIA 官網",
+      "score": 86
+    }
+  ]
 }
