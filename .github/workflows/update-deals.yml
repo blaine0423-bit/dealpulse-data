@@ -2,8 +2,8 @@ name: Update Taiwan Deals (AI Curated)
 
 on:
   schedule:
-    # Runs every 6 hours (Taiwan 00:15, 06:15, 12:15, 18:15)
-    - cron: '15 4,10,16,22 * * *'
+    # Runs every 4 hours (Taiwan 00:15, 04:15, 08:15, 12:15, 16:15, 20:15)
+    - cron: '15 */4 * * *'
   workflow_dispatch:
 
 permissions:
