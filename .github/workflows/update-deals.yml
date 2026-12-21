@@ -1,0 +1,39 @@
+name: Update Taiwan Deals (AI Curated)
+
+on:
+  schedule:
+    # Runs every 6 hours (Taiwan 00:15, 06:15, 12:15, 18:15)
+    - cron: '15 4,10,16,22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch & AI-Curate Taiwan Deals
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/generate_deals.mjs
+
+      - name: Commit & Push updated deals.json
+        run: |
+          git config user.name "DealPulse Bot"
+          git config user.email "bot@dealpulse.local"
+          git add docs/deals.json
+          if git diff --staged --quiet; then
+            echo "No changes in deals.json"
+          else
+            git commit -m "chore: update curated Taiwan deals ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
