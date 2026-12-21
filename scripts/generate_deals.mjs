@@ -1,8 +1,15 @@
 /**
- * DealPulse Cloud AI Curator v2.1 (Zero dependencies, Node 20+)
- * 1. Scrapes live signals from PTT Lifeismoney, Coolpc (原價屋), and Taiwan Deal News RSS
- * 2. Calls Gemini 2.5 Flash (with Google Search Grounding + thinkingBudget: 0) with automatic fallback
- * 3. Deduplicates, drops expired/trivial noise, validates schema, and writes docs/deals.json.
+ * DealPulse Cloud AI & Official Visual Catalog Engine v3.0 (Zero dependencies, Node 20+)
+ *
+ * Combines:
+ * 1. 全聯 PX Mart Official Scraper:
+ *    - 當期集點/積分換購 (/campaign/point + /api/point-products) -> Full poster + EVERY gift photo & stamp/point price!
+ *    - 當期生活誌 DM (/campaign/life-will) -> 買一送一大集合 / 本檔必買 / 抗漲專區 with product photos & prices!
+ *    - 當期最新活動 (/campaign/latest) -> Official 1005x696 campaign sheets!
+ * 2. 全家 FamilyMart Official Scraper (/Marketing/) -> Official event poster JPGs & links!
+ * 3. 原價屋 Coolpc Official Scraper (/tw/) -> Official hardware promo poster JPGs & details!
+ * 4. PTT Lifeismoney + PC_Shopping Deep Scraper -> High-push deals + embedded Imgur/official flyer images & codes!
+ * 5. 4-Category Parallel Gemini AI Deep Curation -> 蝦皮/momo/酷澎, 7-11/萊爾富, 好市多/家樂福/LOPIA, 星巴克/麥當勞/肯德基/必勝客!
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -10,6 +17,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUT_FILE = path.join(__dirname, "..", "docs", "deals.json");
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36";
 
 function getTaiwanDateInfo() {
   const now = new Date();
@@ -32,15 +40,29 @@ function decodeHtml(s) {
     .replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
+    .replace(/&#215;/g, "×")
+    .replace(/&nbsp;/g, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
 
-async function fetchText(url, timeoutMs = 10000) {
+function stripHtmlTags(html) {
+  return decodeHtml(
+    String(html || "")
+      .replace(/<br\s*\/?>/gi, "\n")
+      .replace(/<\/(?:p|li|div|h[1-6])>/gi, "\n")
+      .replace(/<[^>]+>/g, " ")
+  )
+    .replace(/ ?\n ?/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+async function fetchText(url, timeoutMs = 12000) {
   const ac = new AbortController();
   const t = setTimeout(() => ac.abort(), timeoutMs);
   try {
-    const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" }, signal: ac.signal });
+    const r = await fetch(url, { headers: { "User-Agent": UA }, signal: ac.signal });
     if (!r.ok) return "";
     return await r.text();
   } catch {
@@ -50,217 +72,604 @@ async function fetchText(url, timeoutMs = 10000) {
   }
 }
 
-async function gatherRawSignals() {
-  const signals = [];
+async function fetchJson(url, timeoutMs = 12000) {
+  const txt = await fetchText(url, timeoutMs);
+  if (!txt) return null;
+  try {
+    return JSON.parse(txt);
+  } catch {
+    return null;
+  }
+}
 
-  // 1. PTT Lifeismoney (latest 2 pages)
-  let pttUrl = "https://www.ptt.cc/bbs/Lifeismoney/index.html";
-  for (let p = 0; p < 2 && pttUrl; p++) {
-    const html = await fetchText(pttUrl);
-    if (!html) break;
-    for (const blk of html.split('<div class="r-ent">').slice(1)) {
-      const m = blk.match(/<div class="title">[\s\S]*?<a href="([^"]+)">([^<]+)<\/a>/);
-      if (!m) continue;
-      const title = decodeHtml(m[2]);
-      if (!/^\[情報\]/.test(title) || /重複待刪|已結束|開寶箱|簽到|集章|動物園|捐血|油價/.test(title)) continue;
-      const nrec = blk.match(/<div class="nrec">(?:<span[^>]*>([^<]+)<\/span>)?<\/div>/)?.[1] || "";
-      signals.push({
-        source: "PTT省錢版",
-        heat: nrec,
-        title: title.replace(/^\[情報\]\s*/, ""),
-        url: `https://www.ptt.cc${m[1]}`
+function extractNextPageProps(html) {
+  const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!m) return null;
+  try {
+    return JSON.parse(m[1])?.props?.pageProps || null;
+  } catch {
+    return null;
+  }
+}
+
+// ============================================================================
+// 1. 全聯福利中心 (PX Mart) — 集點換購贈品 + 當期買一送一 DM + 最新活動海報
+// ============================================================================
+async function scrapePxMart(todayIso) {
+  const out = [];
+
+  // A) 全聯當期集點 / 印花 / 福利點換購贈品 (Full poster + all gift items & images!)
+  try {
+    const ptHtml = await fetchText("https://www.pxmart.com.tw/campaign/point");
+    const ptProps = extractNextPageProps(ptHtml);
+    const campaigns = ptProps?.campaigns || [];
+
+    for (const c of campaigns.slice(0, 8)) {
+      const attr = c?.attributes || {};
+      const title = attr.title;
+      if (!title) continue;
+      const closeDate = (attr.closeDate || "").slice(0, 10);
+      if (closeDate && closeDate < todayIso) continue;
+      const openDate = (attr.openDate || todayIso).slice(0, 10);
+      const coverUrl = attr.listCover?.data?.attributes?.url || "";
+      const pageUrl = `https://www.pxmart.com.tw/campaign/point/${encodeURIComponent(title)}`;
+
+      let fullDesc = "";
+      const images = coverUrl ? [coverUrl] : [];
+      const items = [];
+
+      const detHtml = await fetchText(pageUrl);
+      const detProps = extractNextPageProps(detHtml);
+      const modelAttr = detProps?.model?.attributes;
+      if (modelAttr) {
+        const descParts = [];
+        if (modelAttr.description) descParts.push(stripHtmlTags(modelAttr.description));
+        for (const comp of modelAttr.contents || []) {
+          if (comp.__component === "content.paragraph" && (comp.title || comp.content)) {
+            const pHead = comp.title ? `【${comp.title.trim()}】\n` : "";
+            const pBody = stripHtmlTags(comp.content || "");
+            if (pBody) descParts.push(`${pHead}${pBody}`);
+          }
+          // Extract any additional full-sheet images (excluding small_ / thumbnail_ variants)
+          const rawJson = JSON.stringify(comp);
+          for (const im of rawJson.matchAll(/https?:\/\/www\.pxmart\.com\.tw\/Api\/Images\/uploads\/([^\s"'\\]+\.(?:webp|jpg|jpeg|png))/gi)) {
+            if (/^(?:small_|thumbnail_)/i.test(im[1])) continue;
+            if (!images.includes(im[0])) images.push(im[0]);
+          }
+          // Fetch every single redemption gift item & photo via /api/point-products!
+          if (comp.__component === "content.point-relation" && comp.relation?.data?.id) {
+            const relId = comp.relation.data.id;
+            const prodJson = await fetchJson(`https://www.pxmart.com.tw/api/point-products?id=${relId}`);
+            for (const p of (prodJson?.data || []).slice(0, 24)) {
+              const promos = (p.promotionTag || []).map((x) => x.title).filter(Boolean).join(" ／ ");
+              items.push({
+                name: String(p.name || "").replace(/\s+/g, " ").trim(),
+                sub: p.tag || "",
+                price: promos || p.priceRemarks || "集點換購",
+                image: p.hasPicture && p.code ? `https://www.pxmart.com.tw/Api/Images/Goods/${p.code}.png` : ""
+              });
+            }
+          }
+        }
+        fullDesc = descParts.join("\n\n").slice(0, 900);
+      }
+
+      out.push({
+        brand: "全聯福利中心",
+        domains: ["pxmart.com.tw"],
+        category: "超市量販",
+        badge: "集點換購",
+        tone: "gold",
+        title: `全聯集點換購｜${title}（共 ${items.length || "多"} 款贈品）`,
+        summary: (fullDesc.split("\n")[1] || fullDesc.split("\n")[0] || `全聯當期印花／福利點加價換購活動，點擊查看整張活動圖與全部換購贈品明細。`).slice(0, 110),
+        detailText: fullDesc,
+        coverImage: images[0] || "",
+        images: images.slice(0, 8),
+        items,
+        codes: [],
+        startDate: openDate,
+        endDate: closeDate,
+        url: pageUrl,
+        source: "全聯官網集點",
+        score: 93
       });
     }
-    const prev = html.match(/<a class="btn wide" href="(\/bbs\/Lifeismoney\/index\d+\.html)">&lsaquo; 上頁<\/a>/);
-    pttUrl = prev ? `https://www.ptt.cc${prev[1]}` : null;
+  } catch (e) {
+    console.warn("[PXMart Point] err:", e.message);
   }
 
-  // 2. Coolpc (原價屋官網促銷)
-  const coolHtml = await fetchText("https://www.coolpc.com.tw/tw/");
-  if (coolHtml) {
-    const re = /<h[23][^>]*>[\s\S]*?<a[^>]*href="([^"]+)"[^>]*>([^<]{5,120})<\/a>/gi;
+  // B) 全聯生活誌當期 DM（買一送一大集合 / 憑卡買一送一 / 本檔必買 / 抗漲專區 / 卡友特惠價 / 天天省更多）
+  try {
+    const lwHtml = await fetchText("https://www.pxmart.com.tw/campaign/life-will");
+    const lwProps = extractNextPageProps(lwHtml);
+    const lwType = lwProps?.type || "best-buy";
+    const pCats = (lwProps?.parentCategories || []).filter((c) => c.id > 0 && c.attributes?.name);
+
+    for (const pc of pCats.slice(0, 6)) {
+      const catName = pc.attributes.name;
+      const pageUrl = `https://www.pxmart.com.tw/campaign/life-will/${encodeURIComponent(lwType)}/${encodeURIComponent(catName)}`;
+      const subHtml = await fetchText(pageUrl);
+      const subProps = extractNextPageProps(subHtml);
+      const firstProd = subProps?.categories?.[0]?.group?.[0];
+      const sDate = (pc.attributes.startDate || firstProd?.startDate || todayIso).slice(0, 10);
+      const eDate = (pc.attributes.endDate || firstProd?.endDate || "").slice(0, 10);
+      if (eDate && eDate < todayIso) continue;
+
+      const kvUrl = pc.attributes?.keyVisual?.desktop?.data?.attributes?.url || "";
+      const images = kvUrl ? [kvUrl] : [];
+      if (pc.attributes?.paragraph) {
+        for (const im of pc.attributes.paragraph.matchAll(/src=["'](https?:\/\/[^"']+)["']/gi)) {
+          if (!images.includes(im[1])) images.push(im[1]);
+        }
+      }
+
+      const items = [];
+      for (const grpCat of subProps?.categories || []) {
+        for (const prod of (grpCat.group || []).slice(0, 4)) {
+          if (items.length >= 24) break;
+          const unitPrice = prod.priceRemarks && prod.price ? `${prod.priceRemarks}$${prod.price}` : prod.price ? `$${prod.price}` : "";
+          const pTxt = [prod.promotionTag, unitPrice].filter(Boolean).join(" · ");
+          items.push({
+            name: prod.name || "",
+            sub: grpCat.category || "",
+            price: pTxt.replace(/\s+/g, " ").trim(),
+            image: prod.hasPicture && prod.code ? `https://www.pxmart.com.tw/Api/Images/Goods/${prod.code}.png` : ""
+          });
+        }
+      }
+      if (items.length === 0 && images.length === 0) continue;
+      if (!images[0] && items[0]?.image) images.push(items[0].image);
+
+      const isBogo = /買一送一/.test(catName);
+      out.push({
+        brand: "全聯福利中心",
+        domains: ["pxmart.com.tw"],
+        category: "超市量販",
+        badge: isBogo ? "買一送一" : catName.slice(0, 6),
+        tone: isBogo ? "hot" : "gold",
+        title: items.length > 0 ? `全聯當期DM｜${catName}（精選 ${items.length} 款特價品圖鑑）` : `全聯當期DM｜${catName}`,
+        summary: `檔期 ${sDate || "即日起"}～${eDate || "當期"}，內含全聯官方 DM 商品圖與特價明細，點開即可直接瀏覽比價。`,
+        detailText: `全聯福利中心《${catName}》官方線上 DM 精選商品一覽（檔期 ${sDate} ～ ${eDate}，實際價格與庫存以門市現場為準）：`,
+        coverImage: images[0] || "",
+        images: images.slice(0, 6),
+        items,
+        codes: [],
+        startDate: sDate,
+        endDate: eDate,
+        url: pageUrl,
+        source: "全聯官方DM",
+        score: catName.includes("買一送一大集合") ? 96 : isBogo ? 94 : 88
+      });
+    }
+  } catch (e) {
+    console.warn("[PXMart DM] err:", e.message);
+  }
+
+  // C) 全聯最新重點活動海報 (/campaign/latest Active Top 8 with full detail rules)
+  try {
+    const latHtml = await fetchText("https://www.pxmart.com.tw/campaign/latest");
+    const latProps = extractNextPageProps(latHtml);
+    const activeLat = (latProps?.campaigns || [])
+      .filter((c) => {
+        const a = c?.attributes || {};
+        const cd = (a.closeDate || "").slice(0, 10);
+        return a.title && (!cd || cd >= todayIso) && a.listCover?.data?.attributes?.url;
+      })
+      .slice(0, 8);
+
+    await Promise.all(
+      activeLat.map(async (c) => {
+        const a = c.attributes;
+        const closeDate = (a.closeDate || "").slice(0, 10);
+        const openDate = (a.openDate || todayIso).slice(0, 10);
+        const cover = a.listCover.data.attributes.url;
+        const pageUrl = `https://www.pxmart.com.tw/campaign/latest/${encodeURIComponent(a.title)}`;
+        const images = [cover];
+        let detailText = "";
+
+        const detHtml = await fetchText(pageUrl);
+        const detModel = extractNextPageProps(detHtml)?.model?.attributes;
+        if (detModel) {
+          const parts = [];
+          if (detModel.description) parts.push(stripHtmlTags(detModel.description));
+          for (const comp of detModel.contents || []) {
+            if (comp.__component === "content.paragraph" && (comp.title || comp.content)) {
+              const pHead = comp.title ? `【${comp.title.trim()}】\n` : "";
+              const pBody = stripHtmlTags(comp.content || "");
+              if (pBody) parts.push(`${pHead}${pBody}`);
+            }
+            for (const im of JSON.stringify(comp).matchAll(/https?:\/\/www\.pxmart\.com\.tw\/Api\/Images\/uploads\/([^\s"'\\]+\.(?:webp|jpg|jpeg|png))/gi)) {
+              if (/^(?:small_|thumbnail_)/i.test(im[1])) continue;
+              if (!images.includes(im[0])) images.push(im[0]);
+            }
+          }
+          detailText = parts.join("\n\n").slice(0, 900);
+        }
+
+        out.push({
+          brand: "全聯福利中心",
+          domains: ["pxmart.com.tw"],
+          category: "超市量販",
+          badge: "全聯活動",
+          tone: "gold",
+          title: `全聯活動｜${a.title}`,
+          summary: (detailText.split("\n").find((l) => l.length > 10 && !l.startsWith("【")) || `活動期間 ${openDate} ～ ${closeDate}，點擊查看官方完整活動海報與辦法。`).slice(0, 110),
+          detailText,
+          coverImage: cover,
+          images: images.slice(0, 6),
+          items: [],
+          codes: [],
+          startDate: openDate,
+          endDate: closeDate,
+          url: pageUrl,
+          source: "全聯官網",
+          score: 84
+        });
+      })
+    );
+  } catch (e) {
+    console.warn("[PXMart Latest] err:", e.message);
+  }
+
+  return out;
+}
+
+// ============================================================================
+// 2. 全家 FamilyMart 官網行銷活動（含官方活動海報圖）
+// ============================================================================
+async function scrapeFamilyMart(todayIso) {
+  const out = [];
+  try {
+    const html = await fetchText("https://www.family.com.tw/Marketing/");
+    const re = /<a[^>]*href=["']([^"']+)["'][^>]*>[\s\S]{0,400}?<img[^>]*src=["']([^"']*Content\/Pic\/[^"']+)["'][^>]*alt=["']([^"']*)["']/gi;
     const seen = new Set();
     let m;
-    while ((m = re.exec(coolHtml)) !== null && seen.size < 8) {
-      const href = m[1];
-      const title = decodeHtml(m[2]);
-      if (seen.has(href)) continue;
-      if (!/促銷|特價|限量|送|0\s*元|折|優惠|活動|下殺|搶購|組合/.test(title)) continue;
-      seen.add(href);
-      signals.push({
-        source: "原價屋官網",
-        heat: "官方",
-        title,
-        url: href.startsWith("http") ? href : `https://www.coolpc.com.tw${href}`
+    while ((m = re.exec(html)) !== null && out.length < 10) {
+      let href = m[1].trim();
+      let img = m[2].trim();
+      const rawAlt = decodeHtml(m[3]).replace(/^\d+_\d+_/, "").replace(/_/g, " · ").trim();
+      if (!rawAlt || seen.has(rawAlt)) continue;
+      seen.add(rawAlt);
+      if (href.startsWith("/")) href = `https://www.family.com.tw${href}`;
+      if (img.startsWith("/")) img = `https://www.family.com.tw${img}`;
+      href = encodeURI(href);
+      img = encodeURI(img);
+      if (!/^https?:\/\//i.test(href)) continue;
+
+      const isPoints = /兌點|集點|積分|點數/.test(rawAlt);
+      const isBogo = /買一送一|買1送1|康康|好咖|囤貨/.test(rawAlt);
+      out.push({
+        brand: "全家 FamilyMart",
+        domains: ["family.com.tw"],
+        category: "超商",
+        badge: isPoints ? "集點兌換" : isBogo ? "限時特惠" : "全家活動",
+        tone: isBogo ? "hot" : isPoints ? "gold" : "blue",
+        title: `全家｜${rawAlt}`,
+        summary: "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+        detailText: "",
+        coverImage: img,
+        images: [img],
+        items: [],
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: href,
+        source: "全家官網",
+        score: isBogo || isPoints ? 87 : 78
       });
+    }
+  } catch (e) {
+    console.warn("[FamilyMart] err:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
+// 3. 原價屋 Coolpc 官網促銷（含高清活動大海報圖）
+// ============================================================================
+async function scrapeCoolpc(todayIso) {
+  const out = [];
+  try {
+    const html = await fetchText("https://www.coolpc.com.tw/tw/");
+    const articles = html.split(/<article/i).slice(1, 25);
+    const seen = new Set();
+    for (const art of articles) {
+      if (out.length >= 10) break;
+      const linkM = art.match(/<a[^>]*href=["']([^"']+)["'][^>]*title=["']([^"']{5,140})["']/i);
+      if (!linkM) continue;
+      let href = linkM[1];
+      const title = decodeHtml(linkM[2]);
+      if (seen.has(href)) continue;
+      if (/^【開箱】/.test(title) && !/送|促銷|特價|限量|折|0\s*元/.test(title)) continue;
+      if (!/促銷|特價|限量|送|0\s*元|折|優惠|活動|下殺|搶購|組合|商城/.test(title)) continue;
+      seen.add(href);
+
+      const imgM = art.match(/src=["']([^"']*wp-content\/uploads\/[^"']+)["']/i);
+      let img = imgM ? imgM[1] : "";
+      if (img.startsWith("/")) img = `https://www.coolpc.com.tw${img}`;
+      if (href.startsWith("/")) href = `https://www.coolpc.com.tw${href}`;
+
+      const badge = /0\s*元送|直接送/.test(title) ? "0元加碼送" : /送/.test(title) ? "買就送好禮" : "原價屋促銷";
+      out.push({
+        brand: "原價屋 Coolpc",
+        domains: ["coolpc.com.tw"],
+        category: "3C硬體",
+        badge,
+        tone: /0\s*元/.test(title) ? "hot" : "blue",
+        title,
+        summary: "原價屋官方限量硬體促銷／贈品活動，點開可放大查看完整促銷海報與型號規格。",
+        detailText: "",
+        coverImage: img,
+        images: img ? [img] : [],
+        items: [],
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: href,
+        source: "原價屋官網",
+        score: 86
+      });
+    }
+  } catch (e) {
+    console.warn("[Coolpc] err:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
+// 4. PTT 省錢版 / 電蝦版 高熱度情報（自動進內文抓 Imgur/meee DM 海報圖！）
+// ============================================================================
+async function scrapePttRichDeals(todayIso) {
+  const candidates = [];
+  for (const [board, label, defCat] of [
+    ["Lifeismoney", "PTT省錢版", "電商網購"],
+    ["PC_Shopping", "PTT電蝦版", "3C硬體"]
+  ]) {
+    let url = `https://www.ptt.cc/bbs/${board}/index.html`;
+    for (let p = 0; p < 3 && url; p++) {
+      const html = await fetchText(url);
+      if (!html) break;
+      for (const blk of html.split('<div class="r-ent">').slice(1)) {
+        const m = blk.match(/<div class="title">[\s\S]*?<a href="([^"]+)">([^<]+)<\/a>/);
+        if (!m) continue;
+        const raw = decodeHtml(m[2]);
+        if (!/^\[情報\]/.test(raw)) continue;
+        if (/重複待刪|已結束|已領完|額滿|已滿|已售完|已搶完|失效|開寶箱|簽到|集章|[1-9]\s*蝦幣|動物園|捐血|油價|彩券行|藝術園區|捷運點/.test(raw)) continue;
+        const cleanTitle = raw.replace(/^\[情報\]\s*/, "").trim();
+        if (board === "PC_Shopping" && !/特價|促銷|折|送|原價屋|欣亞|史低|下殺|降價|優惠/.test(cleanTitle)) continue;
+        const heat = blk.match(/<div class="nrec">(?:<span[^>]*>([^<]+)<\/span>)?<\/div>/)?.[1] || "";
+        const heatNum = heat === "爆" ? 100 : Number(heat) || 0;
+        if (heatNum < 8) continue; // Only keep genuinely popular deals!
+        candidates.push({
+          board,
+          source: label,
+          defCat,
+          heat,
+          heatNum,
+          title: cleanTitle,
+          url: `https://www.ptt.cc${m[1]}`
+        });
+      }
+      const prev = html.match(/<a class="btn wide" href="(\/bbs\/[^"]+\/index\d+\.html)">&lsaquo; 上頁<\/a>/);
+      url = prev ? `https://www.ptt.cc${prev[1]}` : null;
     }
   }
 
-  // 3. Google News Taiwan RSS (5-category coverage so AI has fresh verified headlines)
-  const newsQueries = [
-    "7-11 全家 買一送一 優惠",
-    "全聯 家樂福 好市多 LOPIA 優惠 特價",
-    "蝦皮 momo 酷澎 折價券 優惠碼",
-    "星巴克 麥當勞 肯德基 必勝客 買一送一 優惠代碼"
-  ];
+  candidates.sort((a, b) => b.heatNum - a.heatNum);
+  const top = candidates.slice(0, 16);
+  const out = [];
+
   await Promise.all(
-    newsQueries.map(async (q) => {
-      const xml = await fetchText(
-        `https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:7d")}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant`
-      );
-      if (!xml) return;
-      const re = /<item>([\s\S]*?)<\/item>/g;
-      let m;
-      let n = 0;
-      while ((m = re.exec(xml)) !== null && n < 5) {
-        const t = m[1].match(/<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/)?.[1];
-        const l = m[1].match(/<link>([\s\S]*?)<\/link>/)?.[1];
-        if (!t || !l) continue;
-        signals.push({ source: "新聞快訊", heat: "", title: decodeHtml(t), url: l.trim() });
-        n++;
+    top.map(async (c) => {
+      const html = await fetchText(c.url);
+      if (!html) return;
+      const mainIdx = html.indexOf('id="main-content"');
+      const endIdx = html.indexOf('<span class="f2">※ 發信站', mainIdx);
+      let chunk = mainIdx >= 0 ? html.slice(mainIdx, endIdx > mainIdx ? endIdx : mainIdx + 6500) : "";
+      chunk = chunk.replace(/<div class="article-meta[^"]*">[\s\S]*?<\/div>/g, "");
+
+      // Extract real embedded flyer/coupon images (imgur, meee, duk.tw, official .jpg/.png/.webp)
+      const imgSet = new Set();
+      for (const im of chunk.matchAll(/https?:\/\/[^\s"'<>]+\.(?:jpg|jpeg|png|webp)(?:\?[^\s"'<>]*)?/gi)) {
+        imgSet.add(im[0].replace(/^http:\/\//i, "https://"));
       }
+      for (const im of chunk.matchAll(/https?:\/\/(?:i\.)?imgur\.com\/([A-Za-z0-9]{5,10})(?![A-Za-z0-9.])/g)) {
+        imgSet.add(`https://i.imgur.com/${im[1]}.jpg`);
+      }
+
+      const bodyText = stripHtmlTags(chunk).slice(0, 750);
+      const codes = [];
+      const codeRe = /(?:優惠碼|折扣碼|輸入代碼|優惠代碼|代碼|序號)\s*[:：為是「『【(\[]?\s*([A-Za-z0-9_-]{4,18})/gi;
+      let cm;
+      while ((cm = codeRe.exec(bodyText)) !== null) {
+        if (!/^(https?|html|index|202\d)$/i.test(cm[1])) codes.push(cm[1]);
+      }
+
+      const imgs = Array.from(imgSet).slice(0, 6);
+      out.push({
+        brand: detectBrandName(c.title) || c.source,
+        domains: [],
+        category: detectCat(c.title, c.defCat),
+        badge: c.heat === "爆" ? "🔥 爆推神單" : `推文 ${c.heat}`,
+        tone: c.heat === "爆" ? "hot" : "gold",
+        title: c.title,
+        summary: bodyText.split("\n").filter((l) => l.length > 6 && !l.startsWith("http")).slice(0, 2).join(" · ").slice(0, 100) || "PTT 網友高推數實測優惠情報，點開查看完整內文與附圖。",
+        detailText: bodyText,
+        coverImage: imgs[0] || "",
+        images: imgs,
+        items: [],
+        codes: Array.from(new Set(codes)).slice(0, 4),
+        startDate: todayIso,
+        endDate: "",
+        url: c.url,
+        source: c.source,
+        score: c.heat === "爆" ? 94 : 74 + Math.min(18, Math.floor(c.heatNum / 4))
+      });
     })
   );
 
-  return signals.slice(0, 55);
+  return out;
 }
 
+function detectBrandName(t) {
+  const map = [
+    [/7-?11|小七/i, "7-ELEVEN"], [/全家/i, "全家"], [/萊爾富/i, "萊爾富"],
+    [/lopia|樂比亞/i, "LOPIA"], [/全聯/i, "全聯"], [/家樂福/i, "家樂福"], [/好市多|costco/i, "好市多"],
+    [/原價屋/i, "原價屋"], [/欣亞/i, "欣亞數位"], [/蝦皮/i, "蝦皮購物"], [/momo/i, "momo"],
+    [/pchome|電腦家/i, "PChome"], [/酷澎|coupang/i, "酷澎"], [/麥當勞/i, "麥當勞"],
+    [/肯德基|kfc/i, "肯德基"], [/必勝客/i, "必勝客"], [/星巴克/i, "星巴克"], [/漢堡王/i, "漢堡王"]
+  ];
+  for (const [re, name] of map) if (re.test(t)) return name;
+  return "";
+}
+
+function detectCat(t, def = "電商網購") {
+  if (/7-?11|小七|全家|萊爾富|ok超商|咖啡.*寄杯/i.test(t)) return "超商";
+  if (/lopia|全聯|家樂福|好市多|costco|大潤發|愛買/i.test(t)) return "超市量販";
+  if (/原價屋|欣亞|顯卡|rtx|ssd|記憶體|螢幕|鍵盤|筆電|主機板|電競/i.test(t)) return "3C硬體";
+  if (/麥當勞|肯德基|必勝客|星巴克|漢堡王|摩斯|拿坡里|薯條|炸雞|披薩/i.test(t)) return "餐飲咖啡";
+  return def;
+}
+
+// ============================================================================
+// 5. Multi-Pass Gemini AI Deep Curation (4 Focused Category Passes -> ~36+ Deals)
+// ============================================================================
 function parseJsonArraySafely(rawText) {
   let cleaned = String(rawText || "").trim();
   cleaned = cleaned.replace(/^```json\s*/i, "").replace(/^```\s*/i, "").replace(/\s*```$/i, "").trim();
   const start = cleaned.indexOf("[");
   const end = cleaned.lastIndexOf("]");
-  if (start === -1 || end <= start) {
-    throw new Error("No JSON array found in response: " + cleaned.slice(0, 240));
-  }
-  let slice = cleaned.slice(start, end + 1);
-  // Remove trailing commas before ] or }
-  slice = slice.replace(/,\s*([\]}])/g, "$1");
-  return JSON.parse(slice);
+  if (start === -1 || end <= start) throw new Error("No JSON array");
+  return JSON.parse(cleaned.slice(start, end + 1).replace(/,\s*([\]}])/g, "$1"));
 }
 
-async function callGeminiOnce(apiKey, model, prompt, useSearch) {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
-  const body = {
-    contents: [{ parts: [{ text: prompt }] }],
-    generationConfig: {
-      temperature: 0.2,
-      maxOutputTokens: 12000
-    }
-  };
-  if (model.includes("2.5")) {
-    body.generationConfig.thinkingConfig = { thinkingBudget: 0 };
-  }
-  if (useSearch) {
-    body.tools = [{ google_search: {} }];
-  } else {
-    body.generationConfig.responseMimeType = "application/json";
-  }
-
-  const resp = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body)
-  });
-
-  if (!resp.ok) {
-    const errTxt = await resp.text();
-    throw new Error(`${model} (search=${useSearch}) HTTP ${resp.status}: ${errTxt.slice(0, 300)}`);
-  }
-
-  const data = await resp.json();
-  const rawText = (data?.candidates?.[0]?.content?.parts || [])
-    .map((p) => p.text || "")
-    .join("\n")
-    .trim();
-  if (!rawText) {
-    throw new Error(`${model} returned empty text (finishReason=${data?.candidates?.[0]?.finishReason})`);
-  }
-  return parseJsonArraySafely(rawText);
-}
-
-async function curateWithGemini(apiKey, todayInfo, rawSignals) {
-  const prompt = `你是台灣最專業的「省錢優惠總編輯」。今天是台灣時間 ${todayInfo.isoDate}（星期${todayInfo.weekday}）。
-
-請結合「即時資訊」與下方我抓到的原始情報，整理出一份「今天（${todayInfo.isoDate}）確定有效，或未來 7 天內即將開始」的台灣大型精選優惠清單。
-
-【必須涵蓋這 5 大分類，每類精選 3～5 筆真正有感的大優惠，總計 16～24 筆】
-1. 電商網購（蝦皮購物、momo、PChome、酷澎 Coupang）
-2. 超商（7-ELEVEN、全家、萊爾富）
-3. 超市量販（全聯、家樂福、好市多 Costco、LOPIA 樂比亞）
-4. 3C硬體（原價屋、欣亞數位、3C 大促）
-5. 餐飲咖啡（星巴克買一送一、麥當勞、肯德基、必勝客）
-
-【嚴格品質紅線】
-- 絕不收錄已經過期（endDate 早於 ${todayInfo.isoDate}）的舊活動。
-- 絕不收錄小額廢文（簽到、5 蝦幣、開寶箱、捐血、動物園、油價、產業分析新聞、八卦）。
-- 同品牌重複的咖啡買一送一請合併成 1 筆總整理卡片。
-- "summary" 寫 35 字以內白話重點與使用門檻（例如：需於 App 領券、滿 $999 折 $100）。
-- "codes" 放確定的優惠碼／5 碼代碼（不確定就放 []，絕不瞎編）。
-- "domains" 放主網域陣列（如 ["shopee.tw"]、["coolpc.com.tw"]、["momoshop.com.tw"]）。
-- "tone" 只能是 "hot"、"gold"、"blue"。
-- "badge" 限 2～6 個中文字（如 "買一送一"、"買12送6"、"85折券"、"0元送"、"滿額現折"）。
-
-【今日即時原始情報】
-${JSON.stringify(rawSignals)}
-
-請「只輸出純 JSON 陣列」，不要加任何說明文字：
-[{"brand":"7-ELEVEN","domains":["7-11.com.tw"],"category":"超商","badge":"買一送一","tone":"hot","title":"標題28字內","summary":"一句話重點與門檻","codes":[],"startDate":"${todayInfo.isoDate}","endDate":"YYYY-MM-DD","url":"https://...","source":"官方活動 / PTT省錢版 / 原價屋官網","score":90}]`;
-
+async function callGeminiPass(apiKey, prompt) {
   const attempts = [
     { model: "gemini-2.5-flash", useSearch: true },
     { model: "gemini-2.5-flash", useSearch: false },
     { model: "gemini-2.0-flash", useSearch: false }
   ];
-
   let lastErr;
   for (const att of attempts) {
     try {
-      console.log(`[DealPulse Cloud] Trying ${att.model} (google_search=${att.useSearch})...`);
-      const list = await callGeminiOnce(apiKey, att.model, prompt, att.useSearch);
-      console.log(`[DealPulse Cloud] Success with ${att.model} (google_search=${att.useSearch}) -> ${list.length} raw items`);
-      return list;
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${att.model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+      const body = {
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.2, maxOutputTokens: 8192 }
+      };
+      if (att.model.includes("2.5")) body.generationConfig.thinkingConfig = { thinkingBudget: 0 };
+      if (att.useSearch) body.tools = [{ google_search: {} }];
+      else body.generationConfig.responseMimeType = "application/json";
+
+      const resp = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const data = await resp.json();
+      const txt = (data?.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("\n").trim();
+      if (!txt) throw new Error("Empty text");
+      return parseJsonArraySafely(txt);
     } catch (e) {
-      console.warn(`[DealPulse Cloud] Attempt failed: ${e.message}`);
       lastErr = e;
     }
   }
-  throw lastErr || new Error("All Gemini attempts failed");
+  console.warn("[Gemini Pass Failed]:", lastErr?.message);
+  return [];
 }
 
-function sanitizeDeals(rawList, todayIso) {
+async function runMultiCategoryAi(apiKey, todayInfo) {
+  const passes = [
+    {
+      category: "電商網購",
+      focus: "蝦皮購物（免運日/18號/25號商城券/信用卡回饋）、momo購物網（折價券/登記送mo幣）、PChome 24h、酷澎 Coupang（火箭速配折扣）、博客來會員日",
+      count: "8～10 筆"
+    },
+    {
+      category: "超商",
+      focus: "7-ELEVEN（CITY CAFE買一送一/行動隨時取寄杯買多送多/當期精品集點送贈品明細/超值五六日）、全家（康康五買一送一/隨買跨店取/霜淇淋特價）、萊爾富咖啡買一送一",
+      count: "8～10 筆（若為7-11當期集點送，請在 items 列出主要換購贈品與點數加價金額！）"
+    },
+    {
+      category: "超市量販",
+      focus: "好市多 Costco（當期會員皮夾/線上特惠重點商品清單）、家樂福（當期量販DM買一送一/滿額9折/集點換購）、LOPIA 樂比亞台灣（各分店近期黑毛和牛/肉之日/壽司披薩特價檔期）、大潤發",
+      count: "8～10 筆（請在 items 列出該檔期 3～6 項代表性特價商品與價格！）"
+    },
+    {
+      category: "餐飲咖啡",
+      focus: "星巴克（好友分享買一送一日期與時段）、麥當勞（APP全球版買一送一/歡樂送優惠碼/甜心卡1+1）、肯德基（最新真實5碼優惠券代碼與套餐組合價）、必勝客（最新真實5碼優惠代碼與買大送大）、漢堡王優惠券",
+      count: "8～10 筆（請在 items 列出具體優惠品項組合與特價金額！）"
+    }
+  ];
+
+  const results = await Promise.all(
+    passes.map((p) => {
+      const prompt = `你是台灣省錢優惠總編輯。今天是台灣時間 ${todayInfo.isoDate}（星期${todayInfo.weekday}）。
+請透過 Google 即時搜尋，專門針對【${p.category}】整理出 ${p.count} 今天（${todayInfo.isoDate}）確定有效或未來 7 天內即將開跑的台灣大型優惠活動。
+重點通路：${p.focus}
+
+【嚴格規則】
+1. 絕不收錄 endDate 早於 ${todayInfo.isoDate} 的過期活動。
+2. "codes" 只能放 100% 真實官方公佈的代碼（如肯德基真實5碼數字、麥當勞歡樂送真實代碼）；若無確定代碼請務必放空陣列 []，嚴禁自行編造英文代碼！
+3. 每筆請盡量在 "items" 陣列附上 3～6 個具體重點品項/換購贈品明細：[{"name":"品項或贈品名","sub":"規格或條件","price":"特價或點數加價"}]，讓用戶打開就能看到完整優惠內容！
+4. "tone" 為 "hot"、"gold" 或 "blue"；"badge" 限 2～6 字（如 "買一送一"、"集點換購"、"會員特惠"、"滿額現折"）。
+
+只輸出純 JSON 陣列：
+[{"brand":"品牌","domains":["主網域"],"category":"${p.category}","badge":"買一送一","tone":"hot","title":"標題28字內","summary":"45字內活動重點與門檻","items":[{"name":"品項","sub":"說明","price":"特價"}],"codes":[],"startDate":"${todayInfo.isoDate}","endDate":"YYYY-MM-DD","url":"https://官方或活動網址","source":"官方活動查證","score":88}]`;
+      return callGeminiPass(apiKey, prompt);
+    })
+  );
+
+  return results.flat();
+}
+
+function normalizeAllDeals(allRaw, todayIso) {
   const validCats = new Set(["電商網購", "超商", "超市量販", "3C硬體", "餐飲咖啡"]);
   const validTones = new Set(["hot", "gold", "blue", "neutral"]);
   const seen = new Set();
   const out = [];
 
-  for (let i = 0; i < rawList.length; i++) {
-    const d = rawList[i];
+  for (let i = 0; i < allRaw.length; i++) {
+    const d = allRaw[i];
     if (!d || !d.title || !d.brand) continue;
     const endDate = typeof d.endDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d.endDate) ? d.endDate : "";
     const startDate = typeof d.startDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d.startDate) ? d.startDate : todayIso;
     if (endDate && endDate < todayIso) continue;
 
-    const key = `${d.brand}|${String(d.title).slice(0, 14)}`;
+    const key = `${d.brand}|${String(d.title).replace(/\s+/g, "").slice(0, 32)}`;
     if (seen.has(key)) continue;
     seen.add(key);
 
-    const url = typeof d.url === "string" && /^https?:\/\//i.test(d.url) ? d.url : "https://www.ptt.cc/bbs/Lifeismoney/index.html";
+    const images = Array.isArray(d.images) ? d.images.filter((u) => /^https?:\/\//i.test(u)).slice(0, 8) : [];
+    const coverImage = d.coverImage && /^https?:\/\//i.test(d.coverImage) ? d.coverImage : images[0] || "";
+    const items = Array.isArray(d.items)
+      ? d.items
+          .filter((it) => it && it.name)
+          .map((it) => ({
+            name: String(it.name).slice(0, 60),
+            sub: String(it.sub || "").slice(0, 50),
+            price: String(it.price || "").slice(0, 45),
+            image: it.image && /^https?:\/\//i.test(it.image) ? it.image : ""
+          }))
+          .slice(0, 24)
+      : [];
+
     out.push({
-      id: `ai_${todayIso.replace(/-/g, "")}_${i}`,
+      id: `dp_${todayIso.replace(/-/g, "")}_${i}`,
       brand: String(d.brand).slice(0, 20),
       domains: Array.isArray(d.domains) ? d.domains.map((x) => String(x).toLowerCase()).slice(0, 4) : [],
-      category: validCats.has(d.category) ? d.category : "電商網購",
+      category: validCats.has(d.category) ? d.category : detectCat(d.title),
       badge: String(d.badge || "限時優惠").slice(0, 10),
       tone: validTones.has(d.tone) ? d.tone : "hot",
-      title: String(d.title).trim().slice(0, 80),
-      summary: String(d.summary || "").trim().slice(0, 120),
+      title: String(d.title).trim().slice(0, 85),
+      summary: String(d.summary || "").trim().slice(0, 130),
+      detailText: String(d.detailText || "").trim().slice(0, 900),
+      coverImage,
+      images,
+      items,
       codes: Array.isArray(d.codes) ? d.codes.map((c) => String(c).trim()).filter(Boolean).slice(0, 5) : [],
       startDate,
       endDate,
-      url,
-      source: String(d.source || "AI精選整理").slice(0, 24),
-      score: Number.isFinite(Number(d.score)) ? Number(d.score) : 70
+      url: typeof d.url === "string" && /^https?:\/\//i.test(d.url) ? d.url : "https://www.ptt.cc/bbs/Lifeismoney/index.html",
+      source: String(d.source || "官方活動").slice(0, 24),
+      score: Number.isFinite(Number(d.score)) ? Number(d.score) : 78
     });
   }
 
@@ -270,9 +679,7 @@ function sanitizeDeals(rawList, todayIso) {
 
 async function main() {
   const todayInfo = getTaiwanDateInfo();
-  console.log(`[DealPulse Cloud] Running for ${todayInfo.isoDate} (週${todayInfo.weekday})...`);
-  const rawSignals = await gatherRawSignals();
-  console.log(`[DealPulse Cloud] Gathered ${rawSignals.length} raw signals (PTT + Coolpc + News RSS).`);
+  console.log(`[DealPulse v3] Running for ${todayInfo.isoDate} (週${todayInfo.weekday})...`);
 
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
@@ -280,28 +687,40 @@ async function main() {
     process.exit(1);
   }
 
-  const aiList = await curateWithGemini(apiKey, todayInfo, rawSignals);
-  const cleanDeals = sanitizeDeals(aiList, todayInfo.isoDate);
-  console.log(`[DealPulse Cloud] Validated ${cleanDeals.length} clean active/upcoming deals.`);
+  const [pxDeals, fmDeals, coolDeals, pttDeals, aiDeals] = await Promise.all([
+    scrapePxMart(todayInfo.isoDate),
+    scrapeFamilyMart(todayInfo.isoDate),
+    scrapeCoolpc(todayInfo.isoDate),
+    scrapePttRichDeals(todayInfo.isoDate),
+    runMultiCategoryAi(apiKey, todayInfo)
+  ]);
 
-  if (cleanDeals.length < 3) {
-    throw new Error(`Too few valid deals (${cleanDeals.length}); refusing to overwrite docs/deals.json`);
+  console.log(
+    `[DealPulse v3] Counts -> PXMart:${pxDeals.length}, FamilyMart:${fmDeals.length}, Coolpc:${coolDeals.length}, PTT:${pttDeals.length}, AI-4Pass:${aiDeals.length}`
+  );
+
+  const combined = normalizeAllDeals([...pxDeals, ...coolDeals, ...fmDeals, ...pttDeals, ...aiDeals], todayInfo.isoDate);
+  const withVisuals = combined.filter((d) => d.coverImage || d.items.length > 0).length;
+  console.log(`[DealPulse v3] Final total: ${combined.length} deals (${withVisuals} with images/item catalogs).`);
+
+  if (combined.length < 15) {
+    throw new Error(`Too few deals (${combined.length}); aborting overwrite`);
   }
 
   const payload = {
-    schemaVersion: 2,
+    schemaVersion: 3,
     updatedAt: todayInfo.isoTimestamp,
     dateStr: todayInfo.isoDate,
-    count: cleanDeals.length,
-    deals: cleanDeals
+    count: combined.length,
+    deals: combined
   };
 
   fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
   fs.writeFileSync(OUT_FILE, JSON.stringify(payload, null, 2), "utf8");
-  console.log(`[DealPulse Cloud] Wrote ${OUT_FILE} successfully!`);
+  console.log(`[DealPulse v3] Wrote ${OUT_FILE} successfully!`);
 }
 
 main().catch((err) => {
-  console.error("[DealPulse Cloud] FATAL:", err.message);
+  console.error("[DealPulse v3] FATAL:", err.message);
   process.exit(1);
 });
