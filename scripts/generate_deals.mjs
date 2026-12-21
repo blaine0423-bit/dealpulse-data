@@ -599,9 +599,11 @@ async function runMultiCategoryAi(apiKey, todayInfo) {
     }
   ];
 
-  const results = await Promise.all(
-    passes.map((p) => {
-      const prompt = `你是台灣省錢優惠總編輯。今天是台灣時間 ${todayInfo.isoDate}（星期${todayInfo.weekday}）。
+  const results = [];
+  for (let i = 0; i < passes.length; i++) {
+    const p = passes[i];
+    if (i > 0) await new Promise((r) => setTimeout(r, 2500));
+    const prompt = `你是台灣省錢優惠總編輯。今天是台灣時間 ${todayInfo.isoDate}（星期${todayInfo.weekday}）。
 請透過 Google 即時搜尋，專門針對【${p.category}】整理出 ${p.count} 今天（${todayInfo.isoDate}）確定有效或未來 7 天內即將開跑的台灣大型優惠活動。
 重點通路：${p.focus}
 
@@ -613,11 +615,12 @@ async function runMultiCategoryAi(apiKey, todayInfo) {
 
 只輸出純 JSON 陣列：
 [{"brand":"品牌","domains":["主網域"],"category":"${p.category}","badge":"買一送一","tone":"hot","title":"標題28字內","summary":"45字內活動重點與門檻","items":[{"name":"品項","sub":"說明","price":"特價"}],"codes":[],"startDate":"${todayInfo.isoDate}","endDate":"YYYY-MM-DD","url":"https://官方或活動網址","source":"官方活動查證","score":88}]`;
-      return callGeminiPass(apiKey, prompt);
-    })
-  );
+    const arr = await callGeminiPass(apiKey, prompt);
+    console.log(`[AI Pass ${i + 1}/4: ${p.category}] got ${arr.length} deals`);
+    results.push(...arr);
+  }
 
-  return results.flat();
+  return results;
 }
 
 function normalizeAllDeals(allRaw, todayIso) {
