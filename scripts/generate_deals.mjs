@@ -662,6 +662,76 @@ async function scrapeCostco(todayIso) {
 }
 
 // ============================================================================
+// 3G. LOPIA 台灣樂比亞（官方 IG 連結 ＋ 台灣真實優惠情報過濾）
+// ============================================================================
+async function scrapeLopiaTaiwan(todayIso) {
+  const out = [];
+  const igUrl = "https://www.instagram.com/lopia_taiwan_official/";
+  const day = Number(todayIso.slice(8, 10)) || 1;
+  const nearMeatDay = day >= 24 && day <= 29;
+
+  out.push({
+    brand: "LOPIA",
+    domains: ["instagram.com"],
+    category: "超市量販",
+    badge: nearMeatDay ? "29號肉之日" : "官方 IG 快訊",
+    tone: "hot",
+    title: nearMeatDay
+      ? "LOPIA 台灣樂比亞｜每月 29 號「肉之日」和牛精肉限定特價（點開看官方 IG）"
+      : "LOPIA 台灣樂比亞｜各分店當日黑毛和牛、現烤披薩與壽司即時特價（官方 IG）",
+    summary: "LOPIA 台灣最新限時特賣與各分店（南港／宏匯／中和／桃園／台中／高雄巨蛋）當日海報皆同步發布於台灣官方 IG。",
+    detailText:
+      "LOPIA 台灣樂比亞各分店最新特價（黑毛和牛、每週熟食、現烤披薩、每月 29 號肉之日）皆於官方 Instagram (@lopia_taiwan_official) 即時公告。\n\n台灣主要分店：LaLaport南港店、新莊宏匯店、Global Mall新北中和店、桃園春日店、LaLaport台中店、高雄漢神巨蛋店。\n\n點擊下方按鈕直達 LOPIA 台灣官方 IG 查看最新貼文與限時動態！",
+    coverImage: "",
+    images: [],
+    items: [],
+    codes: [],
+    startDate: todayIso,
+    endDate: "",
+    url: igUrl,
+    source: "LOPIA 台灣官方 IG",
+    score: nearMeatDay ? 92 : 85
+  });
+
+  // Also check Google News Taiwan RSS for genuine positive LOPIA Taiwan promos (e.g. JCB x LOPIA, new store opening deals)
+  try {
+    const q = encodeURIComponent("LOPIA 台灣 優惠 OR 開幕 OR 刷卡回饋 OR JCB when:30d");
+    const xml = await fetchText(`https://news.google.com/rss/search?q=${q}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant`, 8000);
+    const noiseRe = /盛況不再|沒人搶|沒人排隊|沒人捧場|冷清|致命|勸退|買到撞到|傻眼|炎上|道歉|漲價|出事/;
+    for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+      if (out.length >= 3) break;
+      const blk = m[1];
+      const tM = blk.match(/<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/);
+      const lM = blk.match(/<link>([\s\S]*?)<\/link>/);
+      if (!tM || !lM) continue;
+      const rawTitle = decodeHtml(tM[1]).replace(/\s*-\s*[^-]{2,24}$/, "").trim();
+      if (!rawTitle || noiseRe.test(rawTitle) || !/優惠|好康|回饋|特價|開幕|折|買一送一|送/i.test(rawTitle)) continue;
+      out.push({
+        brand: "LOPIA",
+        domains: ["instagram.com"],
+        category: "超市量販",
+        badge: "LOPIA 優惠",
+        tone: "gold",
+        title: rawTitle,
+        summary: "台灣媒體報導之 LOPIA 樂比亞近期合作回饋／門市優惠資訊，點開查看報導或前往官方 IG。",
+        detailText: `${rawTitle}\n\n可點擊下方按鈕查看相關資訊，或前往 LOPIA 台灣官方 IG (@lopia_taiwan_official) 確認各分店最新公告。`,
+        coverImage: "",
+        images: [],
+        items: [],
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: lM[1].trim(),
+        source: "LOPIA 台灣快訊",
+        score: 82
+      });
+    }
+  } catch (_) {}
+
+  return out;
+}
+
+// ============================================================================
 // 4. PTT 省錢版 / 電蝦版 高熱度情報（自動進內文抓 Imgur/meee DM 海報圖！）
 // ============================================================================
 async function scrapePttRichDeals(todayIso) {
@@ -876,7 +946,7 @@ const VERIFIED_BRAND_URLS = [
   [/全聯|大潤發|大全聯/i, "https://www.pxmart.com.tw/campaign/life-will"],
   [/家樂福/i, "https://www.carrefour.com.tw/catalog/"],
   [/好市多|costco/i, "https://www.costco.com.tw/c/whats-new"],
-  [/lopia|樂比亞/i, "https://lopia.jp/shops"],
+  [/lopia|樂比亞/i, "https://www.instagram.com/lopia_taiwan_official/"],
   [/7-?11|7-?eleven|小七/i, "https://www.7-11.com.tw/event/index.aspx"],
   [/全家|familymart/i, "https://www.family.com.tw/Marketing/"],
   [/萊爾富/i, "https://www.hilife.com.tw/"],
@@ -984,7 +1054,7 @@ async function main() {
     process.exit(1);
   }
 
-  const [pxDeals, fmDeals, coolDeals, sbDeals, mcdDeals, phDeals, bkDeals, coDeals, pttDeals, aiDeals] = await Promise.all([
+  const [pxDeals, fmDeals, coolDeals, sbDeals, mcdDeals, phDeals, bkDeals, coDeals, lopiaDeals, pttDeals, aiDeals] = await Promise.all([
     scrapePxMart(todayInfo.isoDate),
     scrapeFamilyMart(todayInfo.isoDate),
     scrapeCoolpc(todayInfo.isoDate),
@@ -993,16 +1063,17 @@ async function main() {
     scrapePizzaHut(todayInfo.isoDate),
     scrapeBurgerKing(todayInfo.isoDate),
     scrapeCostco(todayInfo.isoDate),
+    scrapeLopiaTaiwan(todayInfo.isoDate),
     scrapePttRichDeals(todayInfo.isoDate),
     runMultiCategoryAi(apiKey, todayInfo)
   ]);
 
   console.log(
-    `[DealPulse v5] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PH:${phDeals.length}, BK:${bkDeals.length}, Costco:${coDeals.length}, PTT:${pttDeals.length}, AI:${aiDeals.length}`
+    `[DealPulse v5.2] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PH:${phDeals.length}, BK:${bkDeals.length}, Costco:${coDeals.length}, LOPIA:${lopiaDeals.length}, PTT:${pttDeals.length}, AI:${aiDeals.length}`
   );
 
   // Count how many real official poster deals each brand already has
-  const directVisuals = [...pxDeals, ...bkDeals, ...phDeals, ...coDeals, ...sbDeals, ...mcdDeals, ...coolDeals, ...fmDeals, ...pttDeals];
+  const directVisuals = [...pxDeals, ...bkDeals, ...phDeals, ...coDeals, ...sbDeals, ...mcdDeals, ...coolDeals, ...fmDeals, ...lopiaDeals, ...pttDeals];
   const visualCountByBrand = new Map();
   for (const d of directVisuals) {
     if (d.coverImage && d.brand) {
