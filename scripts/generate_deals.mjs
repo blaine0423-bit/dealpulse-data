@@ -532,6 +532,136 @@ async function scrapeMcDonalds(todayIso) {
 }
 
 // ============================================================================
+// 3D. 必勝客 PizzaHut 台灣官網促銷海報（官方 460px 活動圖）
+// ============================================================================
+async function scrapePizzaHut(todayIso) {
+  const out = [];
+  try {
+    const html = await fetchText("https://www.pizzahut.com.tw/promotions/");
+    const re = /<a[^>]*href=["']([^"']+)["'][^>]*>[\s\S]{0,600}?(https:\/\/img\.pizzahut\.com\.tw\/w460\/[^\s"']+\.jpg)[\s\S]{0,400}?class="pro-li-name">([^<]+)</gi;
+    const seen = new Set();
+    let m;
+    while ((m = re.exec(html)) !== null && out.length < 8) {
+      const title = decodeHtml(m[3]).trim();
+      const img = m[2].trim();
+      if (!title || seen.has(title)) continue;
+      seen.add(title);
+      const href = m[1].startsWith("http") ? m[1] : `https://www.pizzahut.com.tw/promotions/${m[1].replace(/^\/+/, "")}`;
+      const isHot = /送大比薩|半價|買大送大|折|\$\d+/.test(title);
+      out.push({
+        brand: "必勝客",
+        domains: ["pizzahut.com.tw"],
+        category: "餐飲咖啡",
+        badge: /送大比薩|買大送大/.test(title) ? "買大送大" : /半價/.test(title) ? "限時半價" : "必勝客特惠",
+        tone: isHot ? "hot" : "gold",
+        title: `必勝客｜${title}`,
+        summary: "必勝客台灣官方當期主打比薩／套餐促銷海報，點開可放大看海報或直達官網訂購。",
+        detailText: `必勝客官方主打優惠：${title}\n\n請點右上角「官方頁面」查看完整適用門市與訂購辦法。`,
+        coverImage: img,
+        images: [img],
+        items: [],
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: href,
+        source: "必勝客官網",
+        score: isHot ? 90 : 82
+      });
+    }
+  } catch (e) {
+    console.warn("[PizzaHut] err:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
+// 3E. 漢堡王 BurgerKing 台灣官網「激省優惠券」整張官方大海報
+// ============================================================================
+async function scrapeBurgerKing(todayIso) {
+  const out = [];
+  try {
+    const html = await fetchText("https://www.burgerking.com.tw/coupon");
+    const m = html.match(/id=["']imgcoupon["'][^>]*src=["'](https?:\/\/[^"']+)["']/i) || html.match(/src=["'](https:\/\/burgerkingimage\.azureedge\.net\/picsave\/[^"']+)["']/i);
+    if (m && m[1]) {
+      out.push({
+        brand: "漢堡王",
+        domains: ["burgerking.com.tw"],
+        category: "餐飲咖啡",
+        badge: "整張優惠券",
+        tone: "hot",
+        title: "漢堡王｜當期官方「激省優惠券」整張完整大海報（買一送一／超值餐）",
+        summary: "漢堡王官網同步更新之完整激省優惠券大海報，點開支援 250% 放大直接看全部品項與代碼！",
+        detailText: "漢堡王台灣官方當期「激省優惠券」完整海報，內含買一送一、點心組、個人超省餐與雙人激省餐，點擊上方圖片可全螢幕放大查看所有優惠項目。",
+        coverImage: m[1],
+        images: [m[1]],
+        items: [],
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: "https://www.burgerking.com.tw/coupon",
+        source: "漢堡王官網",
+        score: 93
+      });
+    }
+  } catch (e) {
+    console.warn("[BurgerKing] err:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
+// 3F. 好市多 Costco 台灣官網當期線上特惠（官方 REST API 商品圖與折價金額）
+// ============================================================================
+async function scrapeCostco(todayIso) {
+  const out = [];
+  try {
+    const urls = [
+      "https://www.costco.com.tw/rest/v2/taiwan/products/search?fields=FULL&pageSize=24&query=%3Arelevance%3AallCategories%3Ahot-buys&lang=zh_TW&curr=TWD",
+      "https://www.costco.com.tw/rest/v2/taiwan/products/search?fields=FULL&pageSize=24&query=%3Arelevance%3AallCategories%3Awhats-new&lang=zh_TW&curr=TWD"
+    ];
+    let products = [];
+    for (const u of urls) {
+      const j = await fetchJson(u, 10000);
+      const list = (j?.products || []).filter((p) => p && p.name && p.discountPrice?.value > 0);
+      if (list.length > 0) {
+        products = list;
+        break;
+      }
+    }
+    products.sort((a, b) => (b.discountPrice?.value || 0) - (a.discountPrice?.value || 0));
+    for (const p of products.slice(0, 6)) {
+      const rawImg = p.images?.find((im) => im.format === "product" || im.imageType === "PRIMARY")?.url || p.images?.[0]?.url || "";
+      const img = rawImg ? (rawImg.startsWith("http") ? rawImg : `https://www.costco.com.tw${rawImg}`) : "";
+      const discVal = Math.round(p.discountPrice?.value || 0);
+      const priceStr = p.price?.formattedValue || "";
+      const pageUrl = p.url ? (p.url.startsWith("http") ? p.url : `https://www.costco.com.tw${p.url}`) : "https://www.costco.com.tw/c/whats-new";
+      out.push({
+        brand: "好市多",
+        domains: ["costco.com.tw"],
+        category: "超市量販",
+        badge: `現折 $${discVal}`,
+        tone: discVal >= 300 ? "hot" : "gold",
+        title: `好市多｜${p.name}（特價 ${priceStr}，現省 $${discVal}）`,
+        summary: `好市多台灣官網當期特惠商品，原價現折 $${discVal}，線上特價 ${priceStr}。`,
+        detailText: `好市多線上特惠：${p.name}\n線上特價：${priceStr}\n折價金額：現省 $${discVal}`,
+        coverImage: img,
+        images: img ? [img] : [],
+        items: [],
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: pageUrl,
+        source: "好市多官網",
+        score: discVal >= 500 ? 90 : 84
+      });
+    }
+  } catch (e) {
+    console.warn("[Costco] err:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
 // 4. PTT 省錢版 / 電蝦版 高熱度情報（自動進內文抓 Imgur/meee DM 海報圖！）
 // ============================================================================
 async function scrapePttRichDeals(todayIso) {
@@ -809,22 +939,40 @@ async function main() {
     process.exit(1);
   }
 
-  const [pxDeals, fmDeals, coolDeals, sbDeals, mcdDeals, pttDeals, aiDeals] = await Promise.all([
+  const [pxDeals, fmDeals, coolDeals, sbDeals, mcdDeals, phDeals, bkDeals, coDeals, pttDeals, aiDeals] = await Promise.all([
     scrapePxMart(todayInfo.isoDate),
     scrapeFamilyMart(todayInfo.isoDate),
     scrapeCoolpc(todayInfo.isoDate),
     scrapeStarbucks(todayInfo.isoDate),
     scrapeMcDonalds(todayInfo.isoDate),
+    scrapePizzaHut(todayInfo.isoDate),
+    scrapeBurgerKing(todayInfo.isoDate),
+    scrapeCostco(todayInfo.isoDate),
     scrapePttRichDeals(todayInfo.isoDate),
     runMultiCategoryAi(apiKey, todayInfo)
   ]);
 
   console.log(
-    `[DealPulse v4] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PTT:${pttDeals.length}, AI-4Pass:${aiDeals.length}`
+    `[DealPulse v5] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PH:${phDeals.length}, BK:${bkDeals.length}, Costco:${coDeals.length}, PTT:${pttDeals.length}, AI:${aiDeals.length}`
   );
 
+  // Count how many real official poster deals each brand already has
+  const directVisuals = [...pxDeals, ...bkDeals, ...phDeals, ...coDeals, ...sbDeals, ...mcdDeals, ...coolDeals, ...fmDeals, ...pttDeals];
+  const visualCountByBrand = new Map();
+  for (const d of directVisuals) {
+    if (d.coverImage && d.brand) {
+      visualCountByBrand.set(d.brand, (visualCountByBrand.get(d.brand) || 0) + 1);
+    }
+  }
+  // Drop generic text-only AI filler for brands that already have rich official posters (keep AI cards with real promo codes!)
+  const filteredAi = aiDeals.filter((d) => {
+    const hasCodes = Array.isArray(d.codes) && d.codes.length > 0;
+    if (hasCodes) return true;
+    const visCount = visualCountByBrand.get(d.brand) || 0;
+    return visCount < 2;
+  });
+
   // Anti-wipeout protection: preserve still-valid deals from previous docs/deals.json
-  // for any brand/category whose live pass temporarily hit a rate limit
   let prevDeals = [];
   try {
     if (fs.existsSync(OUT_FILE)) {
@@ -835,11 +983,11 @@ async function main() {
     }
   } catch (_) {}
 
-  const freshAll = [...pxDeals, ...sbDeals, ...mcdDeals, ...coolDeals, ...fmDeals, ...pttDeals, ...aiDeals];
+  const freshAll = [...directVisuals, ...filteredAi];
   const freshBrands = new Set(freshAll.map((d) => d.brand));
   const preservedPrev = prevDeals.filter((d) => d.brand && !freshBrands.has(d.brand));
   if (preservedPrev.length > 0) {
-    console.log(`[DealPulse v4] Preserved ${preservedPrev.length} still-valid deals from previous run for brands without fresh hits.`);
+    console.log(`[DealPulse v5] Preserved ${preservedPrev.length} still-valid deals from previous run for brands without fresh hits.`);
   }
 
   const combined = normalizeAllDeals([...freshAll, ...preservedPrev], todayInfo.isoDate);
