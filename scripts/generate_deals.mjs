@@ -838,8 +838,8 @@ async function runMultiCategoryAi(apiKey, todayInfo) {
     },
     {
       category: "超市量販",
-      focus: "好市多 Costco（當期會員皮夾/線上特惠重點商品清單）、家樂福（當期量販DM買一送一/滿額9折/集點換購）、LOPIA 樂比亞台灣（各分店近期黑毛和牛/肉之日/壽司披薩特價檔期）、大潤發",
-      count: "8～10 筆（請在 items 列出該檔期 3～6 項代表性特價商品與價格！）"
+      focus: "好市多 Costco（當期會員皮夾/線上特惠重點商品清單）、家樂福（當期量販DM買一送一/滿額9折/集點換購）、全聯（週末買一送一/PX Pay回饋）",
+      count: "6～8 筆（只收錄有明確官方活動頁的大型優惠，勿憑空編造無官方網頁之促銷）"
     },
     {
       category: "餐飲咖啡",
@@ -876,7 +876,7 @@ const VERIFIED_BRAND_URLS = [
   [/全聯|大潤發|大全聯/i, "https://www.pxmart.com.tw/campaign/life-will"],
   [/家樂福/i, "https://www.carrefour.com.tw/catalog/"],
   [/好市多|costco/i, "https://www.costco.com.tw/c/whats-new"],
-  [/lopia|樂比亞/i, "https://www.google.com/search?q=LOPIA+%E6%A8%82%E6%AF%94%E4%BA%9E+%E5%8F%B0%E7%81%A3+%E6%9C%80%E6%96%B0%E5%84%AA%E6%83%A0+DM"],
+  [/lopia|樂比亞/i, "https://lopia.jp/shops"],
   [/7-?11|7-?eleven|小七/i, "https://www.7-11.com.tw/event/index.aspx"],
   [/全家|familymart/i, "https://www.family.com.tw/Marketing/"],
   [/萊爾富/i, "https://www.hilife.com.tw/"],
