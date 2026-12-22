@@ -858,6 +858,20 @@ function parseJsonArraySafely(rawText) {
   return JSON.parse(cleaned.slice(start, end + 1).replace(/,\s*([\]}])/g, "$1"));
 }
 
+async function resolveGroundingUrl(rawUrl) {
+  if (!rawUrl || !/^https?:\/\//i.test(rawUrl)) return "";
+  const ac = new AbortController();
+  const t = setTimeout(() => ac.abort(), 6000);
+  try {
+    const r = await fetch(rawUrl, { method: "GET", headers: { "User-Agent": UA }, redirect: "follow", signal: ac.signal });
+    if (r.status >= 200 && r.status < 400 && r.url && !/vertexaisearch\.cloud\.google\.com/i.test(r.url)) {
+      return r.url;
+    }
+  } catch (_) {}
+  finally { clearTimeout(t); }
+  return "";
+}
+
 async function callGeminiPass(apiKey, prompt) {
   const attempts = [
     { model: "gemini-2.5-flash", useSearch: true },
@@ -883,9 +897,38 @@ async function callGeminiPass(apiKey, prompt) {
       }
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       const data = await resp.json();
-      const txt = (data?.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("\n").trim();
+      const cand = data?.candidates?.[0];
+      const txt = (cand?.content?.parts || []).map((p) => p.text || "").join("\n").trim();
       if (!txt) throw new Error("Empty text");
-      return parseJsonArraySafely(txt);
+      const deals = parseJsonArraySafely(txt);
+
+      // Extract real verified deep-link URLs from Google Search Grounding chunks!
+      const chunks = cand?.groundingMetadata?.groundingChunks || [];
+      const grounded = [];
+      for (const ch of chunks.slice(0, 12)) {
+        if (ch?.web?.uri && ch?.web?.title) {
+          grounded.push({ uri: ch.web.uri, title: ch.web.title });
+        }
+      }
+      if (grounded.length > 0 && Array.isArray(deals)) {
+        const resolvedList = await Promise.all(
+          grounded.map(async (g) => ({ title: g.title, url: await resolveGroundingUrl(g.uri) }))
+        );
+        const validGrounded = resolvedList.filter((x) => x.url);
+        for (const d of deals) {
+          if (!d || !d.brand) continue;
+          const bKey = String(d.brand).replace(/購物|福利中心|便利商店|台灣|網/g, "").toLowerCase();
+          const tKey = String(d.title || "").slice(0, 8).toLowerCase();
+          const match =
+            validGrounded.find((g) => g.title.toLowerCase().includes(bKey) && (!tKey || g.title.toLowerCase().includes(tKey.slice(0, 4)))) ||
+            validGrounded.find((g) => g.title.toLowerCase().includes(bKey));
+          if (match) {
+            d.url = match.url;
+            d._verifiedDeepLink = true;
+          }
+        }
+      }
+      return deals;
     } catch (e) {
       lastErr = e;
     }
@@ -978,10 +1021,10 @@ function getVerifiedBrandUrl(brand, title) {
 
 function resolveDealUrl(d) {
   const src = String(d.source || "");
-  const isDirectOfficial = /官網|官方DM|PTT/.test(src);
+  const isDirectOfficial = /官網|官方DM|PTT|快訊/.test(src) || d._verifiedDeepLink === true;
   const raw = typeof d.url === "string" && /^https?:\/\//i.test(d.url) ? d.url.trim() : "";
-  // Direct scrapers produce real verified URLs; AI-generated URLs frequently 404 or use dead domains
-  if (isDirectOfficial && raw && !/rt-mart\.com\.tw|7-eleven\.com\.tw/i.test(raw)) {
+  // Keep verified deep links from direct scrapers & live-resolved Google Search grounding!
+  if (isDirectOfficial && raw && !/rt-mart\.com\.tw|7-eleven\.com\.tw|www\.lopia\.jp|facebook\.com\/lopia/i.test(raw)) {
     return raw;
   }
   return getVerifiedBrandUrl(d.brand, d.title);
