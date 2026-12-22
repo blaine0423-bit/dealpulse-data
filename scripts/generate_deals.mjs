@@ -872,6 +872,51 @@ async function runMultiCategoryAi(apiKey, todayInfo) {
   return results;
 }
 
+const VERIFIED_BRAND_URLS = [
+  [/全聯|大潤發|大全聯/i, "https://www.pxmart.com.tw/campaign/life-will"],
+  [/家樂福/i, "https://www.carrefour.com.tw/catalog/"],
+  [/好市多|costco/i, "https://www.costco.com.tw/c/whats-new"],
+  [/lopia|樂比亞/i, "https://www.google.com/search?q=LOPIA+%E6%A8%82%E6%AF%94%E4%BA%9E+%E5%8F%B0%E7%81%A3+%E6%9C%80%E6%96%B0%E5%84%AA%E6%83%A0+DM"],
+  [/7-?11|7-?eleven|小七/i, "https://www.7-11.com.tw/event/index.aspx"],
+  [/全家|familymart/i, "https://www.family.com.tw/Marketing/"],
+  [/萊爾富/i, "https://www.hilife.com.tw/"],
+  [/ok超商|okmart/i, "https://www.okmart.com.tw/"],
+  [/蝦皮|shopee/i, "https://shopee.tw/m/free-shipping"],
+  [/momo/i, "https://www.momoshop.com.tw/"],
+  [/pchome/i, "https://24h.pchome.com.tw/"],
+  [/酷澎|coupang/i, "https://www.tw.coupang.com/"],
+  [/博客來/i, "https://www.books.com.tw/"],
+  [/原價屋|coolpc/i, "https://www.coolpc.com.tw/tw/"],
+  [/欣亞/i, "https://www.sinya.com.tw/"],
+  [/麥當勞|mcdonald/i, "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html"],
+  [/肯德基|kfc/i, "https://www.kfcclub.com.tw/Coupon"],
+  [/必勝客|pizzahut/i, "https://www.pizzahut.com.tw/promotions/"],
+  [/漢堡王|burgerking/i, "https://www.burgerking.com.tw/coupon"],
+  [/達美樂|domino/i, "https://www.dominos.com.tw/"],
+  [/摩斯|mos/i, "https://www.mos.com.tw/news/events.aspx"],
+  [/星巴克|starbucks/i, "https://www.starbucks.com.tw/stores/allevent.jspx"],
+  [/路易莎|louisa/i, "https://www.louisacoffee.co/news"]
+];
+
+function getVerifiedBrandUrl(brand, title) {
+  const hay = `${brand || ""} ${title || ""}`;
+  for (const [re, u] of VERIFIED_BRAND_URLS) {
+    if (re.test(hay)) return u;
+  }
+  return "https://www.ptt.cc/bbs/Lifeismoney/index.html";
+}
+
+function resolveDealUrl(d) {
+  const src = String(d.source || "");
+  const isDirectOfficial = /官網|官方DM|PTT/.test(src);
+  const raw = typeof d.url === "string" && /^https?:\/\//i.test(d.url) ? d.url.trim() : "";
+  // Direct scrapers produce real verified URLs; AI-generated URLs frequently 404 or use dead domains
+  if (isDirectOfficial && raw && !/rt-mart\.com\.tw|7-eleven\.com\.tw/i.test(raw)) {
+    return raw;
+  }
+  return getVerifiedBrandUrl(d.brand, d.title);
+}
+
 function normalizeAllDeals(allRaw, todayIso) {
   const validCats = new Set(["電商網購", "超商", "超市量販", "3C硬體", "餐飲咖啡"]);
   const validTones = new Set(["hot", "gold", "blue", "neutral"]);
@@ -919,7 +964,7 @@ function normalizeAllDeals(allRaw, todayIso) {
       codes: Array.isArray(d.codes) ? d.codes.map((c) => String(c).trim()).filter(Boolean).slice(0, 5) : [],
       startDate,
       endDate,
-      url: typeof d.url === "string" && /^https?:\/\//i.test(d.url) ? d.url : "https://www.ptt.cc/bbs/Lifeismoney/index.html",
+      url: resolveDealUrl(d),
       source: String(d.source || "官方活動").slice(0, 24),
       score: Number.isFinite(Number(d.score)) ? Number(d.score) : 78
     });
