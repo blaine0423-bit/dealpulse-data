@@ -732,6 +732,73 @@ async function scrapeLopiaTaiwan(todayIso) {
 }
 
 // ============================================================================
+// 3i. 7-ELEVEN (統一超商) — 官方 SalesPromo.xml 真實海報與直達活動頁
+// ============================================================================
+async function scrapeSevenEleven(todayIso) {
+  const out = [];
+  try {
+    const xml = await fetchText("https://www.7-11.com.tw/include/SalesPromo.xml", 12000);
+    if (!xml || !xml.includes("<Item")) return out;
+    const todayNum = todayIso.replace(/-/g, "");
+    const seen = new Set();
+    const blocks = xml.split(/<Item\b[^>]*>/i).slice(1);
+
+    const fmtIso = (yyyymmdd) =>
+      /^\d{8}$/.test(yyyymmdd) ? `${yyyymmdd.slice(0, 4)}-${yyyymmdd.slice(4, 6)}-${yyyymmdd.slice(6, 8)}` : "";
+
+    for (const blk of blocks) {
+      if (out.length >= 8) break;
+      const tag = (t) =>
+        decodeHtml(
+          ((blk.match(new RegExp(`<${t}>([\\s\\S]*?)</${t}>`, "i")) || [])[1] || "")
+            .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+            .trim()
+        );
+      const title = tag("APP_BannerTitle") || tag("LinkText");
+      const sdate = tag("SDate");
+      const edate = tag("EDate");
+      const link = tag("Link");
+      const img = tag("Image");
+      const remark = stripHtmlTags(tag("Remark"));
+      if (!title || !link || !img) continue;
+      if (edate && /^\d{8}$/.test(edate) && edate < todayNum) continue;
+      if (seen.has(title)) continue;
+      seen.add(title);
+
+      const fullUrl = /^https?:\/\//i.test(link)
+        ? link
+        : `https://www.7-11.com.tw${link.startsWith("/") ? "" : "/"}${link}`;
+      const fullImg = /^https?:\/\//i.test(img)
+        ? img
+        : `https://www.7-11.com.tw${img.startsWith("/") ? "" : "/"}${img}`;
+
+      out.push({
+        brand: "7-ELEVEN",
+        domains: ["7-11.com.tw"],
+        category: "超商",
+        badge: /買一送一|加碼|折|優惠|省|購物金|特價|贈/.test(title) ? "限時優惠" : "7-11 活動",
+        tone: /買一送一|加碼|折|購物金/.test(title) ? "hot" : "gold",
+        title: title.slice(0, 75),
+        summary: (remark || `7-ELEVEN 官方活動海報，點擊直達該活動官方詳細頁面。`).slice(0, 120),
+        detailText: remark || `7-ELEVEN 官方當期主題活動（${fmtIso(sdate) || "即日起"} ～ ${fmtIso(edate) || "依官網公告"}），點擊下方按鈕直達官方活動說明頁。`,
+        coverImage: fullImg,
+        images: [fullImg],
+        items: [],
+        codes: [],
+        startDate: fmtIso(sdate) || todayIso,
+        endDate: fmtIso(edate),
+        url: fullUrl,
+        source: "7-ELEVEN 官方DM",
+        score: 91
+      });
+    }
+  } catch (e) {
+    console.warn("[7-ELEVEN scrape err]:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
 // 4. PTT 省錢版 / 電蝦版 高熱度情報（自動進內文抓 Imgur/meee DM 海報圖！）
 // ============================================================================
 async function scrapePttRichDeals(todayIso) {
@@ -987,25 +1054,25 @@ async function runMultiCategoryAi(apiKey, todayInfo) {
 
 const VERIFIED_BRAND_URLS = [
   [/全聯|大潤發|大全聯/i, "https://www.pxmart.com.tw/campaign/life-will"],
-  [/家樂福/i, "https://www.carrefour.com.tw/catalog/"],
-  [/好市多|costco/i, "https://www.costco.com.tw/c/whats-new"],
+  [/家樂福/i, "https://www.uni-prosperity.com.tw/catalogues/"],
+  [/好市多|costco/i, "https://www.costco.com.tw/c/hot-buys"],
   [/lopia|樂比亞/i, "https://www.instagram.com/lopia_taiwan_official/"],
-  [/7-?11|7-?eleven|小七/i, "https://www.7-11.com.tw/event/index.aspx"],
-  [/全家|familymart/i, "https://www.family.com.tw/Marketing/"],
-  [/萊爾富/i, "https://www.hilife.com.tw/"],
-  [/ok超商|okmart/i, "https://www.okmart.com.tw/"],
+  [/7-?11|7-?eleven|小七/i, "https://www.7-11.com.tw/special/newsList.aspx"],
+  [/全家|familymart/i, "https://www.family.com.tw/Marketing/zh"],
+  [/萊爾富/i, "https://www.hilife.com.tw/page/activity"],
+  [/ok超商|okmart/i, "https://www.okmart.com.tw/promotion_gift"],
   [/蝦皮|shopee/i, "https://shopee.tw/m/free-shipping"],
-  [/momo/i, "https://www.momoshop.com.tw/"],
-  [/pchome/i, "https://24h.pchome.com.tw/"],
+  [/momo/i, "https://www.momoshop.com.tw/mypage/MemberCenter.jsp?func=25"],
+  [/pchome/i, "https://24h.pchome.com.tw/activity/coupon"],
   [/酷澎|coupang/i, "https://www.tw.coupang.com/"],
   [/博客來/i, "https://www.books.com.tw/"],
   [/原價屋|coolpc/i, "https://www.coolpc.com.tw/tw/"],
-  [/欣亞/i, "https://www.sinya.com.tw/"],
+  [/欣亞/i, "https://www.sinya.com.tw/events"],
   [/麥當勞|mcdonald/i, "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html"],
-  [/肯德基|kfc/i, "https://www.kfcclub.com.tw/Coupon"],
+  [/肯德基|kfc/i, "https://www.kfcclub.com.tw/coupon"],
   [/必勝客|pizzahut/i, "https://www.pizzahut.com.tw/promotions/"],
   [/漢堡王|burgerking/i, "https://www.burgerking.com.tw/coupon"],
-  [/達美樂|domino/i, "https://www.dominos.com.tw/"],
+  [/達美樂|domino/i, "https://www.dominos.com.tw/promotions/"],
   [/摩斯|mos/i, "https://www.mos.com.tw/news/events.aspx"],
   [/星巴克|starbucks/i, "https://www.starbucks.com.tw/stores/allevent.jspx"],
   [/路易莎|louisa/i, "https://www.louisacoffee.co/news"]
@@ -1023,8 +1090,11 @@ function resolveDealUrl(d) {
   const src = String(d.source || "");
   const isDirectOfficial = /官網|官方DM|PTT|快訊/.test(src) || d._verifiedDeepLink === true;
   const raw = typeof d.url === "string" && /^https?:\/\//i.test(d.url) ? d.url.trim() : "";
+  const isRetiredOrBareHome =
+    /rt-mart\.com\.tw|7-eleven\.com\.tw|7-11\.com\.tw\/event\/index\.aspx|carrefour\.com\.tw\/catalog|hilife\.com\.tw\/events_info|www\.lopia\.jp|facebook\.com\/lopia/i.test(raw) ||
+    /^https?:\/\/(?:www\.)?(?:hilife\.com\.tw|okmart\.com\.tw|dominos\.com\.tw|momoshop\.com\.tw|24h\.pchome\.com\.tw|sinya\.com\.tw)\/?$/i.test(raw);
   // Keep verified deep links from direct scrapers & live-resolved Google Search grounding!
-  if (isDirectOfficial && raw && !/rt-mart\.com\.tw|7-eleven\.com\.tw|www\.lopia\.jp|facebook\.com\/lopia/i.test(raw)) {
+  if (isDirectOfficial && raw && !isRetiredOrBareHome) {
     return raw;
   }
   return getVerifiedBrandUrl(d.brand, d.title);
@@ -1097,9 +1167,10 @@ async function main() {
     process.exit(1);
   }
 
-  const [pxDeals, fmDeals, coolDeals, sbDeals, mcdDeals, phDeals, bkDeals, coDeals, lopiaDeals, pttDeals, aiDeals] = await Promise.all([
+  const [pxDeals, fmDeals, sevenDeals, coolDeals, sbDeals, mcdDeals, phDeals, bkDeals, coDeals, lopiaDeals, pttDeals, aiDeals] = await Promise.all([
     scrapePxMart(todayInfo.isoDate),
     scrapeFamilyMart(todayInfo.isoDate),
+    scrapeSevenEleven(todayInfo.isoDate),
     scrapeCoolpc(todayInfo.isoDate),
     scrapeStarbucks(todayInfo.isoDate),
     scrapeMcDonalds(todayInfo.isoDate),
@@ -1112,11 +1183,11 @@ async function main() {
   ]);
 
   console.log(
-    `[DealPulse v5.2] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PH:${phDeals.length}, BK:${bkDeals.length}, Costco:${coDeals.length}, LOPIA:${lopiaDeals.length}, PTT:${pttDeals.length}, AI:${aiDeals.length}`
+    `[DealPulse v5.3] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, 711:${sevenDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PH:${phDeals.length}, BK:${bkDeals.length}, Costco:${coDeals.length}, LOPIA:${lopiaDeals.length}, PTT:${pttDeals.length}, AI:${aiDeals.length}`
   );
 
   // Count how many real official poster deals each brand already has
-  const directVisuals = [...pxDeals, ...bkDeals, ...phDeals, ...coDeals, ...sbDeals, ...mcdDeals, ...coolDeals, ...fmDeals, ...lopiaDeals, ...pttDeals];
+  const directVisuals = [...pxDeals, ...sevenDeals, ...bkDeals, ...phDeals, ...coDeals, ...sbDeals, ...mcdDeals, ...coolDeals, ...fmDeals, ...lopiaDeals, ...pttDeals];
   const visualCountByBrand = new Map();
   for (const d of directVisuals) {
     if (d.coverImage && d.brand) {
