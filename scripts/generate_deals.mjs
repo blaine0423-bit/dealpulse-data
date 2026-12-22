@@ -417,6 +417,121 @@ async function scrapeCoolpc(todayIso) {
 }
 
 // ============================================================================
+// 3B. 星巴克 Starbucks 官網活動（含官方活動海報 JPG 與日期）
+// ============================================================================
+async function scrapeStarbucks(todayIso) {
+  const out = [];
+  try {
+    const html = await fetchText("https://www.starbucks.com.tw/stores/allevent.jspx");
+    const re = /<a[^>]*href=["']([^"']*show\.jspx\?n=\d+[^"']*)["'][^>]*>([\s\S]{0,600}?)<\/a>/gi;
+    const rawItems = [];
+    const seen = new Set();
+    let m;
+    while ((m = re.exec(html)) !== null && rawItems.length < 8) {
+      const href = m[1].startsWith("http") ? m[1] : `https://www.starbucks.com.tw/stores/${m[1].replace(/^\/+/, "")}`;
+      if (seen.has(href)) continue;
+      seen.add(href);
+      const title = decodeHtml(m[2].replace(/<[^>]+>/g, " ")).trim();
+      if (title.length < 4) continue;
+      rawItems.push({ href, title });
+    }
+
+    await Promise.all(
+      rawItems.map(async (item) => {
+        const detHtml = await fetchText(item.href);
+        const imgs = [...detHtml.matchAll(/(?:https?:\/\/www\.starbucks\.com\.tw)?\/objects\/images\/storeevent\/[^\s"'<>]+\.(?:jpg|jpeg|png|webp)/gi)]
+          .map((x) => (x[0].startsWith("/") ? `https://www.starbucks.com.tw${x[0]}` : x[0]));
+        const uniqImgs = Array.from(new Set(imgs)).slice(0, 4);
+        const dateMatches = [...item.title.matchAll(/(\d{4})\/(\d{1,2})\/(\d{1,2})/g)];
+        let startDate = todayIso;
+        let endDate = "";
+        if (dateMatches.length >= 1) {
+          const d1 = dateMatches[0];
+          startDate = `${d1[1]}-${d1[2].padStart(2, "0")}-${d1[3].padStart(2, "0")}`;
+          const last = dateMatches[dateMatches.length - 1];
+          endDate = `${last[1]}-${last[2].padStart(2, "0")}-${last[3].padStart(2, "0")}`;
+        }
+        if (endDate && endDate < todayIso) return;
+        const cleanTitle = item.title.replace(/\s*\d{4}\/\d{1,2}\/\d{1,2}.*$/, "").trim() || item.title;
+        const isBogo = /買一送一|分享日|好友分享/.test(cleanTitle);
+        out.push({
+          brand: "星巴克",
+          domains: ["starbucks.com.tw"],
+          category: "餐飲咖啡",
+          badge: isBogo ? "買一送一" : "星巴克活動",
+          tone: isBogo ? "hot" : "gold",
+          title: `星巴克｜${cleanTitle}`,
+          summary: `${item.title.slice(0, 100)}`,
+          detailText: stripHtmlTags(detHtml.match(/<div[^>]*class=["'][^"']*content[^"']*["'][^>]*>([\s\S]{20,2000}?)<\/div>/i)?.[1] || item.title).slice(0, 700),
+          coverImage: uniqImgs[0] || "",
+          images: uniqImgs,
+          items: [],
+          codes: [],
+          startDate,
+          endDate,
+          url: item.href,
+          source: "星巴克官網",
+          score: isBogo ? 95 : 83
+        });
+      })
+    );
+  } catch (e) {
+    console.warn("[Starbucks] err:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
+// 3C. 麥當勞 McDonald's 台灣官網最新活動（含官方 2026 海報圖）
+// ============================================================================
+async function scrapeMcDonalds(todayIso) {
+  const out = [];
+  try {
+    const html = await fetchText("https://www.mcdonalds.com/tw/zh-tw/whats-hot.html");
+    const imgs = Array.from(
+      new Set(
+        [...html.matchAll(/\/content\/dam\/sites\/tw\/(?:carousel|whats-hot|promotions)\/[^\s"'<>]+\.(?:jpg|jpeg|png|webp)/gi)]
+          .map((x) => `https://www.mcdonalds.com${x[0]}`)
+      )
+    );
+    const heads = Array.from(
+      new Set(
+        [...html.matchAll(/<h[23][^>]*>([\s\S]{5,120}?)<\/h[23]>/gi)]
+          .map((x) => decodeHtml(x[1].replace(/<[^>]+>/g, "").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)))))
+          .filter((t) => t.length >= 6 && !/^Welcome|最新消息|熱門活動/i.test(t))
+      )
+    );
+    const count = Math.min(6, Math.max(imgs.length, Math.min(4, heads.length)));
+    for (let i = 0; i < count; i++) {
+      const title = heads[i] || `麥當勞當期限定活動 #${i + 1}`;
+      const img = imgs[i] || "";
+      out.push({
+        brand: "麥當勞",
+        domains: ["mcdonalds.com", "mcdonalds.com.tw"],
+        category: "餐飲咖啡",
+        badge: /APP|優惠|買一送一|回歸/.test(title) ? "期間限定" : "麥當勞活動",
+        tone: /APP|買一送一|回歸/.test(title) ? "hot" : "gold",
+        title: title.startsWith("麥當勞") ? title : `麥當勞｜${title}`,
+        summary: "麥當勞台灣官方最新期間限定新品／APP 會員專屬活動，點擊查看官方完整海報。",
+        detailText: `${title}\n\n請點擊右上角「官方頁面」或開啟麥當勞全球版 APP 領取當週專屬優惠券。`,
+        coverImage: img,
+        images: img ? [img] : [],
+        items: [],
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
+        source: "麥當勞官網",
+        score: 85
+      });
+    }
+  } catch (e) {
+    console.warn("[McDonalds] err:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
 // 4. PTT 省錢版 / 電蝦版 高熱度情報（自動進內文抓 Imgur/meee DM 海報圖！）
 // ============================================================================
 async function scrapePttRichDeals(todayIso) {
@@ -562,6 +677,10 @@ async function callGeminiPass(apiKey, prompt) {
       else body.generationConfig.responseMimeType = "application/json";
 
       const resp = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      if (resp.status === 429) {
+        await new Promise((r) => setTimeout(r, 12000));
+        throw new Error("HTTP 429 rate-limited");
+      }
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       const data = await resp.json();
       const txt = (data?.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("\n").trim();
@@ -602,7 +721,7 @@ async function runMultiCategoryAi(apiKey, todayInfo) {
   const results = [];
   for (let i = 0; i < passes.length; i++) {
     const p = passes[i];
-    if (i > 0) await new Promise((r) => setTimeout(r, 2500));
+    if (i > 0) await new Promise((r) => setTimeout(r, 15000));
     const prompt = `你是台灣省錢優惠總編輯。今天是台灣時間 ${todayInfo.isoDate}（星期${todayInfo.weekday}）。
 請透過 Google 即時搜尋，專門針對【${p.category}】整理出 ${p.count} 今天（${todayInfo.isoDate}）確定有效或未來 7 天內即將開跑的台灣大型優惠活動。
 重點通路：${p.focus}
@@ -690,19 +809,40 @@ async function main() {
     process.exit(1);
   }
 
-  const [pxDeals, fmDeals, coolDeals, pttDeals, aiDeals] = await Promise.all([
+  const [pxDeals, fmDeals, coolDeals, sbDeals, mcdDeals, pttDeals, aiDeals] = await Promise.all([
     scrapePxMart(todayInfo.isoDate),
     scrapeFamilyMart(todayInfo.isoDate),
     scrapeCoolpc(todayInfo.isoDate),
+    scrapeStarbucks(todayInfo.isoDate),
+    scrapeMcDonalds(todayInfo.isoDate),
     scrapePttRichDeals(todayInfo.isoDate),
     runMultiCategoryAi(apiKey, todayInfo)
   ]);
 
   console.log(
-    `[DealPulse v3] Counts -> PXMart:${pxDeals.length}, FamilyMart:${fmDeals.length}, Coolpc:${coolDeals.length}, PTT:${pttDeals.length}, AI-4Pass:${aiDeals.length}`
+    `[DealPulse v4] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PTT:${pttDeals.length}, AI-4Pass:${aiDeals.length}`
   );
 
-  const combined = normalizeAllDeals([...pxDeals, ...coolDeals, ...fmDeals, ...pttDeals, ...aiDeals], todayInfo.isoDate);
+  // Anti-wipeout protection: preserve still-valid deals from previous docs/deals.json
+  // for any brand/category whose live pass temporarily hit a rate limit
+  let prevDeals = [];
+  try {
+    if (fs.existsSync(OUT_FILE)) {
+      const oldJson = JSON.parse(fs.readFileSync(OUT_FILE, "utf8"));
+      if (Array.isArray(oldJson?.deals)) {
+        prevDeals = oldJson.deals.filter((d) => !d.endDate || d.endDate >= todayInfo.isoDate);
+      }
+    }
+  } catch (_) {}
+
+  const freshAll = [...pxDeals, ...sbDeals, ...mcdDeals, ...coolDeals, ...fmDeals, ...pttDeals, ...aiDeals];
+  const freshBrands = new Set(freshAll.map((d) => d.brand));
+  const preservedPrev = prevDeals.filter((d) => d.brand && !freshBrands.has(d.brand));
+  if (preservedPrev.length > 0) {
+    console.log(`[DealPulse v4] Preserved ${preservedPrev.length} still-valid deals from previous run for brands without fresh hits.`);
+  }
+
+  const combined = normalizeAllDeals([...freshAll, ...preservedPrev], todayInfo.isoDate);
   const withVisuals = combined.filter((d) => d.coverImage || d.items.length > 0).length;
   console.log(`[DealPulse v3] Final total: ${combined.length} deals (${withVisuals} with images/item catalogs).`);
 
