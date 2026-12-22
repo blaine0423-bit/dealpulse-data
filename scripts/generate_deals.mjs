@@ -1143,8 +1143,9 @@ async function main() {
   } catch (_) {}
 
   const freshAll = [...directVisuals, ...filteredAi];
-  const freshBrands = new Set(freshAll.map((d) => d.brand));
-  const preservedPrev = prevDeals.filter((d) => d.brand && !freshBrands.has(d.brand));
+  const normBrand = (b) => String(b || "").replace(/福利中心|便利商店|購物網|購物|台灣|樂比亞|FamilyMart|Coolpc|Coupang|Costco|\s+/gi, "").toLowerCase();
+  const freshBrands = new Set(freshAll.map((d) => normBrand(d.brand)));
+  const preservedPrev = prevDeals.filter((d) => d.brand && !freshBrands.has(normBrand(d.brand)));
   if (preservedPrev.length > 0) {
     console.log(`[DealPulse v5] Preserved ${preservedPrev.length} still-valid deals from previous run for brands without fresh hits.`);
   }
