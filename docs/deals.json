@@ -1,11 +1,11 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-24T19:28:00+08:00",
-  "dateStr": "2026-12-24",
-  "count": 72,
+  "updatedAt": "2026-12-25T05:18:00+08:00",
+  "dateStr": "2026-12-25",
+  "count": 71,
   "deals": [
     {
-      "id": "dp_20261224_20",
+      "id": "dp_20261225_20",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -14,7 +14,7 @@
       "badge": "爆款 7.6折起",
       "tone": "hot",
       "title": "好市多｜當期必買爆款 Top 24（最高現省 $8,540）",
-      "summary": "從好市多全站 226 款線上特惠中去重精選最划算爆款，點開直接看 24 款商品圖與直達連結！",
+      "summary": "從好市多全站 223 款線上特惠中去重精選最划算爆款，點開直接看 24 款商品圖與直達連結！",
       "detailText": "好市多當期精選 Top 24 爆款特惠（已自動過濾重複尺寸，依折扣力道與熱門度排序，點擊任一商品直接前往好市多購買頁）：",
       "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h91/hf5/298414209073182.jpg",
       "images": [
@@ -194,14 +194,14 @@
         }
       ],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 97
     },
     {
-      "id": "dp_20261224_9",
+      "id": "dp_20261225_9",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -212,37 +212,37 @@
       "title": "全聯當期DM｜買一送一大集合（精選 24 款特價品圖鑑）",
       "summary": "檔期 2026-12-18～2026-12-30，內含全聯官方 DM 商品圖與特價明細，點開即可直接瀏覽比價。",
       "detailText": "全聯福利中心《買一送一大集合》官方線上 DM 精選商品一覽（檔期 2026-12-18 ～ 2026-12-30，實際價格與庫存以門市現場為準）：",
-      "coverImage": "https://www.pxmart.com.tw/Api/Images/Goods/51010365.png",
+      "coverImage": "https://www.pxmart.com.tw/Api/Images/Goods/51010436.png",
       "images": [
-        "https://www.pxmart.com.tw/Api/Images/Goods/51010365.png"
+        "https://www.pxmart.com.tw/Api/Images/Goods/51010436.png"
       ],
       "items": [
+        {
+          "name": "高露潔全效牙齦專護牙膏(110g)",
+          "sub": "個人清潔用品",
+          "price": "單支特價198元 買一送一,任2支198元 · 平均一支$99",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010436.png",
+          "url": ""
+        },
+        {
+          "name": "高露潔全效抗敏護齦牙膏(110g)",
+          "sub": "個人清潔用品",
+          "price": "單支特價198元 買一送一,任2支198元 · 平均一支$99",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010732.png",
+          "url": ""
+        },
+        {
+          "name": "高露潔全效淨化口氣牙膏(110g)",
+          "sub": "個人清潔用品",
+          "price": "單支特價198元 買一送一,任2支198元 · 平均一支$99",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010435.png",
+          "url": ""
+        },
         {
           "name": "DARLIE好來清新綠茶漱口水(無酒精配方)(500ml)",
           "sub": "個人清潔用品",
           "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
           "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010365.png",
-          "url": ""
-        },
-        {
-          "name": "DARLIE好來清新薄荷漱口水(500ml)",
-          "sub": "個人清潔用品",
-          "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010342.png",
-          "url": ""
-        },
-        {
-          "name": "DARLIE好來清新薄荷漱口水(無酒精配方)(500ml)",
-          "sub": "個人清潔用品",
-          "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010879.png",
-          "url": ""
-        },
-        {
-          "name": "DARLIE好來超氟多效護理牙膏(180gx2入)",
-          "sub": "個人清潔用品",
-          "price": "單組特價189元 買一送一,任2組189元 · 平均一組$95",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/90660212.png",
           "url": ""
         },
         {
@@ -394,7 +394,7 @@
       "score": 96
     },
     {
-      "id": "dp_20261224_21",
+      "id": "dp_20261225_21",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -527,14 +527,14 @@
         }
       ],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 95
     },
     {
-      "id": "dp_20261224_7",
+      "id": "dp_20261225_7",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -727,7 +727,7 @@
       "score": 94
     },
     {
-      "id": "dp_20261224_22",
+      "id": "dp_20261225_22",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -873,13 +873,6 @@
           "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Grains-Nuts-Snacks/Trygoodz-Rice-Crackers-with-Almonds-600-g-X-150-Case/p/121593"
         },
         {
-          "name": "Kewpie 焙煎胡麻醬１公升",
-          "sub": "約 7.4 折 · 現省 $59",
-          "price": "特價 $166",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/hea/h1e/434799000879134.jpg",
-          "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022"
-        },
-        {
           "name": "義美 益生菌果汁 QQ糖 40公克 X 18包",
           "sub": "約 8.2 折 · 現省 $60",
           "price": "特價 $279",
@@ -913,17 +906,24 @@
           "price": "特價 $1,059",
           "image": "https://www.costco.com.tw/medias/sys_master/images/ha1/hd1/384242530287646.jpg",
           "url": "https://www.costco.com.tw/c/Schiff-MegaRed-Omega-3-Algae-Oil-50-Softgels/p/142926"
+        },
+        {
+          "name": "Vital Proteins 膠原蛋白粉 680公克",
+          "sub": "約 7.9 折 · 現省 $240",
+          "price": "特價 $929",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h64/h06/65992238268446.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Vital-Proteins-Collagen-Peptides-Unflavored-680-g/p/1303463"
         }
       ],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 94
     },
     {
-      "id": "dp_20261224_0",
+      "id": "dp_20261225_0",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1034,7 +1034,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261224_1",
+      "id": "dp_20261225_1",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1115,7 +1115,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261224_2",
+      "id": "dp_20261225_2",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1189,7 +1189,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261224_3",
+      "id": "dp_20261225_3",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1292,7 +1292,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261224_4",
+      "id": "dp_20261225_4",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1374,7 +1374,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261224_30",
+      "id": "dp_20261225_30",
       "brand": "漢堡王",
       "domains": [
         "burgerking.com.tw"
@@ -1391,14 +1391,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.burgerking.com.tw/coupon",
       "source": "漢堡王官網",
       "score": 93
     },
     {
-      "id": "dp_20261224_12",
+      "id": "dp_20261225_12",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1422,31 +1422,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261224_13",
-      "brand": "7-ELEVEN",
-      "domains": [
-        "7-11.com.tw"
-      ],
-      "category": "超商",
-      "badge": "7-11 活動",
-      "tone": "gold",
-      "title": "2026 愛．Sharing 平安夜點燈❄️",
-      "summary": "加入 愛．Sharing LINE官方帳號接收最新消息 ★ 點我加入 ★",
-      "detailText": "加入 愛．Sharing LINE官方帳號接收最新消息 ★ 點我加入 ★",
-      "coverImage": "https://www.7-11.com.tw/2week/261223/2026/1215sharing.jpg",
-      "images": [
-        "https://www.7-11.com.tw/2week/261223/2026/1215sharing.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-24",
-      "url": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E050",
-      "source": "7-ELEVEN 官方DM",
-      "score": 91
-    },
-    {
-      "id": "dp_20261224_14",
+      "id": "dp_20261225_13",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1470,7 +1446,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261224_15",
+      "id": "dp_20261225_14",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1494,7 +1470,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261224_16",
+      "id": "dp_20261225_15",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1518,7 +1494,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261224_17",
+      "id": "dp_20261225_16",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1542,7 +1518,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261224_18",
+      "id": "dp_20261225_17",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1566,7 +1542,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261224_19",
+      "id": "dp_20261225_18",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1590,7 +1566,31 @@
       "score": 91
     },
     {
-      "id": "dp_20261224_24",
+      "id": "dp_20261225_19",
+      "brand": "7-ELEVEN",
+      "domains": [
+        "7-11.com.tw"
+      ],
+      "category": "超商",
+      "badge": "7-11 活動",
+      "tone": "gold",
+      "title": "OPEN!卡通專區",
+      "summary": "肖像用品新品 20261225 寶可夢保溫杯 點我看商品DM 點我看販售門市清單 20261225 咖波籤筒吊飾-雪人達摩/咖波絨毛甜點吊飾小物套 點我看商品DM 點我看販售門市清單 20261223 咒術迴戰死滅迴游-黑閃徽章 點我看商品",
+      "detailText": "肖像用品新品 20261225 寶可夢保溫杯 點我看商品DM 點我看販售門市清單 20261225 咖波籤筒吊飾-雪人達摩/咖波絨毛甜點吊飾小物套 點我看商品DM 點我看販售門市清單 20261223 咒術迴戰死滅迴游-黑閃徽章 點我看商品DM 點我看販售門市清單 20261223 花小兔丹寧好日子提袋 點我看商品DM 點我看販售門市清單 20261223 雙子偶像系列玩偶吊飾-美樂蒂/酷洛米 點我看商品DM 點我看販售門市清單 20261223 三麗鷗 絨絨派對 掛飾零錢包 點我看商品DM 點我看販售門市清單 20261223 壓克力鑰匙圈-Hello Kitty/美樂蒂/酷洛米 點我看商品DM 點我看販售門市清單 20261223 壓克力鑰匙圈-布丁狗/帕恰狗/酷企鵝/雙星仙子 點我看商品DM 點我看販售門市清單 20261216 【Miffy】隨行手機掛繩盲盒 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇 活力滿格 三折化妝包 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇 歡樂隨行 抽拉式票卡夾 點我看商品DM 點我看販售門市清單 20261209 花小兔 零錢包/束口袋/短夾 點我看商品DM 點我看販售門市清單 20261209 史努比帆布提袋 點我看商品DM 點我看販售門市清單 20261202 波波冰狗室可愛小物 點我看商品DM 點我看販售門市清單 20261202 特：史努比校車收納盒/雪人/束口袋 點我看商品DM 點我看販售門市清單 20261202 特：Care Bears搖擺花 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌抱掛飾包(盲袋) 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌趣手錶系列-星願童話 點我看商品DM 點我看販售門市清單 20261125 自由輕彩兩用彎月包吉伊卡哇 點我看商品DM 點我看販售門市清單 20261125 三麗鷗雙飲隨行杯 點我看商品DM 點我看販售門市清單 20261121 卡通聯盟桌曆、文具包 點我看商品DM 點我看販售門市清單 2026111",
+      "coverImage": "https://www.7-11.com.tw/2week/260722/2026/260720open.jpg",
+      "images": [
+        "https://www.7-11.com.tw/2week/260722/2026/260720open.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2017-09-13",
+      "endDate": "2026-12-31",
+      "url": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E034",
+      "source": "7-ELEVEN 官方DM",
+      "score": 91
+    },
+    {
+      "id": "dp_20261225_24",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1607,14 +1607,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-Espresso-Coffee-Machine-EP2331/p/146253",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261224_25",
+      "id": "dp_20261225_25",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1631,14 +1631,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Overall-Capacity-350-500-L/SHARP-457-L-5-Door-J-Tech-Inverter-Refrigerator-SJ-MW45CT-S/p/161802",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261224_26",
+      "id": "dp_20261225_26",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1655,14 +1655,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/3M-Filtrete-20-L-Air-Purifier-Dehumidifier-FD-Y200L-Plus/p/157136",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261224_27",
+      "id": "dp_20261225_27",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1679,14 +1679,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Electrolux-12-L-Ultimate-Home-500-Air-Purifying-Dehumidifier-ED1251DD/p/154926",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261224_28",
+      "id": "dp_20261225_28",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1703,14 +1703,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/0-23-L-Air-Purifying-Dehumidifier-XQJ-DC020/p/160787",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261224_29",
+      "id": "dp_20261225_29",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1727,14 +1727,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Winix-Dehumidifier-DXWU179-PYT-DXW17L/p/163415",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261224_23",
+      "id": "dp_20261225_23",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1923,14 +1923,14 @@
         }
       ],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 90
     },
     {
-      "id": "dp_20261224_31",
+      "id": "dp_20261225_31",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -1947,14 +1947,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pizzahut.com.tw/promotions/?mode=step_2&cu=1685&p_id=19700",
       "source": "必勝客官網",
       "score": 90
     },
     {
-      "id": "dp_20261224_32",
+      "id": "dp_20261225_32",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -1971,14 +1971,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pizzahut.com.tw/promotions/?mode=step_2&cu=1685&p_id=7372",
       "source": "必勝客官網",
       "score": 90
     },
     {
-      "id": "dp_20261224_33",
+      "id": "dp_20261225_33",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -1995,14 +1995,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pizzahut.com.tw/promotions/?mode=step_2&cu=1685&p_id=15352",
       "source": "必勝客官網",
       "score": 90
     },
     {
-      "id": "dp_20261224_34",
+      "id": "dp_20261225_34",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -2019,14 +2019,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pizzahut.com.tw/promotions/?mode=step_2&cu=11&p_id=19587",
       "source": "必勝客官網",
       "score": 90
     },
     {
-      "id": "dp_20261224_36",
+      "id": "dp_20261225_36",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -2043,14 +2043,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pizzahut.com.tw/promotions/?mode=step_2&cu=11&p_id=19574",
       "source": "必勝客官網",
       "score": 90
     },
     {
-      "id": "dp_20261224_37",
+      "id": "dp_20261225_37",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -2067,14 +2067,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pizzahut.com.tw/promotions/?mode=step_2&cu=11&p_id=11211",
       "source": "必勝客官網",
       "score": 90
     },
     {
-      "id": "dp_20261224_38",
+      "id": "dp_20261225_38",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -2091,14 +2091,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pizzahut.com.tw/promotions/?mode=step_2&cu=11&p_id=12337",
       "source": "必勝客官網",
       "score": 90
     },
     {
-      "id": "dp_20261224_39",
+      "id": "dp_20261225_39",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2115,14 +2115,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.facebook.com/share/p/1AMKmpXCSs/",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261224_40",
+      "id": "dp_20261225_40",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2139,14 +2139,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.facebook.com/share/p/1eAv5Sxayo/",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261224_41",
+      "id": "dp_20261225_41",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2163,14 +2163,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.facebook.com/share/p/19ogUpUHxs/",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261224_42",
+      "id": "dp_20261225_42",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2187,14 +2187,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.sushiro.com.tw/Menu?name=%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261224_43",
+      "id": "dp_20261225_43",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2211,14 +2211,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.sushiro.com.tw/Menu?name=%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261224_44",
+      "id": "dp_20261225_44",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2235,14 +2235,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.facebook.com/share/p/18xmkoYWxs/",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261224_5",
+      "id": "dp_20261225_5",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2250,89 +2250,110 @@
       "category": "超市量販",
       "badge": "本檔必買",
       "tone": "gold",
-      "title": "全聯當期DM｜本檔必買（精選 11 款特價品圖鑑）",
+      "title": "全聯當期DM｜本檔必買（精選 14 款特價品圖鑑）",
       "summary": "檔期 2026-12-18～2026-12-30，內含全聯官方 DM 商品圖與特價明細，點開即可直接瀏覽比價。",
       "detailText": "全聯福利中心《本檔必買》官方線上 DM 精選商品一覽（檔期 2026-12-18 ～ 2026-12-30，實際價格與庫存以門市現場為準）：",
-      "coverImage": "https://www.pxmart.com.tw/Api/Images/Goods/59010266.png",
+      "coverImage": "https://www.pxmart.com.tw/Api/Images/Goods/684051.png",
       "images": [
-        "https://www.pxmart.com.tw/Api/Images/Goods/59010266.png"
+        "https://www.pxmart.com.tw/Api/Images/Goods/684051.png"
       ],
       "items": [
         {
-          "name": "一匙靈抗菌EX極效抗病毒洗衣精補充包(1.5kg)",
-          "sub": "家用清潔劑類",
-          "price": "單包特價109元 任二特價,任2包198元 · 平均一包$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59010266.png",
-          "url": ""
-        },
-        {
-          "name": "一匙靈抗菌EX極效抗病毒洗衣精補充包-純淨雪松木質香(1.5kg)",
-          "sub": "家用清潔劑類",
-          "price": "單包特價109元 任二特價,任2包198元 · 平均一包$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59010357.png",
-          "url": ""
-        },
-        {
-          "name": "小農鮮奶泡芙６入／２７０ｇ",
+          "name": "小農鮮奶冰心捲４５ｇ＊４片",
           "sub": "烘焙輕食類",
-          "price": "特價 · 盒$89",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/684650.png",
+          "price": "特價 · 盒$79",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/684051.png",
           "url": ""
         },
         {
-          "name": "牛奶麵包１９０ｇ",
+          "name": "牛奶蛋白棒１３５ｇ",
           "sub": "烘焙輕食類",
-          "price": "特價 · 包$32",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/761064.png",
+          "price": "特價 · 包$35",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/761153.png",
           "url": ""
         },
         {
-          "name": "台灣鯛-魚腹片(中)約３００ｇ",
+          "name": "老鷹紅豆銅鑼燒８入／４８０ｇ",
+          "sub": "烘焙輕食類",
+          "price": "特價 · 盒$69",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/760666.png",
+          "url": ""
+        },
+        {
+          "name": "楓糖奶油銅鑼燒（長津）８入／３２０ｇ",
+          "sub": "烘焙輕食類",
+          "price": "特價 · 盒$69",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/760865.png",
+          "url": ""
+        },
+        {
+          "name": "可立雅柔淨抽取衛生紙(130抽*12包)",
+          "sub": "家用紙製品",
+          "price": "單串特價149元 買二特價,2串275元 · 平均一串$138",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76110002.png",
+          "url": ""
+        },
+        {
+          "name": "台灣鯛-魚排(大)約２００ｇ",
           "sub": "鮮魚類",
-          "price": "特價 · 包$115",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/214518.png",
+          "price": "特價 · 盒$88",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/214517.png",
           "url": ""
         },
         {
-          "name": "有機雪白菇（好菇道）約１００ｇ",
-          "sub": "蔬菜類",
-          "price": "特價 · 包$28",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/113255.png",
-          "url": ""
-        },
-        {
-          "name": "有機鴻喜菇（好菇道）約１００ｇ",
-          "sub": "蔬菜類",
-          "price": "特價 · 包$28",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/113254.png",
-          "url": ""
-        },
-        {
-          "name": "老重慶酸菜雞８００ｇ",
-          "sub": "調理熟食類",
-          "price": "特價 · 袋$149",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/750416.png",
-          "url": ""
-        },
-        {
-          "name": "桂格養氣人蔘(無添加糖配方)(60ml*19瓶)",
+          "name": "白蘭氏雞精(68ml*19入)",
           "sub": "保健營養食品",
-          "price": "特價 · 每盒$988",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/17010010.png",
+          "price": "特價 · 每盒$929",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11060153.png",
           "url": ""
         },
         {
-          "name": "雲林土雞骨腿切塊約４００ｇ",
+          "name": "有機Ａ級杏鮑菇約４００ｇ",
+          "sub": "蔬菜類",
+          "price": "特價 · 包$68",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/113084.png",
+          "url": ""
+        },
+        {
+          "name": "東北酸菜白肉鍋１０００ｇ",
+          "sub": "調理熟食類",
+          "price": "特價 · 袋$179",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/750423.png",
+          "url": ""
+        },
+        {
+          "name": "高露潔全效牙齦專護牙膏(110g)",
+          "sub": "個人清潔用品",
+          "price": "單支特價198元 買一送一,任2支198元 · 平均一支$99",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010436.png",
+          "url": ""
+        },
+        {
+          "name": "高露潔全效抗敏護齦牙膏(110g)",
+          "sub": "個人清潔用品",
+          "price": "單支特價198元 買一送一,任2支198元 · 平均一支$99",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010732.png",
+          "url": ""
+        },
+        {
+          "name": "高露潔全效淨化口氣牙膏(110g)",
+          "sub": "個人清潔用品",
+          "price": "單支特價198元 買一送一,任2支198元 · 平均一支$99",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010435.png",
+          "url": ""
+        },
+        {
+          "name": "雀巢克寧100%純生乳奶粉(2.2kg)",
+          "sub": "沖調飲品",
+          "price": "特價 · 每罐$742",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/01210041.png",
+          "url": ""
+        },
+        {
+          "name": "豬瘦絞肉（粗）約３５０ｇ",
           "sub": "精肉類",
-          "price": "特價 · 盒$135",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/310084.png",
-          "url": ""
-        },
-        {
-          "name": "意大利金莎十六粒分享禮盒(200g)",
-          "sub": "糖果類",
-          "price": "單盒特價213元 買二特價,2盒419元 · 平均一盒$210",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140029.png",
+          "price": "特價 · 盒$99",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/311421.png",
           "url": ""
         }
       ],
@@ -2344,7 +2365,7 @@
       "score": 88
     },
     {
-      "id": "dp_20261224_6",
+      "id": "dp_20261225_6",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2487,13 +2508,6 @@
           "url": ""
         },
         {
-          "name": "牛心蕃茄（產銷履歷）２～３粒／約３００ｇ",
-          "sub": "蔬菜類",
-          "price": "特價 · 盒$35",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/115054.png",
-          "url": ""
-        },
-        {
           "name": "可樂果豌豆酥-古早味(315g)",
           "sub": "酥脆點心",
           "price": "特價 · 每包$88",
@@ -2527,6 +2541,13 @@
           "price": "單瓶特價60元 買二特價,2瓶116元 · 平均一瓶$58",
           "image": "https://www.pxmart.com.tw/Api/Images/Goods/51050072.png",
           "url": ""
+        },
+        {
+          "name": "老協珍人蔘精(60ml*14入)",
+          "sub": "保健營養食品",
+          "price": "單盒特價867元 買二送一,任3盒1734元 · 平均一盒$578",
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/31010238.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -2537,7 +2558,7 @@
       "score": 88
     },
     {
-      "id": "dp_20261224_8",
+      "id": "dp_20261225_8",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2730,7 +2751,7 @@
       "score": 88
     },
     {
-      "id": "dp_20261224_10",
+      "id": "dp_20261225_10",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2739,22 +2760,22 @@
       "badge": "天天省更多",
       "tone": "gold",
       "title": "全聯當期DM｜天天省更多",
-      "summary": "檔期 2026-12-24～當期，內含全聯官方 DM 商品圖與特價明細，點開即可直接瀏覽比價。",
-      "detailText": "全聯福利中心《天天省更多》官方線上 DM 精選商品一覽（檔期 2026-12-24 ～ ，實際價格與庫存以門市現場為準）：",
+      "summary": "檔期 2026-12-25～當期，內含全聯官方 DM 商品圖與特價明細，點開即可直接瀏覽比價。",
+      "detailText": "全聯福利中心《天天省更多》官方線上 DM 精選商品一覽（檔期 2026-12-25 ～ ，實際價格與庫存以門市現場為準）：",
       "coverImage": "https://www.pxmart.com.tw/Api/Images/uploads/1301x488_EDLP_02_6deb015600.webp",
       "images": [
         "https://www.pxmart.com.tw/Api/Images/uploads/1301x488_EDLP_02_6deb015600.webp"
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pxmart.com.tw/campaign/life-will/best-buy/%E5%A4%A9%E5%A4%A9%E7%9C%81%E6%9B%B4%E5%A4%9A",
       "source": "全聯官方DM",
       "score": 88
     },
     {
-      "id": "dp_20261224_45",
+      "id": "dp_20261225_45",
       "brand": "石二鍋",
       "domains": [
         "12hotpot.com.tw"
@@ -2772,14 +2793,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.12hotpot.com.tw/news.php?url_name=pokemon",
       "source": "石二鍋官網",
       "score": 88
     },
     {
-      "id": "dp_20261224_48",
+      "id": "dp_20261225_48",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2796,14 +2817,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/branpc/msi-infinite-s3-white/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_49",
+      "id": "dp_20261225_49",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2820,14 +2841,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/misc/sony-dualsense-xmas/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_50",
+      "id": "dp_20261225_50",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2844,14 +2865,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/misc/logitech-sanrio-261223/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_51",
+      "id": "dp_20261225_51",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2868,14 +2889,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/monitor/acer-monitor-2/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_52",
+      "id": "dp_20261225_52",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2892,14 +2913,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/monitor/aoc-q27g40zdf-gh210/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_53",
+      "id": "dp_20261225_53",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2916,14 +2937,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/earphone/shopee-shanight-261221/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_54",
+      "id": "dp_20261225_54",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2940,14 +2961,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/keyboard/keychron-k10he-20261221ad/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_55",
+      "id": "dp_20261225_55",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2964,14 +2985,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/monitor/asus-benq-viewsonic-261219/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_56",
+      "id": "dp_20261225_56",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2988,14 +3009,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/wow-coolpc/asus-white-diy/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_57",
+      "id": "dp_20261225_57",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -3012,14 +3033,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/branpc/gigabyte-brixn150-261217/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261224_11",
+      "id": "dp_20261225_11",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -3043,31 +3064,7 @@
       "score": 84
     },
     {
-      "id": "dp_20261224_46",
-      "brand": "星巴克",
-      "domains": [
-        "starbucks.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "星巴克活動",
-      "tone": "gold",
-      "title": "星巴克｜LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包",
-      "summary": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
-      "detailText": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
-      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026121010291063_44.jpg",
-      "images": [
-        "https://www.starbucks.com.tw/objects/images/storeevent/2026121010291063_44.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-15",
-      "endDate": "2027-01-14",
-      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5552",
-      "source": "星巴克官網",
-      "score": 83
-    },
-    {
-      "id": "dp_20261224_47",
+      "id": "dp_20261225_46",
       "brand": "星巴克",
       "domains": [
         "starbucks.com.tw"
@@ -3091,7 +3088,31 @@
       "score": 83
     },
     {
-      "id": "dp_20261224_35",
+      "id": "dp_20261225_47",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "星巴克活動",
+      "tone": "gold",
+      "title": "星巴克｜LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包",
+      "summary": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
+      "detailText": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
+      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026121010291063_44.jpg",
+      "images": [
+        "https://www.starbucks.com.tw/objects/images/storeevent/2026121010291063_44.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-15",
+      "endDate": "2027-01-14",
+      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5552",
+      "source": "星巴克官網",
+      "score": 83
+    },
+    {
+      "id": "dp_20261225_35",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -3108,38 +3129,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.pizzahut.com.tw/promotions/?mode=step_2&cu=11&p_id=19699",
       "source": "必勝客官網",
       "score": 82
     },
     {
-      "id": "dp_20261224_58",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜隨時預約取 · 隨買跨店取",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261224_59",
+      "id": "dp_20261225_58",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3156,86 +3153,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://nevent.family.com.tw/the5MealLifeTOY/",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261224_60",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜行憲聰明消費學 · 聖誕5天滿額送好禮！再享萬點回饋",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://pse.is/smart20261225",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261224_61",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261224_62",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜新春福袋 · 2027潮流福袋 抽百萬💰",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/2027luckybag/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261224_63",
+      "id": "dp_20261225_59",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3252,14 +3177,110 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://nevent.family.com.tw/2027newyeargift/",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261224_64",
+      "id": "dp_20261225_60",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜隨時預約取 · 隨買跨店取",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-25",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261225_61",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-25",
+      "endDate": "",
+      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261225_62",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜行憲聰明消費學 · 聖誕5天滿額送好禮！再享萬點回饋",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-25",
+      "endDate": "",
+      "url": "https://pse.is/smart20261225",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261225_63",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜新春福袋 · 2027潮流福袋 抽百萬💰",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-25",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/2027luckybag/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261225_64",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3276,167 +3297,108 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://nevent.family.com.tw/2026hotpot",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261224_75",
-      "brand": "肯德基",
-      "domains": [
-        "kfc.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "限時特惠",
-      "tone": "gold",
-      "title": "肯德基冬至耶誕精選5碼優惠券套餐",
-      "summary": "肯德基推出冬季限定5碼優惠代碼，多款炸雞、蛋撻組合餐超殺折扣，最高省百元。",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "咔啦脆雞",
-          "sub": "2塊+原味蛋撻+百事可樂",
-          "price": "129元",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "上校雞塊",
-          "sub": "8塊+香酥脆薯+可樂",
-          "price": "99元",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "原味蛋撻",
-          "sub": "6入禮盒",
-          "price": "219元",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "咔啦雞腿堡",
-          "sub": "1個+原味蛋撻+冰檸檬紅茶",
-          "price": "139元",
-          "image": "",
-          "url": ""
-        }
-      ],
-      "codes": [
-        "40523",
-        "40524",
-        "40525"
-      ],
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-31",
-      "url": "https://www.kfcclub.com.tw/coupon",
-      "source": "肯德基官方優惠券",
-      "score": 96
-    },
-    {
-      "id": "dp_20261224_76",
+      "id": "dp_20261225_79",
       "brand": "麥當勞",
       "domains": [
         "mcdonalds.com.tw"
       ],
       "category": "餐飲咖啡",
-      "badge": "買一送一",
+      "badge": "歡樂送優惠",
       "tone": "hot",
-      "title": "麥當勞歡樂送深夜食堂與超值優惠",
-      "summary": "麥當勞歡樂送網路訂餐輸入指定優惠代碼，即享指定人氣飲品與點心買一送一優惠。",
+      "title": "麥當勞歡樂送網路訂餐專屬優惠",
+      "summary": "使用麥當勞歡樂送網路訂餐，輸入指定優惠碼即享指定人氣品項買一送一。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
+          "name": "經典大薯",
+          "sub": "歡樂送網路訂餐限定",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
           "name": "經典那堤",
-          "sub": "冰熱皆可/歡樂送專屬",
+          "sub": "冰熱任選",
           "price": "買一送一",
           "image": "",
           "url": ""
         },
         {
-          "name": "經典美式咖啡",
-          "sub": "冰熱皆可/歡樂送專屬",
-          "price": "買一送一",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "麥克鷄塊",
-          "sub": "6塊/歡樂送專屬",
-          "price": "買一送一",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "薯餅",
-          "sub": "歡樂送專屬",
+          "name": "金黃地瓜條",
+          "sub": "限時加碼",
           "price": "買一送一",
           "image": "",
           "url": ""
         }
       ],
       "codes": [
-        "26MCD1",
-        "26MCD2"
+        "26WHS1",
+        "BOGOF"
       ],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "2026-12-31",
-      "url": "https://www.mcdonalds.com.tw/s/delivery",
-      "source": "麥當勞官網",
+      "url": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
+      "source": "官方活動查證",
       "score": 95
     },
     {
-      "id": "dp_20261224_68",
-      "brand": "全家便利商店",
+      "id": "dp_20261225_80",
+      "brand": "肯德基",
       "domains": [
-        "family.com.tw"
+        "kfcclub.com.tw"
       ],
-      "category": "超商",
-      "badge": "康康五",
+      "category": "餐飲咖啡",
+      "badge": "5碼優惠",
       "tone": "hot",
-      "title": "全家 Fami!ce 霜淇淋聖誕週末超值優惠",
-      "summary": "迎戰聖誕與跨年檔期，全家Fami!ce霜淇淋與指定熱門飲品推出限時優惠。",
+      "title": "肯德基年末歡聚超值5碼優惠套餐",
+      "summary": "出示優惠代碼或於官網輸入，即享咔啦雞腿堡與蛋撻超值組合價。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "Fami!ce 霜淇淋",
-          "sub": "不限口味，全台門市",
-          "price": "第2支10元",
+          "name": "咔啦雞腿堡+原味蛋撻+百事可樂",
+          "sub": "優惠代碼 40567",
+          "price": "$125",
           "image": "",
           "url": ""
         },
         {
-          "name": "Let's Café 特濃美式",
-          "sub": "大杯，不限冰熱",
-          "price": "買一送一",
+          "name": "上校雞塊+香酥脆薯+可樂",
+          "sub": "點心下午茶組",
+          "price": "$88",
           "image": "",
           "url": ""
         },
         {
-          "name": "私品茶 鮮露青茶",
-          "sub": "大杯，同品項",
-          "price": "買一送一",
+          "name": "青花椒咔啦雞腿堡套餐",
+          "sub": "附地瓜 QQ 球",
+          "price": "$149",
           "image": "",
           "url": ""
         }
       ],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-27",
-      "url": "https://www.family.com.tw/",
-      "source": "全家便利商店官網",
+      "codes": [
+        "40567",
+        "40568"
+      ],
+      "startDate": "2026-12-25",
+      "endDate": "2027-01-05",
+      "url": "https://www.kfcclub.com.tw/coupon",
+      "source": "官方活動查證",
       "score": 94
     },
     {
-      "id": "dp_20261224_65",
+      "id": "dp_20261225_65",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
@@ -3451,51 +3413,65 @@
       "images": [],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://www.instagram.com/lopia_taiwan_official/",
       "source": "LOPIA 台灣官方 IG",
       "score": 92
     },
     {
-      "id": "dp_20261224_69",
-      "brand": "萊爾富",
+      "id": "dp_20261225_76",
+      "brand": "家樂福",
       "domains": [
-        "hilife.com.tw"
+        "carrefour.com.tw"
       ],
-      "category": "超商",
-      "badge": "咖啡優惠",
+      "category": "超市量販",
+      "badge": "年終特惠",
       "tone": "gold",
-      "title": "萊爾富 Hi Café 大杯美式拿鐵限時買一送一",
-      "summary": "Hi Café 大杯美式與大杯拿鐵同品項限時買一送一，暖心陪您過聖誕！",
+      "title": "家樂福量販店年終大特賣指定家電與年節禮盒優惠",
+      "summary": "家樂福量販與線上購物同步推出年終強檔，指定家電、日用百貨及禮盒滿額現折，會員同享點數加倍。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "Hi Café 大杯美式咖啡",
-          "sub": "冰熱不拘",
-          "price": "買一送一",
+          "name": "飛利浦智能萬用鍋",
+          "sub": "型號HD2179",
+          "price": "特價3,990元",
           "image": "",
           "url": ""
         },
         {
-          "name": "Hi Café 大杯拿鐵咖啡",
-          "sub": "冰熱不拘",
-          "price": "買一送一",
+          "name": "指定進口年節禮盒",
+          "sub": "綜合餅乾禮盒",
+          "price": "第二件5折",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "日系多功能微波爐",
+          "sub": "20L",
+          "price": "特價2,490元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "大容量洗衣精補充包",
+          "sub": "1.5kg x4入",
+          "price": "特價199元",
           "image": "",
           "url": ""
         }
       ],
       "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-27",
-      "url": "https://www.hilife.com.tw/page/activity",
-      "source": "萊爾富官網",
-      "score": 90
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-31",
+      "url": "https://www.carrefour.com.tw/",
+      "source": "家樂福官網DM",
+      "score": 88
     },
     {
-      "id": "dp_20261224_66",
+      "id": "dp_20261225_66",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
@@ -3510,14 +3486,14 @@
       "images": [],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mU3hQdVBQRFFlZDhPVzFPejhuWTRkLVZFQVF2OVVXbGJNR0htR2ZraG1DWjNWNnVIazVoSUV5djdqMEIwclFpZVVOXzlEQQ?oc=5",
       "source": "LOPIA 台灣快訊",
       "score": 82
     },
     {
-      "id": "dp_20261224_67",
+      "id": "dp_20261225_67",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
@@ -3525,16 +3501,16 @@
       "category": "超市量販",
       "badge": "LOPIA 優惠",
       "tone": "gold",
-      "title": "日人氣超市和牛堆滿貨沒人買？傳「買1送1也救不了」網點1殘酷現實",
+      "title": "JCB2027年權益再加碼！信用卡優惠擴大至超商、日系超市",
       "summary": "台灣媒體報導之 LOPIA 樂比亞近期合作回饋／門市優惠資訊，點開查看報導或前往官方 IG。",
-      "detailText": "日人氣超市和牛堆滿貨沒人買？傳「買1送1也救不了」網點1殘酷現實 可點擊下方按鈕查看相關資訊，或前往 LOPIA 台灣官方 IG (@lopia_taiwan_official) 確認各分店最新公告。",
+      "detailText": "JCB2027年權益再加碼！信用卡優惠擴大至超商、日系超市 可點擊下方按鈕查看相關資訊，或前往 LOPIA 台灣官方 IG (@lopia_taiwan_official) 確認各分店最新公告。",
       "coverImage": "",
       "images": [],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiRlAwZ2VvS2RoMGlDTkJha0NvOVZvMERSN1FkcjI0Y2gtb1NxZnl4RHJ3WjdOVFlfaDIxcHVJeVRBMHpDM3VKU2NuZWNRRzV4UEFKcTF0TlJsVFk4Z1kwdGxqcFpkZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQUtkN0p1NFRvTFdZT214endOdUd6SzFnVkxEWmM0RC02SlBMTFZVLUx5WFItZ1dyNHBxX1JBREhYN3lKYjFwMElVMko3OEE1S3RNdGVJN0lvTmNRdXRZ0gFkQVVfeXFMUGN0MjlLZlZlMTZBbEFsZlZOUGNTUnRFNmJ6LWVHZkxDM3ZENFE2eFptNGpqRGZLNHdycGZ1UFlsdGVJM1BXUmhXU0FSYnJuaVFhTVpzR2hYZVd4V1g5WmkyVlVyRg?oc=5",
       "source": "LOPIA 台灣快訊",
       "score": 82
     }
