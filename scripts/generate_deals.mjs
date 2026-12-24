@@ -68,7 +68,14 @@ async function fetchText(url, timeoutMs = 12000) {
   const ac = new AbortController();
   const t = setTimeout(() => ac.abort(), timeoutMs);
   try {
-    const r = await fetch(url, { headers: { "User-Agent": UA }, signal: ac.signal });
+    const r = await fetch(url, {
+      headers: {
+        "User-Agent": UA,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json,*/*;q=0.8",
+        "Accept-Language": "zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7"
+      },
+      signal: ac.signal
+    });
     if (!r.ok) return "";
     return await r.text();
   } catch {
@@ -1107,7 +1114,7 @@ async function scrapeSushiro(todayIso) {
 }
 
 // ============================================================================
-// 3L. 藏壽司 Kura Sushi 台灣官網（Next.js __NEXT_DATA__ 扭蛋聯名＆期間限定）
+// 3L. 藏壽司 Kura Sushi 台灣官網（Next.js __NEXT_DATA__ info.slides 扭蛋聯名＆期間限定）
 // ============================================================================
 async function scrapeKuraSushi(todayIso) {
   const out = [];
@@ -1117,24 +1124,26 @@ async function scrapeKuraSushi(todayIso) {
     const pp = extractNextPageProps(html);
     const seen = new Set();
 
-    // Check info / news items + exclusive banners
-    const infoList = Array.isArray(pp?.info) ? pp.info : [];
-    for (const item of infoList.slice(0, 6)) {
-      const title = decodeHtml(item?.title || item?.name || "").trim();
-      const rawImg = item?.image || item?.cover || item?.src || "";
+    const slides = Array.isArray(pp?.info?.slides) ? pp.info.slides : [];
+    for (const item of slides) {
+      if (out.length >= 6) break;
+      const rawTitle = decodeHtml(item?.title || "").trim();
+      if (/中獎名單|問卷|公告|暫停|徵才/.test(rawTitle)) continue;
+      const rawImg = item?.cover || item?.image || item?.src || "";
       const img = rawImg ? (rawImg.startsWith("http") ? rawImg : `${base}${rawImg.startsWith("/") ? "" : "/"}${rawImg}`) : "";
-      if (!title || !img || seen.has(title)) continue;
-      seen.add(title);
       const link = item?.link && /^https?:\/\//i.test(item.link) ? item.link : `${base}/`;
+      if (!img || seen.has(img)) continue;
+      seen.add(img);
+      const title = rawTitle || `藏壽司當期限定＆聯名活動 #${out.length + 1}`;
       out.push({
         brand: "藏壽司",
         domains: ["kurasushi.tw"],
         category: "餐飲咖啡",
-        badge: /扭蛋|聯名|贈|抽/.test(title) ? "聯名扭蛋" : "藏壽司活動",
-        tone: "gold",
+        badge: /扭蛋|聯名|贈|抽/.test(title) ? "聯名扭蛋" : "期間限定",
+        tone: /扭蛋|聯名/.test(title) ? "hot" : "gold",
         title: title.startsWith("藏壽司") ? title : `藏壽司｜${title}`,
-        summary: "台灣藏壽司官方最新扭蛋聯名／期間限定壽司活動，點擊前往官網查看。",
-        detailText: `${title}\n\n請點擊下方按鈕前往台灣藏壽司官網查看完整活動與門市資訊。`,
+        summary: "台灣藏壽司官方最新扭蛋聯名與期間限定壽司活動，點擊直達官方活動頁。",
+        detailText: `${title}\n\n請點擊下方按鈕前往台灣藏壽司官方活動頁面查看完整介紹與門市資訊。`,
         coverImage: img,
         images: [img],
         items: [],
@@ -1143,43 +1152,67 @@ async function scrapeKuraSushi(todayIso) {
         endDate: "",
         url: link,
         source: "藏壽司官網",
-        score: 87
+        score: 90
       });
-    }
-
-    const excList = Array.isArray(pp?.exclusive) ? pp.exclusive : [];
-    for (const blk of excList) {
-      for (const im of blk?.images || []) {
-        if (out.length >= 5) break;
-        const src = im?.src || "";
-        if (!src || /imgur\.com\/SI8UXb8/i.test(src)) continue;
-        const img = src.startsWith("http") ? src : `${base}${src.startsWith("/") ? "" : "/"}${src}`;
-        const link = im?.link && /^https?:\/\//i.test(im.link) ? im.link : `${base}/`;
-        if (/\/shops$/i.test(link) || seen.has(img)) continue;
-        seen.add(img);
-        out.push({
-          brand: "藏壽司",
-          domains: ["kurasushi.tw"],
-          category: "餐飲咖啡",
-          badge: "期間限定",
-          tone: "gold",
-          title: `藏壽司｜當期主打限定與扭蛋活動`,
-          summary: "台灣藏壽司官網精選活動海報，點擊直達官方活動說明頁。",
-          detailText: "台灣藏壽司當期官方限定活動海報，點擊下方按鈕前往官方頁面。",
-          coverImage: img,
-          images: [img],
-          items: [],
-          codes: [],
-          startDate: todayIso,
-          endDate: "",
-          url: link,
-          source: "藏壽司官網",
-          score: 86
-        });
-      }
     }
   } catch (e) {
     console.warn("[KuraSushi] err:", e.message);
+  }
+  return out;
+}
+
+// ============================================================================
+// 3N. 萬家福（原家樂福 uni-prosperity.com.tw）WordPress REST API 當期優惠海報
+// ============================================================================
+async function scrapeCarrefour(todayIso) {
+  const out = [];
+  try {
+    const posts = await fetchJson(
+      "https://www.uni-prosperity.com.tw/wp-json/wp/v2/posts?per_page=30&_embed",
+      12000
+    );
+    if (!Array.isArray(posts)) return out;
+    const seen = new Set();
+    for (const p of posts) {
+      if (out.length >= 8) break;
+      const title = decodeHtml(p?.title?.rendered || "").trim();
+      const link = String(p?.link || "").trim();
+      if (!title || !link || seen.has(title)) continue;
+      // Skip winner lists, test drafts, DIY craft guides, and expired posts
+      if (/winnerlist|中獎|抽獎公告|材料包|手作說明|\btest\b|測試|更正公告|反詐騙/i.test(`${title} ${link}`)) continue;
+      const plainBody = stripHtmlTags(p?.content?.rendered || "");
+      if (isExpiredByText({ title, summary: plainBody.slice(0, 200), detailText: plainBody.slice(0, 400) }, todayIso)) continue;
+
+      const img =
+        p?._embedded?.["wp:featuredmedia"]?.[0]?.source_url ||
+        p?.content?.rendered?.match(/https?:\/\/[^"'\s<>]+\.(?:jpg|jpeg|png|webp)/i)?.[0] ||
+        "";
+      if (!img) continue;
+      seen.add(title);
+
+      const isHot = /9折|買一送一|回饋|生鮮|元旦|滿額|折/.test(title);
+      out.push({
+        brand: "萬家福",
+        domains: ["uni-prosperity.com.tw", "carrefour.com.tw"],
+        category: "超市量販",
+        badge: /9折/.test(title) ? "全館9折" : /買一送一/.test(title) ? "買一送一" : "萬家福優惠",
+        tone: isHot ? "hot" : "gold",
+        title: title.startsWith("萬家福") || title.startsWith("家樂福") ? title : `萬家福｜${title}`,
+        summary: (plainBody.slice(0, 115) || "萬家福（原家樂福）官方當期優惠活動，點擊直達官方說明頁。"),
+        detailText: plainBody.slice(0, 800) || `${title}\n\n請點擊下方按鈕前往萬家福官方活動頁。`,
+        coverImage: img,
+        images: [img],
+        items: [],
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: link,
+        source: "萬家福官網",
+        score: isHot ? 92 : 86
+      });
+    }
+  } catch (e) {
+    console.warn("[Carrefour/UniProsperity] err:", e.message);
   }
   return out;
 }
@@ -1667,7 +1700,7 @@ async function main() {
     process.exit(1);
   }
 
-  const [pxDeals, fmDeals, sevenDeals, coolDeals, sbDeals, mcdDeals, phDeals, bkDeals, coDeals, lopiaDeals, p21Deals, sushiroDeals, kuraDeals, hotpotDeals, pttDeals, aiDeals] = await Promise.all([
+  const [pxDeals, fmDeals, sevenDeals, coolDeals, sbDeals, mcdDeals, phDeals, bkDeals, coDeals, cfDeals, lopiaDeals, p21Deals, sushiroDeals, kuraDeals, hotpotDeals, pttDeals, aiDeals] = await Promise.all([
     scrapePxMart(todayInfo.isoDate),
     scrapeFamilyMart(todayInfo.isoDate),
     scrapeSevenEleven(todayInfo.isoDate),
@@ -1677,6 +1710,7 @@ async function main() {
     scrapePizzaHut(todayInfo.isoDate),
     scrapeBurgerKing(todayInfo.isoDate),
     scrapeCostco(todayInfo.isoDate),
+    scrapeCarrefour(todayInfo.isoDate),
     scrapeLopiaTaiwan(todayInfo.isoDate),
     scrape21Plus(todayInfo.isoDate),
     scrapeSushiro(todayInfo.isoDate),
@@ -1687,11 +1721,11 @@ async function main() {
   ]);
 
   console.log(
-    `[DealPulse v6.5] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, 711:${sevenDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PH:${phDeals.length}, BK:${bkDeals.length}, Costco:${coDeals.length}, LOPIA:${lopiaDeals.length}, 21Plus:${p21Deals.length}, Sushiro:${sushiroDeals.length}, Kura:${kuraDeals.length}, 12Hotpot:${hotpotDeals.length}, PTT:${pttDeals.length}, AI:${aiDeals.length}`
+    `[DealPulse v6.9] Counts -> PX:${pxDeals.length}, FM:${fmDeals.length}, 711:${sevenDeals.length}, Coolpc:${coolDeals.length}, SB:${sbDeals.length}, MCD:${mcdDeals.length}, PH:${phDeals.length}, BK:${bkDeals.length}, Costco:${coDeals.length}, Carrefour:${cfDeals.length}, LOPIA:${lopiaDeals.length}, 21Plus:${p21Deals.length}, Sushiro:${sushiroDeals.length}, Kura:${kuraDeals.length}, 12Hotpot:${hotpotDeals.length}, PTT:${pttDeals.length}, AI:${aiDeals.length}`
   );
 
   // Count how many real official poster deals each brand already has
-  const directVisuals = [...pxDeals, ...sevenDeals, ...mcdDeals, ...coDeals, ...bkDeals, ...phDeals, ...p21Deals, ...sushiroDeals, ...kuraDeals, ...hotpotDeals, ...sbDeals, ...coolDeals, ...fmDeals, ...lopiaDeals, ...pttDeals];
+  const directVisuals = [...pxDeals, ...sevenDeals, ...mcdDeals, ...coDeals, ...cfDeals, ...bkDeals, ...phDeals, ...p21Deals, ...sushiroDeals, ...kuraDeals, ...hotpotDeals, ...sbDeals, ...coolDeals, ...fmDeals, ...lopiaDeals, ...pttDeals];
   const visualCountByBrand = new Map();
   for (const d of directVisuals) {
     if (d.coverImage && d.brand) {
