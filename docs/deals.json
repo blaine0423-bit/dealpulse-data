@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-24T10:25:00+08:00",
+  "updatedAt": "2026-12-24T10:36:00+08:00",
   "dateStr": "2026-12-24",
   "count": 58,
   "deals": [
@@ -1977,30 +1977,6 @@
       "category": "餐飲咖啡",
       "badge": "星巴克活動",
       "tone": "gold",
-      "title": "星巴克｜LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包",
-      "summary": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
-      "detailText": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
-      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026121010291063_44.jpg",
-      "images": [
-        "https://www.starbucks.com.tw/objects/images/storeevent/2026121010291063_44.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-15",
-      "endDate": "2027-01-14",
-      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5552",
-      "source": "星巴克官網",
-      "score": 83
-    },
-    {
-      "id": "dp_20261224_36",
-      "brand": "星巴克",
-      "domains": [
-        "starbucks.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "星巴克活動",
-      "tone": "gold",
       "title": "星巴克｜【經典。無可取代】太妃核果風味系列飲品集點活動",
       "summary": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
       "detailText": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
@@ -2013,6 +1989,30 @@
       "startDate": "2026-11-04",
       "endDate": "2026-12-30",
       "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5441",
+      "source": "星巴克官網",
+      "score": 83
+    },
+    {
+      "id": "dp_20261224_36",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "星巴克活動",
+      "tone": "gold",
+      "title": "星巴克｜LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包",
+      "summary": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
+      "detailText": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
+      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026121010291063_44.jpg",
+      "images": [
+        "https://www.starbucks.com.tw/objects/images/storeevent/2026121010291063_44.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-15",
+      "endDate": "2027-01-14",
+      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5552",
       "source": "星巴克官網",
       "score": 83
     },
@@ -2073,47 +2073,23 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜新春福袋 · 2027潮流福袋 抽百萬💰",
+      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-24",
       "endDate": "",
-      "url": "https://nevent.family.com.tw/2027luckybag/",
+      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
       "source": "全家官網",
       "score": 78
     },
     {
       "id": "dp_20261224_48",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜鮮食娃仔 · 全家一日五食，全家鮮食造型娃仔新登場！",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/the5MealLifeTOY/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261224_49",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2137,7 +2113,7 @@
       "score": 78
     },
     {
-      "id": "dp_20261224_50",
+      "id": "dp_20261224_49",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2145,23 +2121,23 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
+      "title": "全家｜鮮食娃仔 · 全家一日五食，全家鮮食造型娃仔新登場！",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-24",
       "endDate": "",
-      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
+      "url": "https://nevent.family.com.tw/the5MealLifeTOY/",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261224_51",
+      "id": "dp_20261224_50",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2181,6 +2157,30 @@
       "startDate": "2026-12-24",
       "endDate": "",
       "url": "https://nevent.family.com.tw/261209_Preorderevent/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261224_51",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜新春福袋 · 2027潮流福袋 抽百萬💰",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/2027luckybag/",
       "source": "全家官網",
       "score": 78
     },
@@ -2209,7 +2209,7 @@
       "score": 78
     },
     {
-      "id": "dp_20261224_57",
+      "id": "dp_20261224_62",
       "brand": "肯德基",
       "domains": [
         "kfc.com.tw"
@@ -2274,7 +2274,7 @@
       "score": 92
     },
     {
-      "id": "dp_20261224_58",
+      "id": "dp_20261224_63",
       "brand": "麥當勞",
       "domains": [
         "mcdonalds.com"
