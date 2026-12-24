@@ -1,9 +1,205 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-24T10:36:00+08:00",
+  "updatedAt": "2026-12-24T11:08:00+08:00",
   "dateStr": "2026-12-24",
-  "count": 58,
+  "count": 69,
   "deals": [
+    {
+      "id": "dp_20261224_29",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "爆款 29折起",
+      "tone": "hot",
+      "title": "好市多｜當期必買爆款 Top 24（最高現省 $8,540）",
+      "summary": "從好市多全站 226 款線上特惠中去重精選最划算爆款，點開直接看 24 款商品圖與直達連結！",
+      "detailText": "好市多當期精選 Top 24 爆款特惠（已自動過濾重複尺寸，依折扣力道與熱門度排序，點擊任一商品直接前往好市多購買頁）：",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/ha3/h54/501515008901150.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/ha3/h54/501515008901150.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/hda/ha9/492247864770590.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/hd6/h4d/501515002150942.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/h0a/hf7/524872813805598.jpg"
+      ],
+      "items": [
+        {
+          "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
+          "sub": "約 2.9 折 · 現省 $690",
+          "price": "特價 $285",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/ha3/h54/501515008901150.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683"
+        },
+        {
+          "name": "聖誕玩偶音樂裝飾 2件組 / 3歲以上",
+          "sub": "約 3 折 · 現省 $750",
+          "price": "特價 $319",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hda/ha9/492247864770590.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Animated-Christmas-Plush-2-Piece-Set-Ages-3-and-up/p/693793"
+        },
+        {
+          "name": "LED 璀璨耶誕擺飾 2件組",
+          "sub": "約 3 折 · 現省 $650",
+          "price": "特價 $279",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hd6/h4d/501515002150942.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592"
+        },
+        {
+          "name": "科克蘭 雙面包裝紙 多種款式選擇",
+          "sub": "約 3 折 · 現省 $420",
+          "price": "特價 $179",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h0a/hf7/524872813805598.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739"
+        },
+        {
+          "name": "聖誕節擺飾 4件組",
+          "sub": "約 3.5 折 · 現省 $700",
+          "price": "特價 $369",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h47/h42/502597125144606.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634"
+        },
+        {
+          "name": "伊萊克斯 12公升極適家居 500 清淨除濕機 ED1251DD",
+          "sub": "約 7.7 折 · 現省 $3,000",
+          "price": "特價 $9,789",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/ha5/386020185866270.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Electrolux-12-L-Ultimate-Home-500-Air-Purifying-Dehumidifier-ED1251DD/p/154926"
+        },
+        {
+          "name": "飛利浦 全自動義式咖啡機 EP2331",
+          "sub": "約 7.9 折 · 現省 $3,400",
+          "price": "特價 $13,099",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h16/h5d/298414212513822.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-Espresso-Coffee-Machine-EP2331/p/146253"
+        },
+        {
+          "name": "正負零 23公升 除濕機 XQJ-DC020",
+          "sub": "約 7.9 折 · 現省 $3,000",
+          "price": "特價 $11,599",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h02/h29/523569714528286.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/0-23-L-Air-Purifying-Dehumidifier-XQJ-DC020/p/160787"
+        },
+        {
+          "name": "夏普 457公升自動除菌離子左右開任意門冰箱 SJ-MW45CT-S",
+          "sub": "約 8 折 · 現省 $8,540",
+          "price": "特價 $34,159",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hcc/h8d/483940785455134.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Overall-Capacity-350-500-L/SHARP-457-L-5-Door-J-Tech-Inverter-Refrigerator-SJ-MW45CT-S/p/161802"
+        },
+        {
+          "name": "3M 淨呼吸 20公升雙效空氣清淨除濕機 FD-Y200L Plus",
+          "sub": "約 8 折 · 現省 $3,600",
+          "price": "特價 $14,399",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hb3/421140993212446.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/3M-Filtrete-20-L-Air-Purifier-Dehumidifier-FD-Y200L-Plus/p/157136"
+        },
+        {
+          "name": "Winix 變頻除濕機 DXWU179-PYT (DXW17L)",
+          "sub": "約 8 折 · 現省 $2,800",
+          "price": "特價 $11,199",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hda/haa/524431992061982.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Winix-Dehumidifier-DXWU179-PYT-DXW17L/p/163415"
+        },
+        {
+          "name": "Sony 3.1聲道 BRAVIA Theatre Bar 5 單件式喇叭搭配無線重低音揚聲器 HT-B500",
+          "sub": "約 8 折 · 現省 $2,400",
+          "price": "特價 $9,549",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/he2/hd3/504582153994270.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Sony-31-Channel-BRAVIA-Theatre-Bar-5-Soundbar-with-Wireless-Subwoofer-HT-B500/p/162420"
+        },
+        {
+          "name": "惠而浦 20公升第六感智能除濕機 WDEE20TW",
+          "sub": "約 8 折 · 現省 $2,300",
+          "price": "特價 $8,999",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/hfd/207741150232606.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Whirlpool-20-L-6th-Sense-Smart-Dehumidifier-WDEE20TW/p/143539"
+        },
+        {
+          "name": "歌帝梵 X 玩具總動員 醇享綜合巧克力手提鐵盒 雙入組 205公克",
+          "sub": "約 6.8 折 · 現省 $300",
+          "price": "特價 $629",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hfd/h4e/507675076231198.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/GODIVA-X-Toy-Story-Naps-Assorted-Gift-Box-2-Pack-Set-205-g/p/2026100"
+        },
+        {
+          "name": "舒潔 三層抽取式衛生紙 120抽 X 64入",
+          "sub": "約 7.6 折 · 現省 $339",
+          "price": "特價 $1,100",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h3f/hfe/501515265867806.jpg",
+          "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Kleenex-Baby-Soft-3-Ply-Interfold-Bath-Tissue-120-Sheet-X-64-Count/p/312200"
+        },
+        {
+          "name": "Kewpie 焙煎胡麻醬１公升",
+          "sub": "約 7.4 折 · 現省 $59",
+          "price": "特價 $166",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hde/hab/434799002615838.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022"
+        },
+        {
+          "name": "飛利浦 氣炸鍋 NA341",
+          "sub": "約 8 折 · 現省 $1,400",
+          "price": "特價 $5,599",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/h48/418236350890014.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Philips-Airfryer-NA341/p/153312"
+        },
+        {
+          "name": "StriVectin 淡紋眼霜 30毫升+7毫升",
+          "sub": "約 7.7 折 · 現省 $400",
+          "price": "特價 $1,369",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h1d/h6d/103208556789790.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/StriVectin-Anti-Wrinkle-Intensive-Eye-Concentrate-For-Wrinkles-Plus-30-ml-7-ml/p/1539240"
+        },
+        {
+          "name": "TETSU 窒化鐵製炒鍋 30公分",
+          "sub": "約 7.8 折 · 現省 $500",
+          "price": "特價 $1,789",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/h39/523257385648158.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/TETSU-Nitriding-Iron-Wok-30-cm/p/136446"
+        },
+        {
+          "name": "象印 不鏽鋼真空保溫壺 1.9公升 SH-RA19",
+          "sub": "約 7.7 折 · 現省 $270",
+          "price": "特價 $929",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h49/484306781601822.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/Zojirushi-Stainless-Steel-Vacuum-Thermal-Pot-19-L-SH-RA19/p/141382"
+        },
+        {
+          "name": "象印 VE真空微電腦熱水瓶 CV-DXF40",
+          "sub": "約 8 折 · 現省 $950",
+          "price": "特價 $3,819",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hc3/ha9/15809938718750.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/Zojirushi-VE-Hybrid-Water-Boiler-and-Warmer-CV-DXF40/p/122574"
+        },
+        {
+          "name": "星巴克 派克市場 + 家常美式咖啡膠囊 72顆 適用NESCAFE Dolce Gusto機器",
+          "sub": "約 7.8 折 · 現省 $340",
+          "price": "特價 $1,209",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h66/hbb/382509559578654.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Pike-Place-Roast-House-Blend-Capsule-Pack-72-Count-NESCAFE-Dolce-Gusto-Compatible/p/136621"
+        },
+        {
+          "name": "25吋 LED 狗家族擺飾 3件組",
+          "sub": "約 7.3 折 · 現省 $1,000",
+          "price": "特價 $2,669",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/he4/h95/492247826726942.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/25-inch-LED-Dog-Family-3-Piece-Set/p/1929711"
+        },
+        {
+          "name": "Tescom 大風量負離子吹風機 TD570TW",
+          "sub": "約 7.8 折 · 現省 $330",
+          "price": "特價 $1,189",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/ha0/h34/368770434793502.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Tescom-Negative-Ion-Hair-Dryer-TD570TW/p/152520"
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/c/hot-buys",
+      "source": "好市多官網",
+      "score": 97
+    },
     {
       "id": "dp_20261224_9",
       "brand": "全聯福利中心",
@@ -25,145 +221,169 @@
           "name": "DARLIE好來清新綠茶漱口水(無酒精配方)(500ml)",
           "sub": "個人清潔用品",
           "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010365.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010365.png",
+          "url": ""
         },
         {
           "name": "DARLIE好來清新薄荷漱口水(500ml)",
           "sub": "個人清潔用品",
           "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010342.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010342.png",
+          "url": ""
         },
         {
           "name": "DARLIE好來清新薄荷漱口水(無酒精配方)(500ml)",
           "sub": "個人清潔用品",
           "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010879.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010879.png",
+          "url": ""
         },
         {
           "name": "DARLIE好來超氟多效護理牙膏(180gx2入)",
           "sub": "個人清潔用品",
           "price": "單組特價189元 買一送一,任2組189元 · 平均一組$95",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/90660212.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/90660212.png",
+          "url": ""
         },
         {
           "name": "SNUGGLE熊寶貝抗臭除菌芳香豆-乾爽皂香(280ml)",
           "sub": "家用清潔劑類",
           "price": "單包特價198元 任2包加贈20點 買一送一,任2包198元 · 平均一包$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59020372.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59020372.png",
+          "url": ""
         },
         {
           "name": "熊寶貝SNUGGLE天然溫和護衣芳香豆補充包-法國玫瑰X茉莉(300ml)",
           "sub": "家用清潔劑類",
           "price": "單包特價198元 任2包加贈20點 買一送一,任2包198元 · 平均一包$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61020372.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61020372.png",
+          "url": ""
         },
         {
           "name": "AMAZE經典擴香-白麝香琥珀淡香水(100ml)",
           "sub": "家用清潔劑類",
           "price": "單盒338元 買一送一,任2盒338元 · 平均一盒$169",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61030315.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61030315.png",
+          "url": ""
         },
         {
           "name": "OP抗菌消臭防蹣噴霧-清新海洋(400ml)",
           "sub": "家用清潔劑類",
           "price": "單瓶特價238元 買一送一,2瓶238元 · 平均一瓶$119",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61030274.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61030274.png",
+          "url": ""
         },
         {
           "name": "三好米台灣西螺生態米(一等米)(1.8kg)",
           "sub": "南北貨",
           "price": "單包232元 2包加贈20點 買一送一,2包232元 · 平均一包$116",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010069.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010069.png",
+          "url": ""
         },
         {
           "name": "三好米台灣西螺生態糙米(一等米)(1.5kg)",
           "sub": "南北貨",
           "price": "單包特價199元 買一送一,2包199元 · 平均一包$100",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/19010286.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/19010286.png",
+          "url": ""
         },
         {
           "name": "三好米花東米(1.5kg(二等米))",
           "sub": "南北貨",
           "price": "單包199元 買一送一,2包199元 · 平均一包$100",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/26120109.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/26120109.png",
+          "url": ""
         },
         {
           "name": "天生好米履歷鷺巡一等白米(2.2kg)",
           "sub": "南北貨",
           "price": "單包299元 買一送一,2包299元 · 平均一包$150",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/26010198.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/26010198.png",
+          "url": ""
         },
         {
           "name": "康乃馨超薄護墊-無香型(20片x4入)",
           "sub": "棉製品",
           "price": "單組87元 任2組加贈20點 買一送一,任2組87元 · 平均一組$44",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76210059.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76210059.png",
+          "url": ""
         },
         {
           "name": "康乃馨超薄護墊-微香型(20片x4入)",
           "sub": "棉製品",
           "price": "單組87元 任2組加贈20點 買一送一,任2組87元 · 平均一組$44",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76210060.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76210060.png",
+          "url": ""
         },
         {
           "name": "Dr.P ProX科研輕柔護墊特多量型220cc34cm(10片)",
           "sub": "棉製品",
           "price": "單包130元 買一送一,任2包130元 · 平均一包$65",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53020136.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53020136.png",
+          "url": ""
         },
         {
           "name": "Dr.P ProX科研輕柔護墊輕量型30cc19cm(26片)",
           "sub": "棉製品",
           "price": "單包130元 買一送一,任2包130元 · 平均一包$65",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53020133.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53020133.png",
+          "url": ""
         },
         {
           "name": "cama caf’e濾掛式咖啡-清爽花香(淺焙)(8g*8入)",
           "sub": "沖調飲品",
           "price": "單盒220元 買一送一,任2盒220元 · 平均一盒$110",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/15030081.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/15030081.png",
+          "url": ""
         },
         {
           "name": "cama caf’e濾掛式咖啡-經典風味(中焙)(8g*8入)",
           "sub": "沖調飲品",
           "price": "單盒220元 買一送一,任2盒220元 · 平均一盒$110",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/15030067.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/15030067.png",
+          "url": ""
         },
         {
           "name": "UCC冠軍監修咖啡豆-甘醇橙香(225g)",
           "sub": "沖調飲品",
           "price": "單包288元 買一送一,任2包288元 · 平均一包$144",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/15030183.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/15030183.png",
+          "url": ""
         },
         {
           "name": "UCC冠軍監修蜜柑堅果咖啡豆(225g)",
           "sub": "沖調飲品",
           "price": "單包288元 買一送一,任2包288元 · 平均一包$144",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/15030437.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/15030437.png",
+          "url": ""
         },
         {
           "name": "生活良好無漂白咖啡濾紙(100張)",
           "sub": "居家生活百貨",
           "price": "單包95元 買一送一,2包95元 · 平均一包$48",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/86020143.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/86020143.png",
+          "url": ""
         },
         {
           "name": "生活良好無漂白圓錐咖啡濾紙(50張)",
           "sub": "居家生活百貨",
           "price": "單包75元 買一送一,2包75元 · 平均一包$38",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/65010175.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/65010175.png",
+          "url": ""
         },
         {
           "name": "KEY滴漏式濾掛咖啡濾紙(30入)",
           "sub": "居家生活百貨",
           "price": "單包218元 買一送一,2包218元 · 平均一包$109",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/63013107.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/63013107.png",
+          "url": ""
         },
         {
           "name": "OP指尖強化手套-薰衣草(M(約9.4*30cm))",
           "sub": "居家生活百貨",
           "price": "單包特價99元 買一送一,任2包99元 · 平均一包$50",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/63020159.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/63020159.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -172,6 +392,146 @@
       "url": "https://www.pxmart.com.tw/campaign/life-will/best-buy/%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%E5%A4%A7%E9%9B%86%E5%90%88",
       "source": "全聯官方DM",
       "score": 96
+    },
+    {
+      "id": "dp_20261224_30",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "家電省超大",
+      "tone": "gold",
+      "title": "好市多｜家電 3C 狂省特輯（精選 16 款，最高省 $8,540）",
+      "summary": "好市多當期 家電 3C 狂省特輯 完整清單，含特價金額、折數與商品圖，點任一商品直達官網。",
+      "detailText": "好市多《家電 3C 狂省特輯》當期特惠清單（共 16 款，點擊下方任一商品卡片直接前往好市多購買頁）：",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h5f/ha5/386020185866270.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/h5f/ha5/386020185866270.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/h16/h5d/298414212513822.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/h02/h29/523569714528286.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/hcc/h8d/483940785455134.jpg"
+      ],
+      "items": [
+        {
+          "name": "伊萊克斯 12公升極適家居 500 清淨除濕機 ED1251DD",
+          "sub": "約 7.7 折 · 現省 $3,000",
+          "price": "特價 $9,789",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/ha5/386020185866270.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Electrolux-12-L-Ultimate-Home-500-Air-Purifying-Dehumidifier-ED1251DD/p/154926"
+        },
+        {
+          "name": "飛利浦 全自動義式咖啡機 EP2331",
+          "sub": "約 7.9 折 · 現省 $3,400",
+          "price": "特價 $13,099",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h16/h5d/298414212513822.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-Espresso-Coffee-Machine-EP2331/p/146253"
+        },
+        {
+          "name": "正負零 23公升 除濕機 XQJ-DC020",
+          "sub": "約 7.9 折 · 現省 $3,000",
+          "price": "特價 $11,599",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h02/h29/523569714528286.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/0-23-L-Air-Purifying-Dehumidifier-XQJ-DC020/p/160787"
+        },
+        {
+          "name": "夏普 457公升自動除菌離子左右開任意門冰箱 SJ-MW45CT-S",
+          "sub": "約 8 折 · 現省 $8,540",
+          "price": "特價 $34,159",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hcc/h8d/483940785455134.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Overall-Capacity-350-500-L/SHARP-457-L-5-Door-J-Tech-Inverter-Refrigerator-SJ-MW45CT-S/p/161802"
+        },
+        {
+          "name": "3M 淨呼吸 20公升雙效空氣清淨除濕機 FD-Y200L Plus",
+          "sub": "約 8 折 · 現省 $3,600",
+          "price": "特價 $14,399",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hb3/421140993212446.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/3M-Filtrete-20-L-Air-Purifier-Dehumidifier-FD-Y200L-Plus/p/157136"
+        },
+        {
+          "name": "Winix 變頻除濕機 DXWU179-PYT (DXW17L)",
+          "sub": "約 8 折 · 現省 $2,800",
+          "price": "特價 $11,199",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hda/haa/524431992061982.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Winix-Dehumidifier-DXWU179-PYT-DXW17L/p/163415"
+        },
+        {
+          "name": "Sony 3.1聲道 BRAVIA Theatre Bar 5 單件式喇叭搭配無線重低音揚聲器 HT-B500",
+          "sub": "約 8 折 · 現省 $2,400",
+          "price": "特價 $9,549",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/he2/hd3/504582153994270.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Sony-31-Channel-BRAVIA-Theatre-Bar-5-Soundbar-with-Wireless-Subwoofer-HT-B500/p/162420"
+        },
+        {
+          "name": "惠而浦 20公升第六感智能除濕機 WDEE20TW",
+          "sub": "約 8 折 · 現省 $2,300",
+          "price": "特價 $8,999",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/hfd/207741150232606.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Whirlpool-20-L-6th-Sense-Smart-Dehumidifier-WDEE20TW/p/143539"
+        },
+        {
+          "name": "飛利浦 氣炸鍋 NA341",
+          "sub": "約 8 折 · 現省 $1,400",
+          "price": "特價 $5,599",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/h48/418236350890014.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Philips-Airfryer-NA341/p/153312"
+        },
+        {
+          "name": "象印 VE真空微電腦熱水瓶 CV-DXF40",
+          "sub": "約 8 折 · 現省 $950",
+          "price": "特價 $3,819",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hc3/ha9/15809938718750.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/Zojirushi-VE-Hybrid-Water-Boiler-and-Warmer-CV-DXF40/p/122574"
+        },
+        {
+          "name": "Tescom 大風量負離子吹風機 TD570TW",
+          "sub": "約 7.8 折 · 現省 $330",
+          "price": "特價 $1,189",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/ha0/h34/368770434793502.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Tescom-Negative-Ion-Hair-Dryer-TD570TW/p/152520"
+        },
+        {
+          "name": "JBL Live 670NC 耳罩式降噪藍牙耳機",
+          "sub": "約 7.9 折 · 現省 $500",
+          "price": "特價 $1,899",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hbd/hf6/366249304391710.jpg",
+          "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Headphones-Audio-Devices/JBL-Live-670NC-Over-ear-Noise-Cancelling-Bluetooth-Headphones/p/153876"
+        },
+        {
+          "name": "星巴克 咖啡膠囊 季節限定組合 60顆 適用Nespresso膠囊咖啡機",
+          "sub": "約 8 折 · 現省 $270",
+          "price": "特價 $1,079",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/hc8/505969053433886.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Pike-Place-House-Blend-Capsule-Pack-60-Count-Nespresso-Compatible/p/140295"
+        },
+        {
+          "name": "TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K",
+          "sub": "約 8 折 · 現省 $5,000",
+          "price": "特價 $19,989",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hb5/h3f/438072178606110.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537"
+        },
+        {
+          "name": "Hisense 50吋 4K HSR 120 Hi-QLED 量子點杜比影音雙認證 AI 語音 VIDAA 智慧連網影遊顯示器 50Q6",
+          "sub": "約 8 折 · 現省 $3,200",
+          "price": "特價 $12,799",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h59/hf5/504582380945438.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/50-59-TVs/Hisense-50-inch-4K-HSR-120-Hi-QLED-with-Dolby-Vision-Dolby-Atmos-AI-Voice-VIDAA-Smart-Connect-Monitor-50Q6S/p/163476"
+        },
+        {
+          "name": "ALC I11 CarPlay AI 車用多媒體盒",
+          "sub": "約 8 折 · 現省 $1,090",
+          "price": "特價 $4,339",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h96/hf2/523257659588638.jpg",
+          "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/ALC-I11-CarPlay-AI-Box/p/163031"
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/c/hot-buys",
+      "source": "好市多官網",
+      "score": 95
     },
     {
       "id": "dp_20261224_7",
@@ -194,145 +554,169 @@
           "name": "77迷你新貴派-香濃花生醬(294g)",
           "sub": "餅乾類",
           "price": "單包159元 買一送一,2包159元 · 平均一包$80",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25010177.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25010177.png",
+          "url": ""
         },
         {
           "name": "天然屋特選芝麻燕麥蘇打餅(170g)",
           "sub": "餅乾類",
           "price": "單盒99元 買一送一,任2盒99元 · 平均一盒$50",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55020533.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55020533.png",
+          "url": ""
         },
         {
           "name": "特選胡椒亞麻仁蘇打餅(160g)",
           "sub": "餅乾類",
           "price": "單盒99元 買一送一,任2盒99元 · 平均一盒$50",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55020456.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55020456.png",
+          "url": ""
         },
         {
           "name": "DARLIE好來全亮白沁涼淨白牙膏(140g)",
           "sub": "個人清潔用品",
           "price": "單支特價98元 買一送一,任2支98元 · 平均一支$49",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010236.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010236.png",
+          "url": ""
         },
         {
           "name": "DARLIE好來全亮白果漾淨白牙膏(140g)",
           "sub": "個人清潔用品",
           "price": "單支特價98元 買一送一,任2支98元 · 平均一支$49",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010237.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010237.png",
+          "url": ""
         },
         {
           "name": "IngreLux髮之鑰強韌活絡健髮洗髮精(510g)",
           "sub": "個人清潔用品",
           "price": "單瓶特價498元 買一送一,任2瓶498元 · 平均一瓶$249",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51020566.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51020566.png",
+          "url": ""
         },
         {
           "name": "IngreLux髮之鑰控油清爽健髮洗髮精(510g)",
           "sub": "個人清潔用品",
           "price": "單瓶特價498元 買一送一,任2瓶498元 · 平均一瓶$249",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51020568.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51020568.png",
+          "url": ""
         },
         {
           "name": "三好米台灣越光米(1.5kg(一等米))",
           "sub": "南北貨",
           "price": "單包特價247元 買一送一,2包247元 · 平均一包$124",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010028.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010028.png",
+          "url": ""
         },
         {
           "name": "皇家穀堡完熟芋香米(二等米)(1.5kg)",
           "sub": "南北貨",
           "price": "單包特價199元 買一送一,任2包199元 · 平均一包$100",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/19010290.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/19010290.png",
+          "url": ""
         },
         {
           "name": "皇家穀堡完熟花東米(二等米)(1.5kg)",
           "sub": "南北貨",
           "price": "單包特價199元 買一送一,任2包199元 · 平均一包$100",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010074.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010074.png",
+          "url": ""
         },
         {
           "name": "皇家穀堡完熟皇金米(一等米)(1.5kg)",
           "sub": "南北貨",
           "price": "單包特價199元 買一送一,任2包199元 · 平均一包$100",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010088.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010088.png",
+          "url": ""
         },
         {
           "name": "大同螺陽黑豆伯壺底油膏(420g)",
           "sub": "調味品",
           "price": "單瓶216元 買一送一,任2瓶216元 · 平均一瓶$108",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51050053.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51050053.png",
+          "url": ""
         },
         {
           "name": "大同螺陽黑豆伯壺底清油(400ml)",
           "sub": "調味品",
           "price": "單瓶216元 買一送一,任2瓶216元 · 平均一瓶$108",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51050052.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51050052.png",
+          "url": ""
         },
         {
           "name": "加倍潔過碳酸鈉去污粉(600g)",
           "sub": "家用清潔劑類",
           "price": "單包129元 買一送一,2包129元 · 平均一包$65",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61050071.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61050071.png",
+          "url": ""
         },
         {
           "name": "古寶神奇檸檬洗衣槽清潔劑(200g*3入)",
           "sub": "家用清潔劑類",
           "price": "單盒350元 買一送一,2盒350元 · 平均一盒$175",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59300007.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59300007.png",
+          "url": ""
         },
         {
           "name": "桂格大燕麥片嚴選薄片(即沖即食)(1200g)",
           "sub": "沖調飲品",
           "price": "單盒特價298元 買一送一,2盒298元 · 平均一盒$149",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11230084.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11230084.png",
+          "url": ""
         },
         {
           "name": "桂格營養全穀奶好眠高鈣(黑芝?風味)(600g)",
           "sub": "沖調飲品",
           "price": "單罐特價338元 買一送一,任2罐338元 · 平均一罐$169",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11020252.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11020252.png",
+          "url": ""
         },
         {
           "name": "桂格營養全穀奶順暢高纖(600g)",
           "sub": "沖調飲品",
           "price": "單罐特價338元 買一送一,任2罐338元 · 平均一罐$169",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11020253.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11020253.png",
+          "url": ""
         },
         {
           "name": "桂格營養全穀奶關鍵穩立(600g)",
           "sub": "沖調飲品",
           "price": "單罐特價338元 買一送一,任2罐338元 · 平均一罐$169",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11020254.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11020254.png",
+          "url": ""
         },
         {
           "name": "耆盛台南關廟刀削麵(800g)",
           "sub": "麵製品",
           "price": "單包110元 買一送一,2包110元 · 平均一包$55",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/36030060.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/36030060.png",
+          "url": ""
         },
         {
           "name": "菲力寶寶超純水嬰兒濕紙巾(80抽*3包入)",
           "sub": "家用紙製品",
           "price": "單組199元 買一送一,2組199元 · 平均一組$100",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55021330.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55021330.png",
+          "url": ""
         },
         {
           "name": "萬歲豐味小魚綜合(100g)",
           "sub": "零食類",
           "price": "單包特價109元 買一送一,2包109元 · 平均一包$55",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/38030149.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/38030149.png",
+          "url": ""
         },
         {
           "name": "靠得住柔棉超薄護翼日用衛生棉23cm(18片*4入)",
           "sub": "棉製品",
           "price": "單組209元 買一送一,任2組209元 · 平均一組$105",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76210015.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76210015.png",
+          "url": ""
         },
         {
           "name": "靠得住柔棉超薄護翼衛生棉夜用28cm(16片*4入)",
           "sub": "棉製品",
           "price": "單組209元 買一送一,任2組209元 · 平均一組$105",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76210016.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/76210016.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -340,6 +724,202 @@
       "endDate": "2026-12-30",
       "url": "https://www.pxmart.com.tw/campaign/life-will/best-buy/%E6%86%91%E5%8D%A1%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80",
       "source": "全聯官方DM",
+      "score": 94
+    },
+    {
+      "id": "dp_20261224_31",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "民生必搬",
+      "tone": "gold",
+      "title": "好市多｜日用民生＆食品必搬（精選 24 款，最高省 $8,400）",
+      "summary": "好市多當期 日用民生＆食品必搬 完整清單，含特價金額、折數與商品圖，點任一商品直達官網。",
+      "detailText": "好市多《日用民生＆食品必搬》當期特惠清單（共 24 款，點擊下方任一商品卡片直接前往好市多購買頁）：",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h16/h5d/298414212513822.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/h16/h5d/298414212513822.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/hfd/h4e/507675076231198.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/h3f/hfe/501515265867806.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/hde/hab/434799002615838.jpg"
+      ],
+      "items": [
+        {
+          "name": "飛利浦 全自動義式咖啡機 EP2331",
+          "sub": "約 7.9 折 · 現省 $3,400",
+          "price": "特價 $13,099",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h16/h5d/298414212513822.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-Espresso-Coffee-Machine-EP2331/p/146253"
+        },
+        {
+          "name": "歌帝梵 X 玩具總動員 醇享綜合巧克力手提鐵盒 雙入組 205公克",
+          "sub": "約 6.8 折 · 現省 $300",
+          "price": "特價 $629",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hfd/h4e/507675076231198.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/GODIVA-X-Toy-Story-Naps-Assorted-Gift-Box-2-Pack-Set-205-g/p/2026100"
+        },
+        {
+          "name": "舒潔 三層抽取式衛生紙 120抽 X 64入",
+          "sub": "約 7.6 折 · 現省 $339",
+          "price": "特價 $1,100",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h3f/hfe/501515265867806.jpg",
+          "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Kleenex-Baby-Soft-3-Ply-Interfold-Bath-Tissue-120-Sheet-X-64-Count/p/312200"
+        },
+        {
+          "name": "Kewpie 焙煎胡麻醬１公升",
+          "sub": "約 7.4 折 · 現省 $59",
+          "price": "特價 $166",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hde/hab/434799002615838.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022"
+        },
+        {
+          "name": "星巴克 派克市場 + 家常美式咖啡膠囊 72顆 適用NESCAFE Dolce Gusto機器",
+          "sub": "約 7.8 折 · 現省 $340",
+          "price": "特價 $1,209",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h66/hbb/382509559578654.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Pike-Place-Roast-House-Blend-Capsule-Pack-72-Count-NESCAFE-Dolce-Gusto-Compatible/p/136621"
+        },
+        {
+          "name": "Swiss Miss 即溶可可粉 香醇巧克力 31公克 X 50入",
+          "sub": "約 7.7 折 · 現省 $90",
+          "price": "特價 $309",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hd1/hda/174614822092830.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Swiss-Miss-Hot-Cocoa-Mix-Dark-Chocolate-31-g-X-50-Pack/p/97494"
+        },
+        {
+          "name": "翠果子 綜合米果 600公克 X 150箱",
+          "sub": "約 7.9 折 · 現省 $8,400",
+          "price": "特價 $31,599",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h5b/hd4/27140125229086.jpg",
+          "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Grains-Nuts-Snacks/Trygoodz-Rice-Crackers-with-Almonds-600-g-X-150-Case/p/121593"
+        },
+        {
+          "name": "威德 益生菌保護力配方 3公克 X 60包",
+          "sub": "約 8 折 · 現省 $320",
+          "price": "特價 $1,279",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/h36/189086881579038.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/WEIDER-Probiotics-Ultrashield-formula-3g-X-60-Sachet/p/142037"
+        },
+        {
+          "name": "舒潔 濕式衛生紙 46張 X 32入",
+          "sub": "約 8 折 · 現省 $286",
+          "price": "特價 $1,143",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h11/h2b/312615948779550.jpg",
+          "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Kleenex-Flushable-Wipes-46-Sheet-X-32-Count/p/123333"
+        },
+        {
+          "name": "星巴克 咖啡膠囊 季節限定組合 60顆 適用Nespresso膠囊咖啡機",
+          "sub": "約 8 折 · 現省 $270",
+          "price": "特價 $1,079",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/hc8/505969053433886.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Pike-Place-House-Blend-Capsule-Pack-60-Count-Nespresso-Compatible/p/140295"
+        },
+        {
+          "name": "善存 3效順暢益生菌粉末顆粒 90包",
+          "sub": "約 8 折 · 現省 $260",
+          "price": "特價 $1,069",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/had/h3a/241738470359070.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Centrum-Probiotics-Powder-Regular-90-Pack/p/145212"
+        },
+        {
+          "name": "星巴克 太妃核果風味拿鐵 + 焦糖瑪奇朵咖啡膠囊 48顆 適用NESCAFE Dolce Gusto機器",
+          "sub": "約 8 折 · 現省 $200",
+          "price": "特價 $799",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hda/h97/506937886965790.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Latte-Caramel-Macchiato-Capsule-Pack-48-Count-NESCAFE-Dolce-Gusto-Compatible/p/136549"
+        },
+        {
+          "name": "麥提莎 麥芽脆心牛奶巧克力分享包 528公克",
+          "sub": "約 8 折 · 現省 $100",
+          "price": "特價 $399",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h4f/hee/263832346427422.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/MALTESERS-Milk-Chocolate-Bag-528-g/p/137722"
+        },
+        {
+          "name": "星巴克 佛羅娜綜合咖啡豆 1.13公斤",
+          "sub": "約 8.1 折 · 現省 $200",
+          "price": "特價 $835",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h45/he4/226392005443614.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Verona-Coffee-Bean-113-kg/p/408462"
+        },
+        {
+          "name": "西雅圖二合一咖啡 21公克 X 100入",
+          "sub": "約 8.1 折 · 現省 $150",
+          "price": "特價 $629",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/ha6/167144461172766.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Barista-2-In-1-Instant-Coffee-Latte-21-g-X-100-Count/p/109399"
+        },
+        {
+          "name": "Magnum 藍山調合咖啡豆 907公克",
+          "sub": "約 8.1 折 · 現省 $140",
+          "price": "特價 $599",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h51/hbc/135957905408030.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577"
+        },
+        {
+          "name": "Binggrae 草莓牛奶 保久調味乳 200毫升 X 24入",
+          "sub": "約 8.1 折 · 現省 $130",
+          "price": "特價 $539",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h18/h5d/206972374876190.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Strawberry-Flavored-Milk-Drink-200-ml-X-24-Pack/p/298720"
+        },
+        {
+          "name": "Binggrae 香蕉牛奶 保久調味乳 200毫升 X 24入",
+          "sub": "約 8.1 折 · 現省 $130",
+          "price": "特價 $539",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h3f/h2c/208447580733470.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Banana-Flavored-Milk-Drink-200-ml-X-24-Pack/p/289755"
+        },
+        {
+          "name": "Nescafe Excella 雀巢無糖黑咖啡 900毫升 X 12 入",
+          "sub": "約 8.1 折 · 現省 $114",
+          "price": "特價 $485",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h6b/h99/470130473762846.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Nescafe-Excella-Black-Coffee-No-Sugar-900-ml-X-12-Count/p/161342"
+        },
+        {
+          "name": "Toblerone 含餡牛奶巧克力分享包 Lotus 蓮花牌脆餅口味 495克",
+          "sub": "約 8.1 折 · 現省 $100",
+          "price": "特價 $429",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h80/h7f/483940910366750.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Toblerone-Lotus-Biscoff-Pralines-495-g/p/2066426"
+        },
+        {
+          "name": "桂淳 烏龍茶 300公克 X 2包",
+          "sub": "約 7.5 折 · 現省 $175",
+          "price": "特價 $524",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h8c/h9c/51290116653086.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Tea/Blossom-Oolong-Tea-300-g-X-2-Pack/p/210916"
+        },
+        {
+          "name": "義美 益生菌果汁 QQ糖 40公克 X 18包",
+          "sub": "約 8.2 折 · 現省 $60",
+          "price": "特價 $279",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h4c/h78/502266581581854.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/I-Mei-Probiotic-Fruit-Gummy-Candy-40-g-X-18-Pack/p/330043"
+        },
+        {
+          "name": "嘉實多 極致 5W-30 C3 機油 1000毫升 X 12入",
+          "sub": "約 8 折 · 現省 $600",
+          "price": "特價 $2,399",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h0c/hb2/382254190559262.jpg",
+          "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Car-Oils-Fluids/Castrol-EDGE-SP-5W-30-C3-Motor-Oil-1000-ml-X-12-Pack/p/155871"
+        },
+        {
+          "name": "Vital Proteins 膠原蛋白粉 680公克",
+          "sub": "約 7.9 折 · 現省 $240",
+          "price": "特價 $929",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/he5/h1f/65992240103454.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Vital-Proteins-Collagen-Peptides-Unflavored-680-g/p/1303463"
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/c/hot-buys",
+      "source": "好市多官網",
       "score": 94
     },
     {
@@ -365,73 +945,85 @@
           "name": "【康寧餐具XLisa Larson】316不鏽鋼保溫壺",
           "sub": "",
           "price": "5全店積分+$799 ／ 2全店積分+$899 ／ 100福利點+$799",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000736.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000736.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】鋅陶瓷不鏽鋼保溫杯-藍",
           "sub": "",
           "price": "5全店積分+$499 ／ 2全店積分+$549 ／ 100福利點+$499",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000737.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000737.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】鋅陶瓷不鏽鋼保溫杯-奶茶",
           "sub": "",
           "price": "5全店積分+$499 ／ 2全店積分+$549 ／ 100福利點+$499",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000738.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000738.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】不鏽鋼調理盆三件組",
           "sub": "",
           "price": "5全店積分+$499 ／ 2全店積分+$549 ／ 100福利點+$499",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000739.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000739.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】陶瓷泡麵碗",
           "sub": "",
           "price": "5全店積分+$399 ／ 2全店積分+$449 ／ 100福利點+$399",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000740.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000740.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】陶瓷馬克對杯組",
           "sub": "",
           "price": "5全店積分+$399 ／ 2全店積分+$449 ／ 100福利點+$399",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000741.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000741.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】316不鏽鋼電熱水壺",
           "sub": "",
           "price": "5全店積分+$799 ／ 2全店積分+$899 ／ 100福利點+$799",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000742.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000742.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】多功能電火鍋",
           "sub": "",
           "price": "5全店積分+$849 ／ 2全店積分+$949 ／ 100福利點+$849",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000743.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000743.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】五合一切菜器",
           "sub": "",
           "price": "5全店積分+$399 ／ 2全店積分+$449 ／ 100福利點+$399",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000744.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000744.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具XLisa Larson】玻璃調味罐兩入組",
           "sub": "",
           "price": "5全店積分+$349 ／ 2全店積分+$399 ／ 100福利點+$349",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000745.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000745.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具】耐熱矽膠料理配件組",
           "sub": "",
           "price": "5全店積分+$399 ／ 2全店積分+$449 ／ 100福利點+$399",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000813.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000813.png",
+          "url": ""
         },
         {
           "name": "【康寧餐具】可拆式鍋具六件組",
           "sub": "",
           "price": "5全店積分+$1199 ／ 2全店積分+$1299 ／ 100福利點+$1199",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000814.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000814.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -462,49 +1054,57 @@
           "name": "全天絲™親膚枕頭套 C1星霧白/C2晨曦米/C3月影灰",
           "sub": "打造飯店級好眠",
           "price": "任一款 ／ 50枚印花+$99 ／ 10枚印花+$150 ／ 200福利點+$150",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000748.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000748.png",
+          "url": ""
         },
         {
           "name": "C4雙向蝶型舒眠枕",
           "sub": "釋放肩頸壓力",
           "price": "30枚印花+$659 ／ 10枚印花+$760 ／ 200福利點+$760",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000749.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000749.png",
+          "url": ""
         },
         {
           "name": "C5單人四季被-星霧白",
           "sub": "星級舒眠享受",
           "price": "30枚印花+$799 ／ 10枚印花+$950 ／ 200福利點+$950",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000750.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000750.png",
+          "url": ""
         },
         {
           "name": "C6雙人薄被-晨曦米",
           "sub": "質感舒眠生活",
           "price": "30枚印花+$799 ／ 10枚印花+$950 ／ 200福利點+$950",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000751.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000751.png",
+          "url": ""
         },
         {
           "name": "C7雙人四季被-月影灰",
           "sub": "四季舒適好眠",
           "price": "30枚印花+$999 ／ 10枚印花+$1,150 ／ 200福利點+$1,150",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000752.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000752.png",
+          "url": ""
         },
         {
           "name": "Care Bears暖手多用枕 C8甜夢熊款/C9陽光熊款",
           "sub": "暖心舒適陪伴",
           "price": "任一款 ／ 30枚印花+$249 ／ 10枚印花+$350 ／ 200福利點+$350",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000753.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000753.png",
+          "url": ""
         },
         {
           "name": "C10HEPA除塵蟎機",
           "sub": "高效除蟎舒適生活",
           "price": "20枚印花+$1,350 ／ 400福利點+$1,350",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000754.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000754.png",
+          "url": ""
         },
         {
           "name": "C11HEPA空氣清淨機",
           "sub": "高效淨化好空氣",
           "price": "20枚印花+$2,150 ／ 400福利點+$2,150",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000755.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000755.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -535,43 +1135,50 @@
           "name": "毛毛玩偶吊飾收納包－５款隨機",
           "sub": "可掛包包當吊飾",
           "price": "2積分+$129 ／ 6積分+$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000713.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000713.png",
+          "url": ""
         },
         {
           "name": "萌萌保溫保冷袋-拉拉熊款/角落小夥伴蜥蜴款",
           "sub": "大人氣款式",
           "price": "任一款 ／ 2積分+$229 ／ 6積分+$189",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000714.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000714.png",
+          "url": ""
         },
         {
           "name": "自動開合傘-拉拉熊款/角落小夥伴款",
           "sub": "晴雨皆可用",
           "price": "任一款 ／ 2積分+$299 ／ 6積分+$249",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000715.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000715.png",
+          "url": ""
         },
         {
           "name": "玩偶變形抱頸枕-拉拉熊款/趴趴熊款",
           "sub": "最萌的陪伴",
           "price": "任一款 ／ 2積分+$319 ／ 6積分+$279",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000717.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000717.png",
+          "url": ""
         },
         {
           "name": "暖暖披肩毯-拉拉熊款/角落小夥伴企鵝款",
           "sub": "辦公族必備",
           "price": "任一款 ／ 2積分+$349 ／ 6積分+$299",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000716.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000716.png",
+          "url": ""
         },
         {
           "name": "HALEON 100元滿額折價券",
           "sub": "2積分免費換",
           "price": "2積分+$0",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000718.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000718.png",
+          "url": ""
         },
         {
           "name": "寶僑 80元滿額折價券",
           "sub": "2積分免費換",
           "price": "2積分+$0",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000719.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000719.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -603,67 +1210,78 @@
           "name": "【Royal van kempen & Begeer】陶瓷杯2入組－白",
           "sub": "葡萄牙製",
           "price": "5全店積分+$169 ／ 2全店積分+$199 ／ 100福利點+$169",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000702.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000702.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】陶瓷杯2入組－藍",
           "sub": "葡萄牙製",
           "price": "5全店積分+$169 ／ 2全店積分+$199 ／ 100福利點+$169",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000703.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000703.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】餐碗2入組－白",
           "sub": "葡萄牙製",
           "price": "5全店積分+$269 ／ 2全店積分+$299 ／ 100福利點+$269",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000704.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000704.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】餐碗2入組－藍",
           "sub": "葡萄牙製",
           "price": "5全店積分+$269 ／ 2全店積分+$299 ／ 100福利點+$269",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000705.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000705.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】餐盤2入組－白",
           "sub": "葡萄牙製",
           "price": "5全店積分+$329 ／ 2全店積分+$379 ／ 100福利點+$329",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000708.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000708.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】餐盤2入組－藍",
           "sub": "葡萄牙製",
           "price": "5全店積分+$329 ／ 2全店積分+$379 ／ 100福利點+$329",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000709.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000709.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】橢圓盤－白",
           "sub": "葡萄牙製",
           "price": "5全店積分+$349 ／ 2全店積分+$399 ／ 100福利點+$349",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000710.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000710.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】橢圓盤－藍",
           "sub": "葡萄牙製",
           "price": "5全店積分+$349 ／ 2全店積分+$399 ／ 100福利點+$349",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000711.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000711.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】分享碗－白",
           "sub": "葡萄牙製",
           "price": "5全店積分+$389 ／ 2全店積分+$449 ／ 100福利點+$389",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000712.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000712.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】深盤2入組－藍",
           "sub": "完售",
           "price": "5全店積分+$299 ／ 2全店積分+$349 ／ 100福利點+$299",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000760.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000760.png",
+          "url": ""
         },
         {
           "name": "【Royal van kempen & Begeer】深盤2入組－白",
           "sub": "完售",
           "price": "5全店積分+$299 ／ 2全店積分+$349 ／ 100福利點+$299",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000815.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/B000815.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -695,49 +1313,57 @@
           "name": "【福利熊╳nocogou】輕量捲捲束口袋-森林款",
           "sub": "N1",
           "price": "10福利點+$189 ／ 直購價$239",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000399.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000399.png",
+          "url": ""
         },
         {
           "name": "【福利熊╳nocogou】輕量捲捲束口袋-洋菇款",
           "sub": "N2",
           "price": "10福利點+$189 ／ 直購價$239",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000400.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000400.png",
+          "url": ""
         },
         {
           "name": "【福利熊╳nocogou】彈蓋雙層不鏽鋼保溫杯",
           "sub": "N3",
           "price": "10福利點+$249 ／ 直購價$299 ／ （約500mL±5%）",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000401.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000401.png",
+          "url": ""
         },
         {
           "name": "【福利熊╳nocogou】自動開收晴雨傘-晨露款",
           "sub": "N4",
           "price": "10福利點+$249 ／ 直購價$299",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000402.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000402.png",
+          "url": ""
         },
         {
           "name": "【福利熊╳nocogou】自動開收晴雨傘-黃蕃茄款",
           "sub": "N5",
           "price": "10福利點+$249 ／ 直購價$299",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000403.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000403.png",
+          "url": ""
         },
         {
           "name": "【福利熊╳nocogou】兩用保冷袋",
           "sub": "N6",
           "price": "10福利點+$249 ／ 直購價$299",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000404.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000404.png",
+          "url": ""
         },
         {
           "name": "【福利熊╳nocogou】陶瓷保鮮碗三件組",
           "sub": "N7",
           "price": "10福利點+$289 ／ 直購價$339",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000405.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000405.png",
+          "url": ""
         },
         {
           "name": "【福利熊╳nocogou】兩用購物車",
           "sub": "N8",
           "price": "10福利點+$740 ／ 直購價$790",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000406.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/A000406.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -964,6 +1590,150 @@
       "score": 91
     },
     {
+      "id": "dp_20261224_33",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "2.9折 省$690",
+      "tone": "hot",
+      "title": "好市多｜LED 旋轉玻璃球聖誕擺飾 2件組（特價 $285）",
+      "summary": "當期爆款現省 $690（約 2.9 折），線上特價 $285，點擊直達該商品頁。",
+      "detailText": "好市多線上爆款特惠：LED 旋轉玻璃球聖誕擺飾 2件組 線上特價：$285 折價金額：現省 $690（約 2.9 折）",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/ha3/h54/501515008901150.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/ha3/h54/501515008901150.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
+      "source": "好市多官網",
+      "score": 91
+    },
+    {
+      "id": "dp_20261224_34",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "3折 省$750",
+      "tone": "hot",
+      "title": "好市多｜聖誕玩偶音樂裝飾 2件組 / 3歲以上（特價 $319）",
+      "summary": "當期爆款現省 $750（約 3 折），線上特價 $319，點擊直達該商品頁。",
+      "detailText": "好市多線上爆款特惠：聖誕玩偶音樂裝飾 2件組 / 3歲以上 線上特價：$319 折價金額：現省 $750（約 3 折）",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/hda/ha9/492247864770590.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/hda/ha9/492247864770590.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Animated-Christmas-Plush-2-Piece-Set-Ages-3-and-up/p/693793",
+      "source": "好市多官網",
+      "score": 91
+    },
+    {
+      "id": "dp_20261224_35",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "3折 省$650",
+      "tone": "hot",
+      "title": "好市多｜LED 璀璨耶誕擺飾 2件組（特價 $279）",
+      "summary": "當期爆款現省 $650（約 3 折），線上特價 $279，點擊直達該商品頁。",
+      "detailText": "好市多線上爆款特惠：LED 璀璨耶誕擺飾 2件組 線上特價：$279 折價金額：現省 $650（約 3 折）",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/hd6/h4d/501515002150942.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/hd6/h4d/501515002150942.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
+      "source": "好市多官網",
+      "score": 91
+    },
+    {
+      "id": "dp_20261224_36",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "3折 省$420",
+      "tone": "hot",
+      "title": "好市多｜科克蘭 雙面包裝紙 多種款式選擇（特價 $179）",
+      "summary": "當期爆款現省 $420（約 3 折），線上特價 $179，點擊直達該商品頁。",
+      "detailText": "好市多線上爆款特惠：科克蘭 雙面包裝紙 多種款式選擇 線上特價：$179 折價金額：現省 $420（約 3 折）",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h0a/hf7/524872813805598.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/h0a/hf7/524872813805598.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
+      "source": "好市多官網",
+      "score": 91
+    },
+    {
+      "id": "dp_20261224_37",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "3.5折 省$700",
+      "tone": "hot",
+      "title": "好市多｜聖誕節擺飾 4件組（特價 $369）",
+      "summary": "當期爆款現省 $700（約 3.5 折），線上特價 $369，點擊直達該商品頁。",
+      "detailText": "好市多線上爆款特惠：聖誕節擺飾 4件組 線上特價：$369 折價金額：現省 $700（約 3.5 折）",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h47/h42/502597125144606.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/h47/h42/502597125144606.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634",
+      "source": "好市多官網",
+      "score": 91
+    },
+    {
+      "id": "dp_20261224_38",
+      "brand": "好市多",
+      "domains": [
+        "costco.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "7.7折 省$3,0",
+      "tone": "hot",
+      "title": "好市多｜伊萊克斯 12公升極適家居 500 清淨除濕機 ED1251DD（特價 $9,789）",
+      "summary": "當期爆款現省 $3,000（約 7.7 折），線上特價 $9,789，點擊直達該商品頁。",
+      "detailText": "好市多線上爆款特惠：伊萊克斯 12公升極適家居 500 清淨除濕機 ED1251DD 線上特價：$9,789 折價金額：現省 $3,000（約 7.7 折）",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h5f/ha5/386020185866270.jpg",
+      "images": [
+        "https://www.costco.com.tw/medias/sys_master/images/h5f/ha5/386020185866270.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Electrolux-12-L-Ultimate-Home-500-Air-Purifying-Dehumidifier-ED1251DD/p/154926",
+      "source": "好市多官網",
+      "score": 91
+    },
+    {
       "id": "dp_20261224_21",
       "brand": "必勝客",
       "domains": [
@@ -1132,74 +1902,198 @@
       "score": 90
     },
     {
-      "id": "dp_20261224_29",
+      "id": "dp_20261224_32",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
       ],
       "category": "超市量販",
-      "badge": "現折 $8540",
-      "tone": "hot",
-      "title": "好市多｜夏普 457公升自動除菌離子左右開任意門冰箱 SJ-MW45CT-S（特價 $34,159，現省 $8540）",
-      "summary": "好市多台灣官網當期特惠商品，原價現折 $8540，線上特價 $34,159。",
-      "detailText": "好市多線上特惠：夏普 457公升自動除菌離子左右開任意門冰箱 SJ-MW45CT-S 線上特價：$34,159 折價金額：現省 $8540",
-      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/hcc/h8d/483940785455134.jpg",
+      "badge": "居家美妝",
+      "tone": "gold",
+      "title": "好市多｜美妝保養＆居家好物（精選 24 款，最高省 $1,400）",
+      "summary": "好市多當期 美妝保養＆居家好物 完整清單，含特價金額、折數與商品圖，點任一商品直達官網。",
+      "detailText": "好市多《美妝保養＆居家好物》當期特惠清單（共 24 款，點擊下方任一商品卡片直接前往好市多購買頁）：",
+      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h9c/h48/418236350890014.jpg",
       "images": [
-        "https://www.costco.com.tw/medias/sys_master/images/hcc/h8d/483940785455134.jpg"
+        "https://www.costco.com.tw/medias/sys_master/images/h9c/h48/418236350890014.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/h1d/h6d/103208556789790.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/h9f/h39/523257385648158.jpg",
+        "https://www.costco.com.tw/medias/sys_master/images/h7a/h49/484306781601822.jpg"
       ],
-      "items": [],
+      "items": [
+        {
+          "name": "飛利浦 氣炸鍋 NA341",
+          "sub": "約 8 折 · 現省 $1,400",
+          "price": "特價 $5,599",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/h48/418236350890014.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Philips-Airfryer-NA341/p/153312"
+        },
+        {
+          "name": "StriVectin 淡紋眼霜 30毫升+7毫升",
+          "sub": "約 7.7 折 · 現省 $400",
+          "price": "特價 $1,369",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h1d/h6d/103208556789790.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/StriVectin-Anti-Wrinkle-Intensive-Eye-Concentrate-For-Wrinkles-Plus-30-ml-7-ml/p/1539240"
+        },
+        {
+          "name": "TETSU 窒化鐵製炒鍋 30公分",
+          "sub": "約 7.8 折 · 現省 $500",
+          "price": "特價 $1,789",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/h39/523257385648158.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/TETSU-Nitriding-Iron-Wok-30-cm/p/136446"
+        },
+        {
+          "name": "象印 不鏽鋼真空保溫壺 1.9公升 SH-RA19",
+          "sub": "約 7.7 折 · 現省 $270",
+          "price": "特價 $929",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h49/484306781601822.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/Zojirushi-Stainless-Steel-Vacuum-Thermal-Pot-19-L-SH-RA19/p/141382"
+        },
+        {
+          "name": "AHC 瞬效保濕B5玻尿酸精華液組 30毫升 X 2入",
+          "sub": "約 7.8 折 · 現省 $170",
+          "price": "特價 $619",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/haf/h4b/69782793027614.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/AHC-Premium-Hydra-B5-Soother-30-ml-X-2-Count/p/132775"
+        },
+        {
+          "name": "ThermoFlask 不鏽鋼保冷保溫馬克杯 含吸管 474毫升 X 2件組",
+          "sub": "約 7.9 折 · 現省 $140",
+          "price": "特價 $519",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h58/hed/472591304163358.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/ThermoFlask-Insulated-Stainless-Steel-Coffee-Mug-with-Straw-474-ml-X-2-Piece-Set/p/1327684"
+        },
+        {
+          "name": "迪士尼 不鏽鋼保冷保溫水壺 600毫升",
+          "sub": "約 7.9 折 · 現省 $120",
+          "price": "特價 $439",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h89/hd0/488032655114270.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/Disney-Stainless-Steel-Thermal-Bottle-600-ml/p/8528211"
+        },
+        {
+          "name": "VT PDRN 100 精華組 50毫升+30毫升",
+          "sub": "約 8 折 · 現省 $240",
+          "price": "特價 $959",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/he7/h55/503356626305054.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/VT-PDRN-Essence-100-50-ml-30-ml/p/693235"
+        },
+        {
+          "name": "Well Worn 女仿水貂毛圓領毛衣",
+          "sub": "約 7.3 折 · 現省 $200",
+          "price": "特價 $549",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h79/h20/506668668256286.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Well-Worn-Ladies-Faux-Mink-Crew-Neck-Sweater/p/159711"
+        },
+        {
+          "name": "Scotch & Soda 女牛仔外套",
+          "sub": "約 7.6 折 · 現省 $200",
+          "price": "特價 $649",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hae/h58/489268215840798.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Scotch-Soda-Ladies-Denim-Jacket/p/158489"
+        },
+        {
+          "name": "La Belle 雙人特大300織純棉刺繡被套床包4件組 180公分 X 210公分 藤蔓款",
+          "sub": "約 7.9 折 · 現省 $800",
+          "price": "特價 $2,999",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h89/h4f/105553010229278.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-210-cm-Vines/p/136128"
+        },
+        {
+          "name": "牛頭牌 15人份 極淨厲害電鍋 TC-28BW",
+          "sub": "約 7.9 折 · 現省 $800",
+          "price": "特價 $2,999",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hc7/h3a/400747499847710.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Buffalo-for-15-People-Rice-Cooker-TC-28BW/p/157139"
+        },
+        {
+          "name": "La Belle 雙人加大300織純棉刺繡被套床包4件組 180公分 X 186公分 藤蔓款",
+          "sub": "約 7.9 折 · 現省 $700",
+          "price": "特價 $2,699",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h8f/h24/105552984866846.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-186-cm-Vines/p/136119"
+        },
+        {
+          "name": "Palladium 女橘標防水鯊齒鞋",
+          "sub": "約 7.9 折 · 現省 $600",
+          "price": "特價 $2,259",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h60/ha7/422090925375518.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Palladium-Ladies-Vibram-Traction-Lug-Shoe/p/156947"
+        },
+        {
+          "name": "32 Degrees 女羽絨外套",
+          "sub": "約 7.8 折 · 現省 $250",
+          "price": "特價 $899",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h1e/hf6/492430002257950.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Down-Jacket/p/158599"
+        },
+        {
+          "name": "La Belle 雙人300織純棉刺繡被套床包4件組 150公分 X 186公分 藤蔓款",
+          "sub": "約 8 折 · 現省 $650",
+          "price": "特價 $2,549",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/he7/h50/105552902979614.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidered-Duvet-4-Piece-Set-150-cm-X-186-cm-Vines/p/136117"
+        },
+        {
+          "name": "OutdoorBase 600FP 成人羽絨睡袋",
+          "sub": "約 8 折 · 現省 $620",
+          "price": "特價 $2,439",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h03/h3c/311830089203742.jpg",
+          "url": "https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Tents-Camping-Gear/OutdoorBase-600FP-Adult-Down-Sleeping-Bag/p/150267"
+        },
+        {
+          "name": "Neoflam 陶瓷不沾塗層鍋具 含玻璃上蓋 3件組",
+          "sub": "約 8 折 · 現省 $600",
+          "price": "特價 $2,399",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h49/haf/450045314170910.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Neoflam-Ceramic-Non-Stick-Cookware-with-Glass-Lid-3-Piece-Set/p/158904"
+        },
+        {
+          "name": "Tommy Hilfiger 女連帽外套",
+          "sub": "約 7.9 折 · 現省 $330",
+          "price": "特價 $1,269",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hd9/he1/507674940375070.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Tommy-Hilfiger-Ladies-Anorak/p/178618"
+        },
+        {
+          "name": "New Balance 女W996慢跑鞋",
+          "sub": "約 8 折 · 現省 $500",
+          "price": "特價 $2,059",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h59/h69/523257644580894.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/New-Balance-Ladies-W996-Running-Shoes/p/160661"
+        },
+        {
+          "name": "New Balance 男U996慢跑鞋",
+          "sub": "約 8 折 · 現省 $500",
+          "price": "特價 $2,059",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hb2/h20/523569714036766.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/New-Balance-Mens-U996-Running-Shoes/p/160660"
+        },
+        {
+          "name": "Delsey 22吋+29吋行李箱 2入組",
+          "sub": "約 8.2 折 · 現省 $1,020",
+          "price": "特價 $4,579",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h89/h9c/471216320348190.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Luggage/Delsey-22-inch-29-inch-Luggage-2-Pack-Set/p/156483"
+        },
+        {
+          "name": "32 Degrees 兒童保暖衣 2件組",
+          "sub": "約 7.8 折 · 現省 $100",
+          "price": "特價 $349",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hd8/ha3/519858640257054.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Tops/32-Degrees-Kids-Heat-Tee-2-Pack-Set/p/144743"
+        },
+        {
+          "name": "Brush Finch 女羽絨外套",
+          "sub": "約 8 折 · 現省 $410",
+          "price": "特價 $1,639",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h98/h9c/506669032636446.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Brush-Finch-Ladies-Down-Jacket/p/8524663"
+        }
+      ],
       "codes": [],
       "startDate": "2026-12-24",
       "endDate": "",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Overall-Capacity-350-500-L/SHARP-457-L-5-Door-J-Tech-Inverter-Refrigerator-SJ-MW45CT-S/p/161802",
-      "source": "好市多官網",
-      "score": 90
-    },
-    {
-      "id": "dp_20261224_30",
-      "brand": "好市多",
-      "domains": [
-        "costco.com.tw"
-      ],
-      "category": "超市量販",
-      "badge": "現折 $3400",
-      "tone": "hot",
-      "title": "好市多｜飛利浦 全自動義式咖啡機 EP2331（特價 $13,099，現省 $3400）",
-      "summary": "好市多台灣官網當期特惠商品，原價現折 $3400，線上特價 $13,099。",
-      "detailText": "好市多線上特惠：飛利浦 全自動義式咖啡機 EP2331 線上特價：$13,099 折價金額：現省 $3400",
-      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h16/h5d/298414212513822.jpg",
-      "images": [
-        "https://www.costco.com.tw/medias/sys_master/images/h16/h5d/298414212513822.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-Espresso-Coffee-Machine-EP2331/p/146253",
-      "source": "好市多官網",
-      "score": 90
-    },
-    {
-      "id": "dp_20261224_31",
-      "brand": "好市多",
-      "domains": [
-        "costco.com.tw"
-      ],
-      "category": "超市量販",
-      "badge": "現折 $800",
-      "tone": "hot",
-      "title": "好市多｜La Belle 雙人特大300織純棉刺繡被套床包4件組 180公分 X 210公分 藤蔓款（特價 $2,999，現省 $800）",
-      "summary": "好市多台灣官網當期特惠商品，原價現折 $800，線上特價 $2,999。",
-      "detailText": "好市多線上特惠：La Belle 雙人特大300織純棉刺繡被套床包4件組 180公分 X 210公分 藤蔓款 線上特價：$2,999 折價金額：現省 $800",
-      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h89/h4f/105553010229278.jpg",
-      "images": [
-        "https://www.costco.com.tw/medias/sys_master/images/h89/h4f/105553010229278.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-210-cm-Vines/p/136128",
+      "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 90
     },
@@ -1224,67 +2118,78 @@
           "name": "一匙靈抗菌EX極效抗病毒洗衣精補充包(1.5kg)",
           "sub": "家用清潔劑類",
           "price": "單包特價109元 任二特價,任2包198元 · 平均一包$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59010266.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59010266.png",
+          "url": ""
         },
         {
           "name": "一匙靈抗菌EX極效抗病毒洗衣精補充包-純淨雪松木質香(1.5kg)",
           "sub": "家用清潔劑類",
           "price": "單包特價109元 任二特價,任2包198元 · 平均一包$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59010357.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59010357.png",
+          "url": ""
         },
         {
           "name": "小農鮮奶泡芙６入／２７０ｇ",
           "sub": "烘焙輕食類",
           "price": "特價 · 盒$89",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/684650.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/684650.png",
+          "url": ""
         },
         {
           "name": "牛奶麵包１９０ｇ",
           "sub": "烘焙輕食類",
           "price": "特價 · 包$32",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/761064.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/761064.png",
+          "url": ""
         },
         {
           "name": "台灣鯛-魚腹片(中)約３００ｇ",
           "sub": "鮮魚類",
           "price": "特價 · 包$115",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/214518.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/214518.png",
+          "url": ""
         },
         {
           "name": "有機雪白菇（好菇道）約１００ｇ",
           "sub": "蔬菜類",
           "price": "特價 · 包$28",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/113255.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/113255.png",
+          "url": ""
         },
         {
           "name": "有機鴻喜菇（好菇道）約１００ｇ",
           "sub": "蔬菜類",
           "price": "特價 · 包$28",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/113254.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/113254.png",
+          "url": ""
         },
         {
           "name": "老重慶酸菜雞８００ｇ",
           "sub": "調理熟食類",
           "price": "特價 · 袋$149",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/750416.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/750416.png",
+          "url": ""
         },
         {
           "name": "桂格養氣人蔘(無添加糖配方)(60ml*19瓶)",
           "sub": "保健營養食品",
           "price": "特價 · 每盒$988",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/17010010.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/17010010.png",
+          "url": ""
         },
         {
           "name": "雲林土雞骨腿切塊約４００ｇ",
           "sub": "精肉類",
           "price": "特價 · 盒$135",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/310084.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/310084.png",
+          "url": ""
         },
         {
           "name": "意大利金莎十六粒分享禮盒(200g)",
           "sub": "糖果類",
           "price": "單盒特價213元 買二特價,2盒419元 · 平均一盒$210",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140029.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140029.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -1315,145 +2220,169 @@
           "name": "DARLIE好來清新綠茶漱口水(無酒精配方)(500ml)",
           "sub": "個人清潔用品",
           "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010365.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010365.png",
+          "url": ""
         },
         {
           "name": "DARLIE好來清新薄荷漱口水(500ml)",
           "sub": "個人清潔用品",
           "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010342.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010342.png",
+          "url": ""
         },
         {
           "name": "DARLIE好來清新薄荷漱口水(無酒精配方)(500ml)",
           "sub": "個人清潔用品",
           "price": "單瓶特價198元 買一送一,任2瓶198元 · 平均一瓶$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010879.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51010879.png",
+          "url": ""
         },
         {
           "name": "DARLIE好來超氟多效護理牙膏(180gx2入)",
           "sub": "個人清潔用品",
           "price": "單組特價189元 買一送一,任2組189元 · 平均一組$95",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/90660212.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/90660212.png",
+          "url": ""
         },
         {
           "name": "viva萬歲牌元氣纖果(120g)",
           "sub": "零食類",
           "price": "特價 · 每包$98",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55050629.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55050629.png",
+          "url": ""
         },
         {
           "name": "viva萬歲牌-杏仁小魚(80g)",
           "sub": "零食類",
           "price": "特價 · 每袋$98",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55050460.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55050460.png",
+          "url": ""
         },
         {
           "name": "萬歲牌特選甘栗(30g*5入)",
           "sub": "零食類",
           "price": "特價 · 每袋$98",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/29030251.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/29030251.png",
+          "url": ""
         },
         {
           "name": "萬歲牌無調味堅果(100g)",
           "sub": "零食類",
           "price": "特價 · 每袋$98",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/29030250.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/29030250.png",
+          "url": ""
         },
         {
           "name": "三好米15℃特級米(3.4kg)",
           "sub": "南北貨",
           "price": "特價 · 每包$188",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/26120127.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/26120127.png",
+          "url": ""
         },
         {
           "name": "三好米15℃壽司米(3.4kg(二等米))",
           "sub": "南北貨",
           "price": "特價 · 每包$188",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/26010015.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/26010015.png",
+          "url": ""
         },
         {
           "name": "中祥可可牛奶酥餅(280g)",
           "sub": "餅乾類",
           "price": "特價 · 每包$74",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25010553.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25010553.png",
+          "url": ""
         },
         {
           "name": "中祥奶油起士酥餅(300g)",
           "sub": "餅乾類",
           "price": "特價 · 每包$74",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25040280.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25040280.png",
+          "url": ""
         },
         {
           "name": "中祥蘇打餅-三星蔥(300g)",
           "sub": "餅乾類",
           "price": "特價 · 每包$74",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25030107.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25030107.png",
+          "url": ""
         },
         {
           "name": "奶油起士酥餅-藍藻口味(280g)",
           "sub": "餅乾類",
           "price": "特價 · 每包$74",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25040281.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/25040281.png",
+          "url": ""
         },
         {
           "name": "日正南北坊旺萊粉絲(350g(10入))",
           "sub": "麵製品",
           "price": "特價 · 每包$66",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/36330010.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/36330010.png",
+          "url": ""
         },
         {
           "name": "日星沙拉脫(食器專用清潔劑)(450ml)",
           "sub": "家用清潔劑類",
           "price": "特價 · 每罐$38",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/10080077.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/10080077.png",
+          "url": ""
         },
         {
           "name": "毛寶全效強淨柔軟洗衣精-梔子花香(3500g)",
           "sub": "家用清潔劑類",
           "price": "特價 · 每瓶$118",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/71140058.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/71140058.png",
+          "url": ""
         },
         {
           "name": "華強水晶肥皂液體補充包-輕柔型(1600g)",
           "sub": "家用清潔劑類",
           "price": "特價 · 每包$159",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61010953.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/61010953.png",
+          "url": ""
         },
         {
           "name": "牛心蕃茄（產銷履歷）２～３粒／約３００ｇ",
           "sub": "蔬菜類",
           "price": "特價 · 盒$35",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/115054.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/115054.png",
+          "url": ""
         },
         {
           "name": "可樂果豌豆酥-古早味(315g)",
           "sub": "酥脆點心",
           "price": "特價 · 每包$88",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/27040049.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/27040049.png",
+          "url": ""
         },
         {
           "name": "可樂果豌豆酥-原味(315g)",
           "sub": "酥脆點心",
           "price": "特價 · 每包$88",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/27040070.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/27040070.png",
+          "url": ""
         },
         {
           "name": "可樂果豌豆酥-酷辣口味(315g)",
           "sub": "酥脆點心",
           "price": "特價 · 每包$88",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/27040050.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/27040050.png",
+          "url": ""
         },
         {
           "name": "旺旺仙貝經濟包(420g)",
           "sub": "酥脆點心",
           "price": "特價 · 每包$127",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55210166.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55210166.png",
+          "url": ""
         },
         {
           "name": "四季釀造醬油(870ml)",
           "sub": "調味品",
           "price": "單瓶特價60元 買二特價,2瓶116元 · 平均一瓶$58",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51050072.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51050072.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -1484,145 +2413,169 @@
           "name": "SNUGGLE熊寶貝抗臭除菌芳香豆-乾爽皂香(280ml)",
           "sub": "家用清潔劑類",
           "price": "單包特價198元 任2包加贈20點 買一送一,任2包198元 · 平均一包$99",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59020372.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59020372.png",
+          "url": ""
         },
         {
           "name": "皂福無香精洗衣皂精補充包(2000g)",
           "sub": "家用清潔劑類",
           "price": "單包特價89元 任2包加贈20點 任二特價,任2包158元 · 平均一包$79",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/71140140.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/71140140.png",
+          "url": ""
         },
         {
           "name": "泡舒洗潔精-小蘇打(1000g)",
           "sub": "家用清潔劑類",
           "price": "任1瓶加贈20點 卡友價,任1瓶108元 · 平均一瓶$108",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59050022.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59050022.png",
+          "url": ""
         },
         {
           "name": "泡舒洗潔精-綠茶(1000g)",
           "sub": "家用清潔劑類",
           "price": "任1瓶加贈20點 卡友價,任1瓶108元 · 平均一瓶$108",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59050020.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/59050020.png",
+          "url": ""
         },
         {
           "name": "三好米台灣西螺生態米(一等米)(1.8kg)",
           "sub": "南北貨",
           "price": "單包232元 2包加贈20點 買一送一,2包232元 · 平均一包$116",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010069.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010069.png",
+          "url": ""
         },
         {
           "name": "桂格免浸泡10超纖穀豆飯(含種籽類)(1kg)",
           "sub": "南北貨",
           "price": "任1袋加贈20點 卡友價,任1袋135元 · 平均一袋$135",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010059.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010059.png",
+          "url": ""
         },
         {
           "name": "桂格免浸泡5+超纖穀飯(1kg)",
           "sub": "南北貨",
           "price": "任1袋加贈20點 卡友價,任1袋135元 · 平均一袋$135",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010060.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010060.png",
+          "url": ""
         },
         {
           "name": "桂格免浸泡7+纖蔬花米穀飯(650g)",
           "sub": "南北貨",
           "price": "任1袋加贈20點 卡友價,任1袋135元 · 平均一袋$135",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010105.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/03010105.png",
+          "url": ""
         },
         {
           "name": "三槍女蓄熱保暖長袖衫-HE-5189-黑L(1件)",
           "sub": "服飾類",
           "price": "任1件加贈20點 卡友價,任1件339元 · 平均一件$339",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/75052681.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/75052681.png",
+          "url": ""
         },
         {
           "name": "三槍女蓄熱保暖長袖衫-HE-5189-黑M(1件)",
           "sub": "服飾類",
           "price": "任1件加贈20點 卡友價,任1件339元 · 平均一件$339",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/75052680.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/75052680.png",
+          "url": ""
         },
         {
           "name": "三槍女蓄熱保暖長袖衫-HE-5189-黑XL(1件)",
           "sub": "服飾類",
           "price": "任1件加贈20點 卡友價,任1件339元 · 平均一件$339",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/75052682.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/75052682.png",
+          "url": ""
         },
         {
           "name": "士力架花生巧克力隨手包(396g(18g*22入))",
           "sub": "糖果類",
           "price": "單包特價219元 2包加贈20點 買二特價,2包396元 · 平均一包$198",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140455.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140455.png",
+          "url": ""
         },
         {
           "name": "健達繽紛樂White三入裝(39gx3入)",
           "sub": "糖果類",
           "price": "單組特價105元 任2組加贈20點 任二特價,任2組189元 · 平均一組$95",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140407.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140407.png",
+          "url": ""
         },
         {
           "name": "健達繽紛樂三入裝(43gx3包)",
           "sub": "糖果類",
           "price": "單組特價105元 任2組加贈20點 任二特價,任2組189元 · 平均一組$95",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140114.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/55140114.png",
+          "url": ""
         },
         {
           "name": "健達繽紛樂黑巧克力(43g*3入)",
           "sub": "糖果類",
           "price": "單組特價105元 任2組加贈20點 任二特價,任2組189元 · 平均一組$95",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/35041117.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/35041117.png",
+          "url": ""
         },
         {
           "name": "天地合補高單位葡萄糖胺飲(60mlx18入)",
           "sub": "保健營養食品",
           "price": "1盒加贈20點 卡友價,1盒939元 · 平均一盒$939",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11060013.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11060013.png",
+          "url": ""
         },
         {
           "name": "亞培安素均衡營養升級配方-香草減甜口味(237ml*14入)",
           "sub": "保健營養食品",
           "price": "任1盒加贈20點 卡友價,任1盒1025元 · 平均一盒$1025",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11030405.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11030405.png",
+          "url": ""
         },
         {
           "name": "亞培安素均衡營養升級配方-原味(237ml*14入)",
           "sub": "保健營養食品",
           "price": "任1盒加贈20點 卡友價,任1盒1025元 · 平均一盒$1025",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11030404.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/11030404.png",
+          "url": ""
         },
         {
           "name": "牛頭牌沙茶醬(737g)",
           "sub": "調味品",
           "price": "1罐加贈20點 卡友價,1罐221元 · 平均一罐$221",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/20182336.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/20182336.png",
+          "url": ""
         },
         {
           "name": "康寶排骨風味湯塊(100g*3盒)",
           "sub": "調味品",
           "price": "任1組加贈20點 卡友價,任1組119元 · 平均一組$119",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51030242.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51030242.png",
+          "url": ""
         },
         {
           "name": "康寶雞湯塊(100g*3盒)",
           "sub": "調味品",
           "price": "任1組加贈20點 卡友價,任1組119元 · 平均一組$119",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51030241.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/51030241.png",
+          "url": ""
         },
         {
           "name": "包大人親膚舒適黏貼型紙尿褲L-XL(13片)",
           "sub": "棉製品",
           "price": "任1包加贈20點 卡友價,任1包199元 · 平均一包$199",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53020077.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53020077.png",
+          "url": ""
         },
         {
           "name": "包大人親膚舒適黏貼型紙尿褲M(16片)",
           "sub": "棉製品",
           "price": "任1包加贈20點 卡友價,任1包199元 · 平均一包$199",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53020076.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53020076.png",
+          "url": ""
         },
         {
           "name": "好自在熊抱散熱安睡褲(L號2片)",
           "sub": "棉製品",
           "price": "單包特價59元 任2包加贈20點 任二特價,任2包99元 · 平均一包$50",
-          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53010242.png"
+          "image": "https://www.pxmart.com.tw/Api/Images/Goods/53010242.png",
+          "url": ""
         }
       ],
       "codes": [],
@@ -1657,7 +2610,7 @@
       "score": 88
     },
     {
-      "id": "dp_20261224_37",
+      "id": "dp_20261224_41",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1681,7 +2634,7 @@
       "score": 86
     },
     {
-      "id": "dp_20261224_38",
+      "id": "dp_20261224_42",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1705,7 +2658,7 @@
       "score": 86
     },
     {
-      "id": "dp_20261224_39",
+      "id": "dp_20261224_43",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1729,7 +2682,7 @@
       "score": 86
     },
     {
-      "id": "dp_20261224_40",
+      "id": "dp_20261224_44",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1753,7 +2706,7 @@
       "score": 86
     },
     {
-      "id": "dp_20261224_41",
+      "id": "dp_20261224_45",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1777,7 +2730,7 @@
       "score": 86
     },
     {
-      "id": "dp_20261224_42",
+      "id": "dp_20261224_46",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1801,7 +2754,7 @@
       "score": 86
     },
     {
-      "id": "dp_20261224_43",
+      "id": "dp_20261224_47",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1825,7 +2778,7 @@
       "score": 86
     },
     {
-      "id": "dp_20261224_44",
+      "id": "dp_20261224_48",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1849,7 +2802,7 @@
       "score": 86
     },
     {
-      "id": "dp_20261224_45",
+      "id": "dp_20261224_49",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -1897,103 +2850,7 @@
       "score": 84
     },
     {
-      "id": "dp_20261224_32",
-      "brand": "好市多",
-      "domains": [
-        "costco.com.tw"
-      ],
-      "category": "超市量販",
-      "badge": "現折 $350",
-      "tone": "hot",
-      "title": "好市多｜幫寶適 一級幫 護臀紙尿褲(黏貼型) L號 156片（特價 $999，現省 $350）",
-      "summary": "好市多台灣官網當期特惠商品，原價現折 $350，線上特價 $999。",
-      "detailText": "好市多線上特惠：幫寶適 一級幫 護臀紙尿褲(黏貼型) L號 156片 線上特價：$999 折價金額：現省 $350",
-      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h5a/ha7/466199227727902.jpg",
-      "images": [
-        "https://www.costco.com.tw/medias/sys_master/images/h5a/ha7/466199227727902.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-L-156-Piece/p/246571",
-      "source": "好市多官網",
-      "score": 84
-    },
-    {
-      "id": "dp_20261224_33",
-      "brand": "好市多",
-      "domains": [
-        "costco.com.tw"
-      ],
-      "category": "超市量販",
-      "badge": "現折 $350",
-      "tone": "hot",
-      "title": "好市多｜幫寶適 一級幫 護臀紙尿褲(黏貼型) XL號 124片（特價 $999，現省 $350）",
-      "summary": "好市多台灣官網當期特惠商品，原價現折 $350，線上特價 $999。",
-      "detailText": "好市多線上特惠：幫寶適 一級幫 護臀紙尿褲(黏貼型) XL號 124片 線上特價：$999 折價金額：現省 $350",
-      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h4e/h5d/466199227858974.jpg",
-      "images": [
-        "https://www.costco.com.tw/medias/sys_master/images/h4e/h5d/466199227858974.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-XL-124-Piece/p/246572",
-      "source": "好市多官網",
-      "score": 84
-    },
-    {
-      "id": "dp_20261224_34",
-      "brand": "好市多",
-      "domains": [
-        "costco.com.tw"
-      ],
-      "category": "超市量販",
-      "badge": "現折 $350",
-      "tone": "hot",
-      "title": "好市多｜幫寶適 一級幫 護臀紙尿褲(黏貼型) M號 186片（特價 $999，現省 $350）",
-      "summary": "好市多台灣官網當期特惠商品，原價現折 $350，線上特價 $999。",
-      "detailText": "好市多線上特惠：幫寶適 一級幫 護臀紙尿褲(黏貼型) M號 186片 線上特價：$999 折價金額：現省 $350",
-      "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h28/hc6/466199226777630.jpg",
-      "images": [
-        "https://www.costco.com.tw/medias/sys_master/images/h28/hc6/466199226777630.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-M-186-Piece/p/246570",
-      "source": "好市多官網",
-      "score": 84
-    },
-    {
-      "id": "dp_20261224_35",
-      "brand": "星巴克",
-      "domains": [
-        "starbucks.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "星巴克活動",
-      "tone": "gold",
-      "title": "星巴克｜【經典。無可取代】太妃核果風味系列飲品集點活動",
-      "summary": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
-      "detailText": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
-      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg",
-      "images": [
-        "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-11-04",
-      "endDate": "2026-12-30",
-      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5441",
-      "source": "星巴克官網",
-      "score": 83
-    },
-    {
-      "id": "dp_20261224_36",
+      "id": "dp_20261224_39",
       "brand": "星巴克",
       "domains": [
         "starbucks.com.tw"
@@ -2013,6 +2870,30 @@
       "startDate": "2026-12-15",
       "endDate": "2027-01-14",
       "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5552",
+      "source": "星巴克官網",
+      "score": 83
+    },
+    {
+      "id": "dp_20261224_40",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "星巴克活動",
+      "tone": "gold",
+      "title": "星巴克｜【經典。無可取代】太妃核果風味系列飲品集點活動",
+      "summary": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
+      "detailText": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
+      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg",
+      "images": [
+        "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-11-04",
+      "endDate": "2026-12-30",
+      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5441",
       "source": "星巴克官網",
       "score": 83
     },
@@ -2041,79 +2922,7 @@
       "score": 82
     },
     {
-      "id": "dp_20261224_46",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜行憲聰明消費學 · 聖誕5天滿額送好禮！再享萬點回饋",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://pse.is/smart20261225",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261224_47",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261224_48",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜新春送禮學2 · 崔始源X新春送禮學",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/2_1223_%E6%96%B0%E6%98%A5%E9%80%81%E7%A6%AE%E5%AD%B82.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/2_1223_%E6%96%B0%E6%98%A5%E9%80%81%E7%A6%AE%E5%AD%B82.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/2027newyeargift/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261224_49",
+      "id": "dp_20261224_50",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2137,7 +2946,7 @@
       "score": 78
     },
     {
-      "id": "dp_20261224_50",
+      "id": "dp_20261224_51",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2145,23 +2954,71 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜隨時預約取 · 隨買跨店取",
+      "title": "全家｜行憲聰明消費學 · 聖誕5天滿額送好禮！再享萬點回饋",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-24",
       "endDate": "",
-      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
+      "url": "https://pse.is/smart20261225",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261224_51",
+      "id": "dp_20261224_52",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜新春送禮學2 · 崔始源X新春送禮學",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/2_1223_%E6%96%B0%E6%98%A5%E9%80%81%E7%A6%AE%E5%AD%B82.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/2_1223_%E6%96%B0%E6%98%A5%E9%80%81%E7%A6%AE%E5%AD%B82.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/2027newyeargift/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261224_53",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261224_54",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2185,7 +3042,31 @@
       "score": 78
     },
     {
-      "id": "dp_20261224_52",
+      "id": "dp_20261224_55",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜隨時預約取 · 隨買跨店取",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261224_56",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -2209,50 +3090,267 @@
       "score": 78
     },
     {
-      "id": "dp_20261224_62",
+      "id": "dp_20261224_73",
       "brand": "肯德基",
       "domains": [
         "kfc.com.tw"
       ],
       "category": "餐飲咖啡",
-      "badge": "5碼優惠",
+      "badge": "限時特惠",
       "tone": "hot",
-      "title": "肯德基聖誕跨年5碼優惠券，炸雞蛋塔省超大",
-      "summary": "肯德基推出冬季限定5碼優惠券，咔啦脆雞與蛋塔組合超殺折扣，快用代碼訂餐。",
+      "title": "肯德基年終5碼優惠券大放送",
+      "summary": "肯德基推出冬季聖誕5碼優惠券，多款人氣炸雞套餐與點心組合超殺折扣。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "咔啦脆雞x2+原味蛋塔x1+百事可樂x1",
-          "sub": "優惠代碼套餐",
-          "price": "149元",
-          "image": ""
+          "name": "咔啦脆雞",
+          "sub": "6塊咔啦脆雞特惠組合",
+          "price": "$329",
+          "image": "",
+          "url": ""
         },
         {
-          "name": "上校雞塊x4+香酥脆薯+可樂",
-          "sub": "點心下午茶組",
-          "price": "88元",
-          "image": ""
+          "name": "上校雞塊",
+          "sub": "8塊上校雞塊+好大口",
+          "price": "$99",
+          "image": "",
+          "url": ""
         },
         {
-          "name": "原味蛋塔",
-          "sub": "6入禮盒裝",
-          "price": "219元",
-          "image": ""
+          "name": "原味蛋撻",
+          "sub": "雙色蛋撻禮盒6入",
+          "price": "$248",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "百事可樂",
+          "sub": "中杯",
+          "price": "$38",
+          "image": "",
+          "url": ""
         }
       ],
       "codes": [
-        "40588"
+        "40529",
+        "13588",
+        "24102"
       ],
-      "startDate": "2026-12-22",
+      "startDate": "2026-12-24",
       "endDate": "2026-12-31",
       "url": "https://www.kfcclub.com.tw/coupon",
       "source": "肯德基官方網站",
       "score": 96
     },
     {
-      "id": "dp_20261224_53",
+      "id": "dp_20261224_74",
+      "brand": "必勝客",
+      "domains": [
+        "pizzahut.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買大送大",
+      "tone": "hot",
+      "title": "必勝客歲末感恩買大送大",
+      "summary": "必勝客祭出經典大披薩買大送大優惠，輸入代碼享外帶外送同享美味。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "經典大比薩",
+          "sub": "指定口味買大送大",
+          "price": "依定價",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "黃金咖哩海鮮比薩",
+          "sub": "大比薩",
+          "price": "$690起",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "BBQ烤雞",
+          "sub": "三節翅4塊",
+          "price": "$129",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "薯金幣",
+          "sub": "小份",
+          "price": "$59",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [
+        "13501",
+        "13502"
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-31",
+      "url": "https://www.pizzahut.com.tw/promotions/",
+      "source": "必勝客官方網站",
+      "score": 95
+    },
+    {
+      "id": "dp_20261224_72",
+      "brand": "麥當勞",
+      "domains": [
+        "mcdonalds.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "歡樂送代碼",
+      "tone": "gold",
+      "title": "麥當勞歡樂送網路訂餐優惠",
+      "summary": "使用麥當勞歡樂送網路訂餐輸入指定代碼，即享指定人氣點心買一送一。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "金黃地瓜條",
+          "sub": "歡樂送網路訂餐",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "經典那堤",
+          "sub": "冰熱任選(同品項)",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "Oreo冰炫風",
+          "sub": "歡樂送限定",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [
+        "26WHS1"
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-31",
+      "url": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
+      "source": "麥當勞歡樂送",
+      "score": 94
+    },
+    {
+      "id": "dp_20261224_65",
+      "brand": "全家便利商店",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "康康五",
+      "tone": "hot",
+      "title": "全家康康五週末五六日指定商品買一送一",
+      "summary": "全家便利商店熱門康康五活動，多款人氣茶飲、冰品與零食限時同品項買一送一。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "Fami!ce 霜淇淋",
+          "sub": "不限口味，憑全家會員",
+          "price": "第二件10元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "Let's Café 特濃美式",
+          "sub": "大杯，冰熱不拘",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "UCC 職人焙煎咖啡",
+          "sub": "930ml瓶裝",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "百吉 喜福集巧酥冰棒",
+          "sub": "單支",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-27",
+      "url": "https://www.family.com.tw/",
+      "source": "全家便利商店官網",
+      "score": 93
+    },
+    {
+      "id": "dp_20261224_75",
+      "brand": "漢堡王",
+      "domains": [
+        "burgerking.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "漢堡王歲末激省王牌優惠券",
+      "summary": "漢堡王推出年末激省優惠券，多款人氣漢堡與點心買一送一、點心組特惠。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "小華堡",
+          "sub": "單點同品項買一送一",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "經典起司吉士堡",
+          "sub": "單點買一送一",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "大杯可樂",
+          "sub": "大杯",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "黃金雞塊",
+          "sub": "4塊",
+          "price": "$39",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [
+        "BK168",
+        "BK202"
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-31",
+      "url": "https://www.burgerking.com.tw/coupon",
+      "source": "漢堡王官方網站",
+      "score": 93
+    },
+    {
+      "id": "dp_20261224_57",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
@@ -2274,50 +3372,197 @@
       "score": 92
     },
     {
-      "id": "dp_20261224_63",
-      "brand": "麥當勞",
+      "id": "dp_20261224_78",
+      "brand": "路易莎咖啡",
       "domains": [
-        "mcdonalds.com"
+        "louisacoffee.co"
       ],
       "category": "餐飲咖啡",
-      "badge": "歡樂送優惠",
-      "tone": "gold",
-      "title": "麥當勞歡樂送網路訂餐，深夜食堂滿額加菜",
-      "summary": "使用麥當勞歡樂送網路訂餐，輸入指定優惠碼即享特定人氣點心免費送或買一送一。",
+      "badge": "飲品優惠",
+      "tone": "blue",
+      "title": "路易莎咖啡黑卡會員專屬暖冬特惠",
+      "summary": "路易莎黑卡會員獨享全系列咖啡飲品第二杯半價優惠，暖心過冬首選。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "6塊麥克鷄塊",
-          "sub": "歡樂送買一送一",
-          "price": "64元",
-          "image": ""
+          "name": "莊園級拿堤",
+          "sub": "大杯/冰熱皆可",
+          "price": "第二杯半價",
+          "image": "",
+          "url": ""
         },
         {
-          "name": "薯餅",
-          "sub": "歡樂送買一送一",
-          "price": "39元",
-          "image": ""
+          "name": "小農雪點鮮奶茶",
+          "sub": "大杯",
+          "price": "第二杯半價",
+          "image": "",
+          "url": ""
         },
         {
-          "name": "蜂蜜檸檬風味冰茶",
-          "sub": "歡樂送買一送一",
-          "price": "55元",
-          "image": ""
+          "name": "義式經典美式",
+          "sub": "大杯",
+          "price": "第二杯半價",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "經典起司蛋堡",
+          "sub": "早餐時段",
+          "price": "$55",
+          "image": "",
+          "url": ""
         }
       ],
-      "codes": [
-        "1222N"
-      ],
-      "startDate": "2026-12-22",
+      "codes": [],
+      "startDate": "2026-12-24",
       "endDate": "2026-12-31",
-      "url": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
-      "source": "麥當勞歡樂送",
-      "score": 90
+      "url": "https://www.louisacoffee.co/",
+      "source": "路易莎咖啡官網",
+      "score": 92
     },
     {
-      "id": "dp_20261224_54",
+      "id": "dp_20261224_77",
+      "brand": "摩斯漢堡",
+      "domains": [
+        "mos.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "會員特惠",
+      "tone": "gold",
+      "title": "摩斯漢堡冬季暖心早餐與咖啡特惠",
+      "summary": "摩斯漢堡推出 MOS Café 與人氣米漢堡冬季暖心優惠，會員享專屬點數加倍。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "元氣牛肉蛋堡",
+          "sub": "搭配冰紅茶(S)",
+          "price": "$79",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "摩斯咖啡",
+          "sub": "中杯(熱)",
+          "price": "$45",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "黃金薯餅",
+          "sub": "單點",
+          "price": "$35",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "日式鮮奶茶",
+          "sub": "M",
+          "price": "$65",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-31",
+      "url": "https://www.mos.com.tw/",
+      "source": "摩斯漢堡官網",
+      "score": 91
+    },
+    {
+      "id": "dp_20261224_69",
+      "brand": "家樂福",
+      "domains": [
+        "carrefour.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "家樂福量販年終抗漲買一送一",
+      "summary": "量販店同步推出百件指定商品買一送一，以及指定日滿額優惠。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "指定進口洗髮精",
+          "sub": "700ml",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "五月花厚棒衛生紙",
+          "sub": "100抽x8包",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "韓國農心泡麵",
+          "sub": "五包裝",
+          "price": "第二件半價",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
+      "url": "https://www.carrefour.com.tw/",
+      "source": "家樂福官方DM",
+      "score": 88
+    },
+    {
+      "id": "dp_20261224_70",
+      "brand": "全聯",
+      "domains": [
+        "pxmart.com.tw"
+      ],
+      "category": "超市量販",
+      "badge": "週末特惠",
+      "tone": "gold",
+      "title": "全聯福利中心 週末全店限時回饋",
+      "summary": "PX Pay 綁定指定信用卡消費滿額享福利點數加碼回饋。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "指定生鮮蔬菜",
+          "sub": "精選葉菜類",
+          "price": "單筆滿額享8折起",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "UCC 咖啡職人深焙",
+          "sub": "900ml",
+          "price": "特價 65 元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "福樂自然零優酪乳",
+          "sub": "425ml",
+          "price": "第二件5折",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-27",
+      "url": "https://www.pxmart.com.tw/",
+      "source": "全聯福利中心官網",
+      "score": 85
+    },
+    {
+      "id": "dp_20261224_58",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
@@ -2339,7 +3584,7 @@
       "score": 82
     },
     {
-      "id": "dp_20261224_55",
+      "id": "dp_20261224_59",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
