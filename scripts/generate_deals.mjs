@@ -1013,13 +1013,16 @@ async function scrape21Plus(todayIso) {
             h.match(/<h[12][^>]*>([\s\S]{4,90}?)<\/h[12]>/i)?.[1]?.replace(/<[^>]+>/g, "") ||
             fallbackTitle
         ).replace(/\s*[|｜-]\s*21(?:風味館|Plus).*$/i, "").trim();
-        const imgMatch =
-          h.match(/https?:\/\/www\.pec21c\.com\.tw\/Files\/[^"'\s<>]+\.(?:jpg|jpeg|png|webp)/i)?.[0] ||
-          h.match(/(\/Files\/[^"'\s<>]+\.(?:jpg|jpeg|png|webp))/i)?.[1] ||
-          "";
-        const img = imgMatch ? (imgMatch.startsWith("http") ? imgMatch : `${base}${imgMatch}`) : "";
+        const contentImgs = Array.from(
+          new Set(
+            [...h.matchAll(/(?:https?:\/\/www\.pec21c\.com\.tw)?(\/Files\/[^"'\s<>]+\.(?:jpg|jpeg|png|webp))/gi)]
+              .map((m) => `${base}${m[1]}`)
+              .filter((u) => !/Home_144118537\.png/i.test(u))
+          )
+        );
+        const img = contentImgs[0] || "";
         if (!title || !img) return null;
-        return { title, img, u };
+        return { title, img, imgs: contentImgs.slice(0, 6), u };
       })
     );
 
@@ -1036,7 +1039,7 @@ async function scrape21Plus(todayIso) {
         summary: "21Plus 21風味館台灣官方當期烤雞／熟客券優惠活動，點開直達官方活動海報頁。",
         detailText: `${pg.title}\n\n請點擊下方按鈕前往 21Plus 官方活動頁面查看完整適用門市與優惠說明。`,
         coverImage: pg.img,
-        images: [pg.img],
+        images: pg.imgs || [pg.img],
         items: [],
         codes: [],
         startDate: todayIso,
@@ -1198,21 +1201,24 @@ async function scrape12Hotpot(todayIso) {
         const u = `${base}/${p}`;
         const h = await fetchText(u, 10000);
         if (!h) return null;
-        const title = decodeHtml(
-          h.match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
-            h.match(/<h[12][^>]*>([\s\S]{4,90}?)<\/h[12]>/i)?.[1]?.replace(/<[^>]+>/g, "") ||
-            ""
-        ).replace(/\s*[|｜-]\s*石二鍋.*$/i, "").trim();
+        const hTitle =
+          h.match(/<h[123][^>]*>([\s\S]{4,90}?)<\/h[123]>/i)?.[1]?.replace(/<[^>]+>/g, "") ||
+          h.match(/class=["'][^"']*title[^"']*["'][^>]*>([\s\S]{4,90}?)<\//i)?.[1]?.replace(/<[^>]+>/g, "") ||
+          "";
+        const rawTitle = decodeHtml(hTitle).replace(/\s*[|｜-]\s*石二鍋.*$/i, "").trim();
+        const title = rawTitle && rawTitle !== "石二鍋" ? rawTitle : `當期限定活動 (${p.replace(/^news\.php\?url_name=/, "")})`;
         const desc = decodeHtml(
           h.match(/<meta[^>]+property=["']og:description["'][^>]+content=["']([^"']+)["']/i)?.[1] || ""
         ).trim();
-        const ogImg = h.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1] || "";
-        const bodyImg =
-          h.match(/(?:src|data-src)=["']([^"']*(?:upload|news)[^"']*\.(?:jpg|jpeg|png|webp))["']/i)?.[1] || "";
-        const rawImg = ogImg || bodyImg;
-        const img = rawImg ? (rawImg.startsWith("http") ? rawImg : `${base}/${rawImg.replace(/^\/+/, "")}`) : "";
+        const photoImgs = Array.from(
+          new Set(
+            [...h.matchAll(/(?:src|data-src)=["']([^"']*(?:photo_room|upload|news)[^"']*\.(?:jpg|jpeg|png|webp))["']/gi)]
+              .map((m) => (m[1].startsWith("http") ? m[1] : `${base}/${m[1].replace(/^\/+/, "")}`))
+          )
+        );
+        const img = photoImgs[0] || "";
         if (!title || !img) return null;
-        return { title, desc, img, u };
+        return { title, desc, img, imgs: photoImgs.slice(0, 6), u };
       })
     );
 
@@ -1228,7 +1234,7 @@ async function scrape12Hotpot(todayIso) {
         summary: (pg.desc || "石二鍋官方最新檔期聯名與支付優惠，點擊直達官方活動頁。").slice(0, 120),
         detailText: `${pg.title}\n\n${pg.desc || "請點擊下方按鈕前往石二鍋官方活動頁面查看完整辦法。"}`,
         coverImage: pg.img,
-        images: [pg.img],
+        images: pg.imgs || [pg.img],
         items: [],
         codes: [],
         startDate: todayIso,
