@@ -490,47 +490,85 @@ async function scrapeStarbucks(todayIso) {
 }
 
 // ============================================================================
-// 3C. 麥當勞 McDonald's 台灣官網最新活動（含官方 2026 海報圖）
+// 3C. 麥當勞 McDonald's 台灣官網當期全系列活動（逐頁直抓 9 大活動高清海報＋精準深層連結）
 // ============================================================================
 async function scrapeMcDonalds(todayIso) {
   const out = [];
+  const base = "https://www.mcdonalds.com";
   try {
-    const html = await fetchText("https://www.mcdonalds.com/tw/zh-tw/whats-hot.html");
-    const imgs = Array.from(
-      new Set(
-        [...html.matchAll(/\/content\/dam\/sites\/tw\/(?:carousel|whats-hot|promotions)\/[^\s"'<>]+\.(?:jpg|jpeg|png|webp)/gi)]
-          .map((x) => `https://www.mcdonalds.com${x[0]}`)
-      )
+    const html = await fetchText(`${base}/tw/zh-tw/whats-hot.html`, 12000);
+    const skipRe = /Birthdayparty|WinterCamp|EcoBag|B2B-Voucher|cx-survey|fun-mcdonalds|happy-meal/i;
+    const paths = Array.from(
+      new Set([...html.matchAll(/href=["'](\/tw\/zh-tw\/whats-hot\/[^"'#?]+\.html)["']/gi)].map((m) => m[1]))
+    )
+      .filter((p) => !skipRe.test(p))
+      .slice(0, 9);
+
+    const pages = await Promise.all(
+      paths.map(async (p) => {
+        const u = `${base}${p}`;
+        const h = await fetchText(u, 10000);
+        if (!h) return null;
+        const rawTitle =
+          h.match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
+          h.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1] ||
+          "";
+        const title = decodeHtml(rawTitle)
+          .replace(/\s*[|｜]\s*麥當\s*勞.*$/i, "")
+          .replace(/\s*[|｜]\s*McDonald.*$/i, "")
+          .trim();
+        const rawDesc =
+          h.match(/<meta[^>]+property=["']og:description["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
+          h.match(/<meta[^>]+name=["']description["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
+          "";
+        const desc = decodeHtml(rawDesc).replace(/^Description[:：]\s*/i, "").trim();
+        const ogImg = h.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1] || "";
+        const heroImg =
+          h.match(/(\/content\/dam\/sites\/tw\/(?:carousel|whats-hot|featured-callout|publication|promotions)\/[^"'\s]+\.(?:jpg|jpeg|png|webp))/i)?.[1] ||
+          "";
+        const img =
+          ogImg && !/FullMenuLogo|logo/i.test(ogImg)
+            ? ogImg.startsWith("http")
+              ? ogImg
+              : `${base}${ogImg}`
+            : heroImg
+              ? `${base}${heroImg}`
+              : "";
+        if (!title || !img) return null;
+        return { title, desc, img, u };
+      })
     );
-    const heads = Array.from(
-      new Set(
-        [...html.matchAll(/<h[23][^>]*>([\s\S]{5,120}?)<\/h[23]>/gi)]
-          .map((x) => decodeHtml(x[1].replace(/<[^>]+>/g, "").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)))))
-          .filter((t) => t.length >= 6 && !/^Welcome|最新消息|熱門活動/i.test(t))
-      )
-    );
-    const count = Math.min(6, Math.max(imgs.length, Math.min(4, heads.length)));
-    for (let i = 0; i < count; i++) {
-      const title = heads[i] || `麥當勞當期限定活動 #${i + 1}`;
-      const img = imgs[i] || "";
+
+    for (const pg of pages) {
+      if (!pg) continue;
+      const isDeal = /1\+1|買A送B|甜心卡|得來速|\+\$10|\$50|\$69|買一送一|優惠/.test(pg.title + pg.desc);
+      const badge = /1\+1/.test(pg.title)
+        ? "1+1 $50起"
+        : /甜心卡|買A送B/.test(pg.title)
+          ? "買A送B"
+          : /得來速/.test(pg.title)
+            ? "+$10送點心"
+            : /回歸/.test(pg.title)
+              ? "人氣回歸"
+              : "期間限定";
       out.push({
         brand: "麥當勞",
         domains: ["mcdonalds.com", "mcdonalds.com.tw"],
         category: "餐飲咖啡",
-        badge: /APP|優惠|買一送一|回歸/.test(title) ? "期間限定" : "麥當勞活動",
-        tone: /APP|買一送一|回歸/.test(title) ? "hot" : "gold",
-        title: title.startsWith("麥當勞") ? title : `麥當勞｜${title}`,
-        summary: "麥當勞台灣官方最新期間限定新品／APP 會員專屬活動，點擊查看官方完整海報。",
-        detailText: `${title}\n\n請點擊右上角「官方頁面」或開啟麥當勞全球版 APP 領取當週專屬優惠券。`,
-        coverImage: img,
-        images: img ? [img] : [],
+        badge,
+        tone: isDeal ? "hot" : "gold",
+        title: pg.title.startsWith("麥當勞") ? pg.title : `麥當勞｜${pg.title}`,
+        summary: (pg.desc || "麥當勞台灣官方期間限定活動與優惠，點擊直達該活動官方說明頁。").slice(0, 120),
+        detailText: `${pg.title}\n\n${pg.desc || "請點擊下方按鈕前往麥當勞台灣官方活動頁面查看完整品項與販售期間。"}`,
+        coverImage: pg.img,
+        images: [pg.img],
         items: [],
         codes: [],
         startDate: todayIso,
         endDate: "",
-        url: "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
+        url: pg.u,
         source: "麥當勞官網",
-        score: 85
+        score: isDeal ? 95 : 90
       });
     }
   } catch (e) {
