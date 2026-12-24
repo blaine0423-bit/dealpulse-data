@@ -1247,12 +1247,12 @@ function resolveDealUrl(d) {
 }
 
 function isExpiredByText(d, todayIso) {
-  const txt = `${d.title || ""} ${d.summary || ""}`;
-  if (/已結束|已額滿|已領完|已售完|已搶完|活動結束/.test(txt)) return true;
+  const txt = `${d.title || ""} ${d.summary || ""} ${d.detailText || ""}`;
+  if (/已結束|已額滿|已領完|已售完|已搶完|已失效|活動結束|已過期/.test(txt)) return true;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(todayIso)) return false;
-  const [ty, tm, td] = todayIso.split("-").map(Number);
-  // Check explicit end date in title/summary like "至12/20", "~12/22", "12/21止"
-  const endRe = /(?:至|到|~|～|-)\s*(?:(\d{4})[\/.-])?(\d{1,2})[\/.-](\d{1,2})|(\d{1,2})[\/.-](\d{1,2})\s*(?:止|截止|結束)/g;
+  const [ty, tm] = todayIso.split("-").map(Number);
+  // Check explicit end date in title/summary/detailText like "12/15-12/17", "至12/20", "~12/22", "12/21止"
+  const endRe = /(?:至|到|~|～|-|—)\s*(?:(\d{4})[\/.-])?(\d{1,2})[\/.月-](\d{1,2})日?|(\d{1,2})[\/.月-](\d{1,2})日?\s*(?:止|截止|結束|限定|一日)/g;
   let m;
   while ((m = endRe.exec(txt)) !== null) {
     const yy = m[1] ? Number(m[1]) : ty;
