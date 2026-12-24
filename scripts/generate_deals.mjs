@@ -618,49 +618,184 @@ async function scrapeBurgerKing(todayIso) {
 }
 
 // ============================================================================
-// 3F. 好市多 Costco 台灣官網當期線上特惠（官方 REST API 商品圖與折價金額）
+// 3F. 好市多 Costco 台灣官網當期全量特惠（掃描全部分頁 300+ 商品 -> 去重爆款圖鑑 + 單品海報）
 // ============================================================================
 async function scrapeCostco(todayIso) {
   const out = [];
   try {
-    const urls = [
-      "https://www.costco.com.tw/rest/v2/taiwan/products/search?fields=FULL&pageSize=24&query=%3Arelevance%3AallCategories%3Ahot-buys&lang=zh_TW&curr=TWD",
-      "https://www.costco.com.tw/rest/v2/taiwan/products/search?fields=FULL&pageSize=24&query=%3Arelevance%3AallCategories%3Awhats-new&lang=zh_TW&curr=TWD"
-    ];
-    let products = [];
-    for (const u of urls) {
-      const j = await fetchJson(u, 10000);
-      const list = (j?.products || []).filter((p) => p && p.name && p.discountPrice?.value > 0);
-      if (list.length > 0) {
-        products = list;
-        break;
-      }
-    }
-    products.sort((a, b) => (b.discountPrice?.value || 0) - (a.discountPrice?.value || 0));
-    for (const p of products.slice(0, 6)) {
-      const rawImg = p.images?.find((im) => im.format === "product" || im.imageType === "PRIMARY")?.url || p.images?.[0]?.url || "";
+    // Fetch first 4 pages (up to 400 live Hot Buys) in parallel
+    const pages = [0, 1, 2, 3];
+    const results = await Promise.all(
+      pages.map((pg) =>
+        fetchJson(
+          `https://www.costco.com.tw/rest/v2/taiwan/products/search?fields=FULL&pageSize=100&currentPage=${pg}&query=%3Arelevance%3AallCategories%3Ahot-buys&lang=zh_TW&curr=TWD`,
+          12000
+        )
+      )
+    );
+
+    const rawProducts = results.flatMap((j) => (Array.isArray(j?.products) ? j.products : []));
+    const seenVariant = new Set();
+    const parsed = [];
+
+    for (const p of rawProducts) {
+      if (!p || !p.name) continue;
+      const disc = Math.round(Number(p.discountPrice?.value) || 0);
+      const price = Math.round(Number(p.price?.value) || 0);
+      if (disc <= 0 || price <= 0) continue;
+
+      // Deduplicate size/color/style variants (e.g. L號/XL號, 藤蔓款/葉子款, 150公分/180公分)
+      const normKey = p.name
+        .replace(/\b(?:XXL|XL|XS|S|M|L)號?\b/gi, "")
+        .replace(/\d+(?:公分|片|入|抽|組|毫升|公克|公斤|公升)/g, "")
+        .replace(/[\s()（）X×·\-]+/g, "")
+        .slice(0, 14);
+      if (seenVariant.has(normKey)) continue;
+      seenVariant.add(normKey);
+
+      const orig = price + disc;
+      const pct = Math.round((disc / orig) * 100);
+      const rawImg =
+        p.images?.find((im) => im.format === "product" || im.imageType === "PRIMARY")?.url ||
+        p.images?.[0]?.url ||
+        "";
       const img = rawImg ? (rawImg.startsWith("http") ? rawImg : `https://www.costco.com.tw${rawImg}`) : "";
-      const discVal = Math.round(p.discountPrice?.value || 0);
-      const priceStr = p.price?.formattedValue || "";
-      const pageUrl = p.url ? (p.url.startsWith("http") ? p.url : `https://www.costco.com.tw${p.url}`) : "https://www.costco.com.tw/c/whats-new";
+      const pageUrl = p.url
+        ? p.url.startsWith("http")
+          ? p.url
+          : `https://www.costco.com.tw${p.url}`
+        : "https://www.costco.com.tw/c/hot-buys";
+      const priceStr = p.price?.formattedValue || `$${price.toLocaleString()}`;
+      const zhe = ((100 - pct) / 10).toFixed(1).replace(/\.0$/, "");
+      const isLuxury = /克拉|鑽石|白K金|黃金|金條|名錶/.test(p.name) || price > 45000;
+
+      // Popularity / blockbuster value score (penalizes $50k jewelry, boosts high-% off & everyday/tech hits)
+      const popBonus =
+        /衛生紙|咖啡|除濕機|電視|冰箱|喇叭|熱水瓶|洗衣|尿布|可可|胡麻|牛奶|橄欖油|保健|維他命|葉黃素|益生菌|炒鍋|保溫|精華|眼霜|氣炸|吹風機|吸塵器|耳機/.test(
+          p.name
+        )
+          ? 18
+          : 0;
+      const valueScore = (isLuxury ? -50 : 0) + pct * 2.4 + Math.min(25, Math.sqrt(disc) * 0.45) + popBonus;
+
+      parsed.push({
+        name: p.name,
+        price,
+        priceStr,
+        disc,
+        pct,
+        zhe,
+        img,
+        url: pageUrl,
+        isLuxury,
+        valueScore
+      });
+    }
+
+    if (parsed.length === 0) return out;
+
+    const toCatalogItem = (x) => ({
+      name: x.name,
+      sub: `約 ${x.zhe} 折 · 現省 $${x.disc.toLocaleString()}`,
+      price: `特價 ${x.priceStr}`,
+      image: x.img,
+      url: x.url
+    });
+
+    // 1. Overall Blockbuster Top 24 Catalog (real everyday & tech hits, excluding ultra-luxury jewelry)
+    const topHits = parsed.filter((x) => !x.isLuxury).sort((a, b) => b.valueScore - a.valueScore);
+    const top24 = topHits.slice(0, 24);
+    if (top24.length > 0) {
+      const maxPct = Math.max(...top24.map((x) => x.pct));
+      const maxDisc = Math.max(...top24.map((x) => x.disc));
       out.push({
         brand: "好市多",
         domains: ["costco.com.tw"],
         category: "超市量販",
-        badge: `現折 $${discVal}`,
-        tone: discVal >= 300 ? "hot" : "gold",
-        title: `好市多｜${p.name}（特價 ${priceStr}，現省 $${discVal}）`,
-        summary: `好市多台灣官網當期特惠商品，原價現折 $${discVal}，線上特價 ${priceStr}。`,
-        detailText: `好市多線上特惠：${p.name}\n線上特價：${priceStr}\n折價金額：現省 $${discVal}`,
-        coverImage: img,
-        images: img ? [img] : [],
+        badge: `爆款 ${100 - maxPct}折起`,
+        tone: "hot",
+        title: `好市多｜當期必買爆款 Top ${top24.length}（最高現省 $${maxDisc.toLocaleString()}）`,
+        summary: `從好市多全站 ${parsed.length} 款線上特惠中去重精選最划算爆款，點開直接看 ${top24.length} 款商品圖與直達連結！`,
+        detailText: `好市多當期精選 Top ${top24.length} 爆款特惠（已自動過濾重複尺寸，依折扣力道與熱門度排序，點擊任一商品直接前往好市多購買頁）：`,
+        coverImage: top24[0].img,
+        images: top24.slice(0, 4).map((x) => x.img).filter(Boolean),
+        items: top24.map(toCatalogItem),
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: "https://www.costco.com.tw/c/hot-buys",
+        source: "好市多官網",
+        score: 97
+      });
+    }
+
+    // 2. Categorized Costco Catalogs (家電3C / 日用食品 / 美妝居家)
+    const groups = [
+      {
+        name: "家電 3C 狂省特輯",
+        re: /電視|顯示器|冰箱|除濕|咖啡機|喇叭|音響|熱水瓶|氣炸|吹風機|吸塵器|空氣清淨|微波|烤箱|洗衣機|冷氣|筆電|螢幕|耳機|行車|CarPlay|電動牙刷/i,
+        badge: "家電省超大",
+        score: 95
+      },
+      {
+        name: "日用民生＆食品必搬",
+        re: /衛生紙|紙巾|尿布|洗衣|洗碗|清潔|胡麻|可可|咖啡|茶|油|麵|米|零食|堅果|巧克力|餅乾|飲|奶|維他命|魚油|益生菌|葉黃素|鈣|膠原|保健/i,
+        badge: "民生必搬",
+        score: 94
+      },
+      {
+        name: "美妝保養＆居家好物",
+        re: /精華|眼霜|乳液|面膜|洗髮|沐浴|防曬|保濕|保溫|鍋|床包|被套|枕|睡袋|毛巾|衣|鞋|外套|行李箱|收納/i,
+        badge: "居家美妝",
+        score: 90
+      }
+    ];
+
+    for (const g of groups) {
+      const matched = topHits.filter((x) => g.re.test(x.name)).slice(0, 24);
+      if (matched.length < 3) continue;
+      const maxDisc = Math.max(...matched.map((x) => x.disc));
+      out.push({
+        brand: "好市多",
+        domains: ["costco.com.tw"],
+        category: "超市量販",
+        badge: g.badge,
+        tone: "gold",
+        title: `好市多｜${g.name}（精選 ${matched.length} 款，最高省 $${maxDisc.toLocaleString()}）`,
+        summary: `好市多當期 ${g.name} 完整清單，含特價金額、折數與商品圖，點任一商品直達官網。`,
+        detailText: `好市多《${g.name}》當期特惠清單（共 ${matched.length} 款，點擊下方任一商品卡片直接前往好市多購買頁）：`,
+        coverImage: matched[0].img,
+        images: matched.slice(0, 4).map((x) => x.img).filter(Boolean),
+        items: matched.map(toCatalogItem),
+        codes: [],
+        startDate: todayIso,
+        endDate: "",
+        url: "https://www.costco.com.tw/c/hot-buys",
+        source: "好市多官網",
+        score: g.score
+      });
+    }
+
+    // 3. Top 6 Individual Hero Blockbusters (diverse, non-duplicate, direct 1-to-1 product URL!)
+    for (const p of topHits.slice(0, 6)) {
+      out.push({
+        brand: "好市多",
+        domains: ["costco.com.tw"],
+        category: "超市量販",
+        badge: `${p.zhe}折 省$${p.disc.toLocaleString()}`,
+        tone: p.pct >= 22 || p.disc >= 1000 ? "hot" : "gold",
+        title: `好市多｜${p.name}（特價 ${p.priceStr}）`,
+        summary: `當期爆款現省 $${p.disc.toLocaleString()}（約 ${p.zhe} 折），線上特價 ${p.priceStr}，點擊直達該商品頁。`,
+        detailText: `好市多線上爆款特惠：${p.name}\n線上特價：${p.priceStr}\n折價金額：現省 $${p.disc.toLocaleString()}（約 ${p.zhe} 折）`,
+        coverImage: p.img,
+        images: p.img ? [p.img] : [],
         items: [],
         codes: [],
         startDate: todayIso,
         endDate: "",
-        url: pageUrl,
+        url: p.url,
         source: "好市多官網",
-        score: discVal >= 500 ? 90 : 84
+        score: 91
       });
     }
   } catch (e) {
@@ -1174,10 +1309,11 @@ function normalizeAllDeals(allRaw, todayIso) {
       ? d.items
           .filter((it) => it && it.name)
           .map((it) => ({
-            name: String(it.name).slice(0, 60),
-            sub: String(it.sub || "").slice(0, 50),
-            price: String(it.price || "").slice(0, 45),
-            image: it.image && /^https?:\/\//i.test(it.image) ? it.image : ""
+            name: decodeHtml(String(it.name)).slice(0, 68),
+            sub: decodeHtml(String(it.sub || "")).slice(0, 50),
+            price: decodeHtml(String(it.price || "")).slice(0, 45),
+            image: it.image && /^https?:\/\//i.test(it.image) ? it.image : "",
+            url: it.url && /^https?:\/\//i.test(it.url) ? it.url : ""
           }))
           .slice(0, 24)
       : [];
