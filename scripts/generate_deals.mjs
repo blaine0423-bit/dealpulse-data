@@ -656,7 +656,10 @@ async function scrapeCostco(todayIso) {
       const orig = price + disc;
       const pct = Math.round((disc / orig) * 100);
       const rawImg =
-        p.images?.find((im) => im.format === "product" || im.imageType === "PRIMARY")?.url ||
+        p.images?.find((im) => im.format === "zoom")?.url ||
+        p.images?.find((im) => im.format === "product")?.url ||
+        p.images?.find((im) => im.format === "product-webp")?.url ||
+        p.images?.find((im) => im.format === "results")?.url ||
         p.images?.[0]?.url ||
         "";
       const img = rawImg ? (rawImg.startsWith("http") ? rawImg : `https://www.costco.com.tw${rawImg}`) : "";
