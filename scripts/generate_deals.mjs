@@ -671,15 +671,16 @@ async function scrapeCostco(todayIso) {
       const priceStr = p.price?.formattedValue || `$${price.toLocaleString()}`;
       const zhe = ((100 - pct) / 10).toFixed(1).replace(/\.0$/, "");
       const isLuxury = /克拉|鑽石|白K金|黃金|金條|名錶/.test(p.name) || price > 45000;
+      const isClearanceDecor = /聖誕擺飾|耶誕擺飾|聖誕節擺飾|聖誕玩偶|包裝紙|聖誕樹|聖誕花圈|掛飾|節慶擺飾/.test(p.name);
 
-      // Popularity / blockbuster value score (penalizes $50k jewelry, boosts high-% off & everyday/tech hits)
+      // Popularity / blockbuster value score (penalizes $50k jewelry & seasonal wrapping paper, boosts everyday & tech hits)
       const popBonus =
         /衛生紙|咖啡|除濕機|電視|冰箱|喇叭|熱水瓶|洗衣|尿布|可可|胡麻|牛奶|橄欖油|保健|維他命|葉黃素|益生菌|炒鍋|保溫|精華|眼霜|氣炸|吹風機|吸塵器|耳機/.test(
           p.name
         )
-          ? 18
+          ? 24
           : 0;
-      const valueScore = (isLuxury ? -50 : 0) + pct * 2.4 + Math.min(25, Math.sqrt(disc) * 0.45) + popBonus;
+      const valueScore = (isLuxury ? -60 : 0) + (isClearanceDecor ? -45 : 0) + Math.min(35, pct * 1.8) + Math.min(28, Math.sqrt(disc) * 0.5) + popBonus;
 
       parsed.push({
         name: p.name,
@@ -691,6 +692,7 @@ async function scrapeCostco(todayIso) {
         img,
         url: pageUrl,
         isLuxury,
+        isClearanceDecor,
         valueScore
       });
     }
@@ -705,17 +707,18 @@ async function scrapeCostco(todayIso) {
       url: x.url
     });
 
-    // 1. Overall Blockbuster Top 24 Catalog (real everyday & tech hits, excluding ultra-luxury jewelry)
-    const topHits = parsed.filter((x) => !x.isLuxury).sort((a, b) => b.valueScore - a.valueScore);
+    // 1. Overall Blockbuster Top 24 Catalog (real everyday & tech hits, excluding ultra-luxury jewelry & clearance ornaments)
+    const topHits = parsed.filter((x) => !x.isLuxury && !x.isClearanceDecor).sort((a, b) => b.valueScore - a.valueScore);
     const top24 = topHits.slice(0, 24);
     if (top24.length > 0) {
       const maxPct = Math.max(...top24.map((x) => x.pct));
+      const minZhe = ((100 - maxPct) / 10).toFixed(1).replace(/\.0$/, "");
       const maxDisc = Math.max(...top24.map((x) => x.disc));
       out.push({
         brand: "好市多",
         domains: ["costco.com.tw"],
         category: "超市量販",
-        badge: `爆款 ${100 - maxPct}折起`,
+        badge: `爆款 ${minZhe}折起`,
         tone: "hot",
         title: `好市多｜當期必買爆款 Top ${top24.length}（最高現省 $${maxDisc.toLocaleString()}）`,
         summary: `從好市多全站 ${parsed.length} 款線上特惠中去重精選最划算爆款，點開直接看 ${top24.length} 款商品圖與直達連結！`,
