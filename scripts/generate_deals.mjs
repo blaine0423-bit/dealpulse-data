@@ -35,6 +35,12 @@ function getTaiwanDateInfo() {
 
 function decodeHtml(s) {
   return String(s || "")
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => {
+      try { return String.fromCodePoint(parseInt(hex, 16)); } catch { return ""; }
+    })
+    .replace(/&#(\d+);/g, (_, dec) => {
+      try { return String.fromCodePoint(parseInt(dec, 10)); } catch { return ""; }
+    })
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
@@ -253,7 +259,8 @@ async function scrapePxMart(todayIso) {
       .filter((c) => {
         const a = c?.attributes || {};
         const cd = (a.closeDate || "").slice(0, 10);
-        return a.title && (!cd || cd >= todayIso) && a.listCover?.data?.attributes?.url;
+        if (!a.title || /發票開獎|中獎號碼|停業|門市調整|防詐|反詐騙|公益|徵才|聲明|道歉/.test(a.title)) return false;
+        return (!cd || cd >= todayIso) && a.listCover?.data?.attributes?.url;
       })
       .slice(0, 8);
 
@@ -325,8 +332,9 @@ async function scrapeFamilyMart(todayIso) {
     const seen = new Set();
     let m;
     while ((m = re.exec(html)) !== null && out.length < 10) {
-      let href = m[1].trim();
-      let img = m[2].trim();
+      let href = decodeHtml(m[1]).trim();
+      let img = decodeHtml(m[2]).trim();
+      if (/line\.me\/|RedirectApp|itunes\.apple|play\.google/i.test(href)) continue;
       const rawAlt = decodeHtml(m[3]).replace(/^\d+_\d+_/, "").replace(/_/g, " · ").trim();
       if (!rawAlt || seen.has(rawAlt)) continue;
       seen.add(rawAlt);
@@ -1100,6 +1108,36 @@ function resolveDealUrl(d) {
   return getVerifiedBrandUrl(d.brand, d.title);
 }
 
+function isExpiredByText(d, todayIso) {
+  const txt = `${d.title || ""} ${d.summary || ""}`;
+  if (/已結束|已額滿|已領完|已售完|已搶完|活動結束/.test(txt)) return true;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(todayIso)) return false;
+  const [ty, tm, td] = todayIso.split("-").map(Number);
+  // Check explicit end date in title/summary like "至12/20", "~12/22", "12/21止"
+  const endRe = /(?:至|到|~|～|-)\s*(?:(\d{4})[\/.-])?(\d{1,2})[\/.-](\d{1,2})|(\d{1,2})[\/.-](\d{1,2})\s*(?:止|截止|結束)/g;
+  let m;
+  while ((m = endRe.exec(txt)) !== null) {
+    const yy = m[1] ? Number(m[1]) : ty;
+    const mm = Number(m[2] || m[4]);
+    const dd = Number(m[3] || m[5]);
+    if (mm < 1 || mm > 12 || dd < 1 || dd > 31) continue;
+    // Ignore obvious next-year dates like 1/15 when today is December
+    if (!m[1] && tm >= 11 && mm <= 3) continue;
+    const iso = `${yy}-${String(mm).padStart(2, "0")}-${String(dd).padStart(2, "0")}`;
+    if (iso < todayIso) return true;
+  }
+  return false;
+}
+
+const GENERIC_BRAND_URLS_SET = new Set(VERIFIED_BRAND_URLS.map(([, u]) => u.replace(/\/+$/, "").toLowerCase()));
+
+function isGenericBrandUrl(u) {
+  const norm = String(u || "").trim().replace(/\/+$/, "").toLowerCase();
+  if (!norm) return true;
+  if (GENERIC_BRAND_URLS_SET.has(norm)) return true;
+  return /^https?:\/\/[^/]+$/i.test(norm);
+}
+
 function normalizeAllDeals(allRaw, todayIso) {
   const validCats = new Set(["電商網購", "超商", "超市量販", "3C硬體", "餐飲咖啡"]);
   const validTones = new Set(["hot", "gold", "blue", "neutral"]);
@@ -1112,13 +1150,26 @@ function normalizeAllDeals(allRaw, todayIso) {
     const endDate = typeof d.endDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d.endDate) ? d.endDate : "";
     const startDate = typeof d.startDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d.startDate) ? d.startDate : todayIso;
     if (endDate && endDate < todayIso) continue;
+    if (!endDate && isExpiredByText(d, todayIso)) continue;
+    if (/發票開獎|中獎號碼/.test(d.title)) continue;
+
+    const resolvedUrl = resolveDealUrl(d);
+    const images = Array.isArray(d.images) ? d.images.filter((u) => /^https?:\/\//i.test(u)).slice(0, 8) : [];
+    const coverImage = d.coverImage && /^https?:\/\//i.test(d.coverImage) ? d.coverImage : images[0] || "";
+    const codes = Array.isArray(d.codes) ? d.codes.map((c) => String(c).trim()).filter(Boolean).slice(0, 5) : [];
+    const isDirectScraper = /官網|官方DM|PTT|快訊|官方 IG/.test(String(d.source || ""));
+
+    // STRICT QUALITY GATE: Never publish text-only AI filler that links to a generic homepage/directory!
+    // Every card MUST either come from a real direct scraper (poster/deep link), have verified promo codes,
+    // OR have a real Google-Search-grounded deep link (not a generic brand homepage).
+    if (!isDirectScraper && !coverImage && codes.length === 0) {
+      if (!d._verifiedDeepLink || isGenericBrandUrl(resolvedUrl)) continue;
+    }
 
     const key = `${d.brand}|${String(d.title).replace(/\s+/g, "").slice(0, 32)}`;
     if (seen.has(key)) continue;
     seen.add(key);
 
-    const images = Array.isArray(d.images) ? d.images.filter((u) => /^https?:\/\//i.test(u)).slice(0, 8) : [];
-    const coverImage = d.coverImage && /^https?:\/\//i.test(d.coverImage) ? d.coverImage : images[0] || "";
     const items = Array.isArray(d.items)
       ? d.items
           .filter((it) => it && it.name)
@@ -1138,22 +1189,22 @@ function normalizeAllDeals(allRaw, todayIso) {
       category: validCats.has(d.category) ? d.category : detectCat(d.title),
       badge: String(d.badge || "限時優惠").slice(0, 10),
       tone: validTones.has(d.tone) ? d.tone : "hot",
-      title: String(d.title).trim().slice(0, 85),
-      summary: String(d.summary || "").trim().slice(0, 130),
-      detailText: String(d.detailText || "").trim().slice(0, 900),
+      title: decodeHtml(String(d.title).trim()).slice(0, 85),
+      summary: decodeHtml(String(d.summary || "").trim()).slice(0, 130),
+      detailText: decodeHtml(String(d.detailText || "").trim()).slice(0, 900),
       coverImage,
       images,
       items,
-      codes: Array.isArray(d.codes) ? d.codes.map((c) => String(c).trim()).filter(Boolean).slice(0, 5) : [],
+      codes,
       startDate,
       endDate,
-      url: resolveDealUrl(d),
+      url: resolvedUrl,
       source: String(d.source || "官方活動").slice(0, 24),
       score: Number.isFinite(Number(d.score)) ? Number(d.score) : 78
     });
   }
 
-  out.sort((a, b) => b.score - a.score);
+  out.sort((a, b) => (b.coverImage ? 1 : 0) - (a.coverImage ? 1 : 0) || b.score - a.score);
   return out;
 }
 
@@ -1202,13 +1253,18 @@ async function main() {
     return visCount < 2;
   });
 
-  // Anti-wipeout protection: preserve still-valid deals from previous docs/deals.json
+  // Anti-wipeout protection: preserve ONLY high-quality, non-expired deals with real posters or codes
   let prevDeals = [];
   try {
     if (fs.existsSync(OUT_FILE)) {
       const oldJson = JSON.parse(fs.readFileSync(OUT_FILE, "utf8"));
       if (Array.isArray(oldJson?.deals)) {
-        prevDeals = oldJson.deals.filter((d) => !d.endDate || d.endDate >= todayInfo.isoDate);
+        prevDeals = oldJson.deals.filter(
+          (d) =>
+            (!d.endDate || d.endDate >= todayInfo.isoDate) &&
+            !isExpiredByText(d, todayInfo.isoDate) &&
+            (d.coverImage || (Array.isArray(d.codes) && d.codes.length > 0))
+        );
       }
     }
   } catch (_) {}
