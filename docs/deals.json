@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-24T11:59:00+08:00",
+  "updatedAt": "2026-12-24T12:10:00+08:00",
   "dateStr": "2026-12-24",
-  "count": 71,
+  "count": 74,
   "deals": [
     {
       "id": "dp_20261224_20",
@@ -3027,30 +3027,6 @@
       "category": "餐飲咖啡",
       "badge": "星巴克活動",
       "tone": "gold",
-      "title": "星巴克｜【經典。無可取代】太妃核果風味系列飲品集點活動",
-      "summary": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
-      "detailText": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
-      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg",
-      "images": [
-        "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-11-04",
-      "endDate": "2026-12-30",
-      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5441",
-      "source": "星巴克官網",
-      "score": 83
-    },
-    {
-      "id": "dp_20261224_47",
-      "brand": "星巴克",
-      "domains": [
-        "starbucks.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "星巴克活動",
-      "tone": "gold",
       "title": "星巴克｜LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包",
       "summary": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
       "detailText": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
@@ -3063,6 +3039,30 @@
       "startDate": "2026-12-15",
       "endDate": "2027-01-14",
       "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5552",
+      "source": "星巴克官網",
+      "score": 83
+    },
+    {
+      "id": "dp_20261224_47",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "星巴克活動",
+      "tone": "gold",
+      "title": "星巴克｜【經典。無可取代】太妃核果風味系列飲品集點活動",
+      "summary": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
+      "detailText": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
+      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg",
+      "images": [
+        "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-11-04",
+      "endDate": "2026-12-30",
+      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5441",
       "source": "星巴克官網",
       "score": 83
     },
@@ -3099,18 +3099,18 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
+      "title": "全家｜新春送禮學2 · 崔始源X新春送禮學",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/2_1223_%E6%96%B0%E6%98%A5%E9%80%81%E7%A6%AE%E5%AD%B82.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/2_1223_%E6%96%B0%E6%98%A5%E9%80%81%E7%A6%AE%E5%AD%B82.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-24",
       "endDate": "",
-      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
+      "url": "https://nevent.family.com.tw/2027newyeargift/",
       "source": "全家官網",
       "score": 78
     },
@@ -3147,18 +3147,18 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜新春送禮學2 · 崔始源X新春送禮學",
+      "title": "全家｜隨時預約取 · 隨買跨店取",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/2_1223_%E6%96%B0%E6%98%A5%E9%80%81%E7%A6%AE%E5%AD%B82.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/2_1223_%E6%96%B0%E6%98%A5%E9%80%81%E7%A6%AE%E5%AD%B82.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-24",
       "endDate": "",
-      "url": "https://nevent.family.com.tw/2027newyeargift/",
+      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
       "source": "全家官網",
       "score": 78
     },
@@ -3219,18 +3219,18 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜隨時預約取 · 隨買跨店取",
+      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-24",
       "endDate": "",
-      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
+      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
       "source": "全家官網",
       "score": 78
     },
@@ -3259,50 +3259,167 @@
       "score": 78
     },
     {
-      "id": "dp_20261224_87",
+      "id": "dp_20261224_79",
       "brand": "肯德基",
       "domains": [
-        "kfcclub.com.tw"
+        "kfc.com.tw"
       ],
       "category": "餐飲咖啡",
-      "badge": "5碼優惠",
-      "tone": "hot",
-      "title": "肯德基年終超值5碼優惠 炸雞蛋塔套餐下殺",
-      "summary": "肯德基推出多款年終超殺5碼優惠代碼，咔啦脆雞與蛋塔套餐最低6折起。",
+      "badge": "限時特惠",
+      "tone": "gold",
+      "title": "肯德基冬至耶誕精選5碼優惠券套餐",
+      "summary": "肯德基推出冬季限定5碼優惠代碼，多款炸雞、蛋撻組合餐超殺折扣，最高省百元。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "咔啦脆雞x2+原味蛋塔x1+百事可樂",
-          "sub": "優惠代碼 40388",
-          "price": "$135",
+          "name": "咔啦脆雞",
+          "sub": "2塊+原味蛋撻+百事可樂",
+          "price": "129元",
           "image": "",
           "url": ""
         },
         {
-          "name": "上校雞塊x4+香酥脆薯+可樂",
-          "sub": "下午茶點心組合",
-          "price": "$88",
+          "name": "上校雞塊",
+          "sub": "8塊+香酥脆薯+可樂",
+          "price": "99元",
           "image": "",
           "url": ""
         },
         {
-          "name": "原味蛋塔禮盒",
-          "sub": "6入裝分享盒",
-          "price": "$219",
+          "name": "原味蛋撻",
+          "sub": "6入禮盒",
+          "price": "219元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "咔啦雞腿堡",
+          "sub": "1個+原味蛋撻+冰檸檬紅茶",
+          "price": "139元",
           "image": "",
           "url": ""
         }
       ],
       "codes": [
-        "40388"
+        "40523",
+        "40524",
+        "40525"
       ],
       "startDate": "2026-12-24",
       "endDate": "2026-12-31",
       "url": "https://www.kfcclub.com.tw/coupon",
-      "source": "台灣肯德基官方公告",
+      "source": "肯德基官方優惠券",
       "score": 96
+    },
+    {
+      "id": "dp_20261224_78",
+      "brand": "麥當勞",
+      "domains": [
+        "mcdonalds.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "麥當勞歡樂送深夜食堂與超值優惠",
+      "summary": "麥當勞歡樂送網路訂餐輸入指定優惠代碼，即享指定人氣飲品與點心買一送一優惠。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "經典那堤",
+          "sub": "冰熱皆可/歡樂送專屬",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "經典美式咖啡",
+          "sub": "冰熱皆可/歡樂送專屬",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "麥克鷄塊",
+          "sub": "6塊/歡樂送專屬",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "薯餅",
+          "sub": "歡樂送專屬",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [
+        "26MCD1",
+        "26MCD2"
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-31",
+      "url": "https://www.mcdonalds.com.tw/s/delivery",
+      "source": "麥當勞官網",
+      "score": 95
+    },
+    {
+      "id": "dp_20261224_80",
+      "brand": "必勝客",
+      "domains": [
+        "pizzahut.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "買大送大",
+      "tone": "hot",
+      "title": "必勝客經典大比薩買大送大優惠",
+      "summary": "必勝客官網訂購指定大比薩享買大送大，滿足多人聚會，多種熱門口味任選。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "外帶買大送大",
+          "sub": "指定經典口味大比薩",
+          "price": "550元起",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "外送買大送小",
+          "sub": "指定口味大比薩送小比薩",
+          "price": "620元起",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "巴斯克起司蛋糕",
+          "sub": "6吋加購價",
+          "price": "399元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "BBQ烤雞",
+          "sub": "三節翅4塊",
+          "price": "109元",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [
+        "13788",
+        "13789"
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-31",
+      "url": "https://www.pizzahut.com.tw",
+      "source": "必勝客官網",
+      "score": 94
     },
     {
       "id": "dp_20261224_64",
@@ -3327,135 +3444,99 @@
       "score": 92
     },
     {
-      "id": "dp_20261224_75",
-      "brand": "全家便利商店",
+      "id": "dp_20261224_81",
+      "brand": "漢堡王",
       "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "康康五",
-      "tone": "hot",
-      "title": "全家週末康康五 明星商品限時買一送一",
-      "summary": "全家便利商店精選人氣飲品與點心，推出限時五六日康康五買一送一超值優惠。",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "Let's Café 特濃美式",
-          "sub": "大杯，不限冰熱",
-          "price": "買一送一",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "Fami!ce 霜淇淋",
-          "sub": "不限口味，全門市適用",
-          "price": "第2件10元",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "UCC 職人焙煎咖啡",
-          "sub": "900ml，指定品項",
-          "price": "買一送一",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "百事可樂",
-          "sub": "600ml",
-          "price": "買一送一",
-          "image": "",
-          "url": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-27",
-      "url": "https://www.family.com.tw/",
-      "source": "全家便利商店官網",
-      "score": 92
-    },
-    {
-      "id": "dp_20261224_86",
-      "brand": "麥當勞",
-      "domains": [
-        "mcdonalds.com.tw"
+        "burgerking.com.tw"
       ],
       "category": "餐飲咖啡",
-      "badge": "歡樂送優惠",
-      "tone": "gold",
-      "title": "麥當勞歡樂送網路訂餐 獨家滿額輸入代碼享優惠",
-      "summary": "使用麥當勞歡樂送網路訂餐，輸入指定優惠碼即享特定人氣點心免費送。",
+      "badge": "買一送一",
+      "tone": "hot",
+      "title": "漢堡王歲末激省優惠券買一送一",
+      "summary": "漢堡王推出全新激省優惠券，華堡、小華堡、指定點心飲品全面買一送一。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "6塊麥克鷄塊",
-          "sub": "歡樂送網路訂餐限定",
+          "name": "小華堡",
+          "sub": "經典火烤美味",
           "price": "買一送一",
           "image": "",
           "url": ""
         },
         {
-          "name": "薯餅",
-          "sub": "早餐時段限定加贈",
-          "price": "免費送",
+          "name": "大杯可樂",
+          "sub": "大杯氣泡飲",
+          "price": "買一送一",
           "image": "",
           "url": ""
         },
         {
-          "name": "經典那堤",
-          "sub": "大杯熱那堤",
-          "price": "第二件半價",
+          "name": "4塊鷄塊",
+          "sub": "酥脆炸雞塊",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "洋蔥圈",
+          "sub": "酥炸洋蔥圈(大)",
+          "price": "買一送一",
           "image": "",
           "url": ""
         }
       ],
       "codes": [
-        "1FOR4"
+        "BK168",
+        "BK169"
       ],
       "startDate": "2026-12-24",
       "endDate": "2026-12-31",
-      "url": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
-      "source": "麥當勞歡樂送",
+      "url": "https://www.burgerking.com.tw/coupon",
+      "source": "漢堡王官方優惠",
       "score": 92
     },
     {
-      "id": "dp_20261224_89",
+      "id": "dp_20261224_82",
       "brand": "達美樂",
       "domains": [
         "dominos.com.tw"
       ],
       "category": "餐飲咖啡",
-      "badge": "外帶特惠",
-      "tone": "blue",
-      "title": "達美樂大比薩外帶超低優惠 享美味更省荷包",
-      "summary": "達美樂限時推出大比薩外帶優惠價，多種熱門口味任選，聚餐省錢首選。",
+      "badge": "超值特惠",
+      "tone": "gold",
+      "title": "達美樂外帶大比薩超殺半價優惠",
+      "summary": "達美樂推出歲末外帶大比薩限時半價，多種餅皮與豐富配料任您挑選。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "夏威夷大比薩",
-          "sub": "外帶限定特惠",
-          "price": "$399",
+          "name": "外帶大比薩",
+          "sub": "指定口味享半價優惠",
+          "price": "399元起",
           "image": "",
           "url": ""
         },
         {
-          "name": "美式起司大比薩",
-          "sub": "外帶限定優惠",
-          "price": "$350",
+          "name": "雙醬起司捲",
+          "sub": "香濃起司內餡",
+          "price": "99元",
           "image": "",
           "url": ""
         },
         {
-          "name": "香烤雞條",
-          "sub": "副食限時加購",
-          "price": "$99",
+          "name": "烤雞翅",
+          "sub": "蜜汁烤雞翅4塊",
+          "price": "119元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "香蒜巴特麵包",
+          "sub": "現烤香蒜風味",
+          "price": "79元",
           "image": "",
           "url": ""
         }
@@ -3465,7 +3546,109 @@
       "endDate": "2026-12-31",
       "url": "https://www.dominos.com.tw/promotions/",
       "source": "達美樂官網",
+      "score": 90
+    },
+    {
+      "id": "dp_20261224_84",
+      "brand": "路易莎咖啡",
+      "domains": [
+        "louisacoffee.co"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "咖啡特惠",
+      "tone": "gold",
+      "title": "路易莎咖啡黑卡會員專屬超值優惠",
+      "summary": "路易莎黑卡會員每日上午11點前憑卡點購咖啡系列，享第二杯半價或指定輕食特惠。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "莊園級拿鐵",
+          "sub": "第二杯半價",
+          "price": "特惠價",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "小農經典拿鐵",
+          "sub": "第二杯半價",
+          "price": "特惠價",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "義式經典美式",
+          "sub": "第二杯半價",
+          "price": "特惠價",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "全麥三明治",
+          "sub": "搭配指定飲品折10元",
+          "price": "特惠價",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-31",
+      "url": "https://www.louisacoffee.co",
+      "source": "路易莎咖啡官網",
       "score": 89
+    },
+    {
+      "id": "dp_20261224_83",
+      "brand": "摩斯漢堡",
+      "domains": [
+        "mos.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "會員特惠",
+      "tone": "blue",
+      "title": "摩斯漢堡冬季暖心早餐與咖啡優惠",
+      "summary": "摩斯漢堡MOS APP會員專屬，點購指定活力早餐系列即享咖啡升級優惠。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "元氣牛肉蛋堡",
+          "sub": "搭配冰紅茶(S)",
+          "price": "75元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "蕃茄吉士蛋堡",
+          "sub": "搭配咖啡(M)",
+          "price": "65元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "黃金點心組",
+          "sub": "方塊薯餅+冰紅茶",
+          "price": "55元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "摩斯咖啡",
+          "sub": "中杯熱咖啡",
+          "price": "45元",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-31",
+      "url": "https://www.mos.com.tw",
+      "source": "摩斯漢堡官網",
+      "score": 88
     },
     {
       "id": "dp_20261224_65",
