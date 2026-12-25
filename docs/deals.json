@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-25T05:18:00+08:00",
+  "updatedAt": "2026-12-25T10:33:00+08:00",
   "dateStr": "2026-12-25",
   "count": 71,
   "deals": [
@@ -3072,30 +3072,6 @@
       "category": "餐飲咖啡",
       "badge": "星巴克活動",
       "tone": "gold",
-      "title": "星巴克｜【經典。無可取代】太妃核果風味系列飲品集點活動",
-      "summary": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
-      "detailText": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
-      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg",
-      "images": [
-        "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-11-04",
-      "endDate": "2026-12-30",
-      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5441",
-      "source": "星巴克官網",
-      "score": 83
-    },
-    {
-      "id": "dp_20261225_47",
-      "brand": "星巴克",
-      "domains": [
-        "starbucks.com.tw"
-      ],
-      "category": "餐飲咖啡",
-      "badge": "星巴克活動",
-      "tone": "gold",
       "title": "星巴克｜LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包",
       "summary": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
       "detailText": "LINE貼圖可愛登場！還有機會獲得 爆米花/星格脆乙包 2026/12/15(二) - 2027/1/14(四)",
@@ -3108,6 +3084,30 @@
       "startDate": "2026-12-15",
       "endDate": "2027-01-14",
       "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5552",
+      "source": "星巴克官網",
+      "score": 83
+    },
+    {
+      "id": "dp_20261225_47",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "星巴克活動",
+      "tone": "gold",
+      "title": "星巴克｜【經典。無可取代】太妃核果風味系列飲品集點活動",
+      "summary": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
+      "detailText": "【經典。無可取代】太妃核果風味系列飲品集點活動 2026/11/4(三) ~2026/12/25(五)，優惠憑證兌換期限至2026/12/30(三)。",
+      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg",
+      "images": [
+        "https://www.starbucks.com.tw/objects/images/storeevent/2026110413165661_93.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-11-04",
+      "endDate": "2026-12-30",
+      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5441",
       "source": "星巴克官網",
       "score": 83
     },
@@ -3144,30 +3144,6 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜鮮食娃仔 · 全家一日五食，全家鮮食造型娃仔新登場！",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-25",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/the5MealLifeTOY/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261225_59",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
       "title": "全家｜新春送禮學2 · 崔始源X新春送禮學",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
@@ -3184,7 +3160,7 @@
       "score": 78
     },
     {
-      "id": "dp_20261225_60",
+      "id": "dp_20261225_59",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3208,7 +3184,7 @@
       "score": 78
     },
     {
-      "id": "dp_20261225_61",
+      "id": "dp_20261225_60",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3228,6 +3204,30 @@
       "startDate": "2026-12-25",
       "endDate": "",
       "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261225_61",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜新春福袋 · 2027潮流福袋 抽百萬💰",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-25",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/2027luckybag/",
       "source": "全家官網",
       "score": 78
     },
@@ -3264,18 +3264,18 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜新春福袋 · 2027潮流福袋 抽百萬💰",
+      "title": "全家｜鮮食娃仔 · 全家一日五食，全家鮮食造型娃仔新登場！",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-25",
       "endDate": "",
-      "url": "https://nevent.family.com.tw/2027luckybag/",
+      "url": "https://nevent.family.com.tw/the5MealLifeTOY/",
       "source": "全家官網",
       "score": 78
     },
@@ -3351,6 +3351,57 @@
       "score": 95
     },
     {
+      "id": "dp_20261225_76",
+      "brand": "全家便利商店",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "康康五",
+      "tone": "hot",
+      "title": "全家康康五週末優惠 冰品與指定飲品買一送一",
+      "summary": "歡慶週末，全家推出限時五六日康康五優惠，多款人氣冰品、茶飲與點心同品項買一送一。",
+      "detailText": "",
+      "coverImage": "",
+      "images": [],
+      "items": [
+        {
+          "name": "Fami!ce 霜淇淋",
+          "sub": "不限口味，憑指定支付",
+          "price": "第二件 10元",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "特濃美式咖啡",
+          "sub": "大杯，同品項",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "UCC 職人焙煎對策咖啡",
+          "sub": "480ml，同品項",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "農心辛拉麵",
+          "sub": "袋裝，同品項",
+          "price": "買一送一",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "codes": [],
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-27",
+      "url": "https://www.family.com.tw/",
+      "source": "全家便利商店官網",
+      "score": 94
+    },
+    {
       "id": "dp_20261225_80",
       "brand": "肯德基",
       "domains": [
@@ -3418,57 +3469,6 @@
       "url": "https://www.instagram.com/lopia_taiwan_official/",
       "source": "LOPIA 台灣官方 IG",
       "score": 92
-    },
-    {
-      "id": "dp_20261225_76",
-      "brand": "家樂福",
-      "domains": [
-        "carrefour.com.tw"
-      ],
-      "category": "超市量販",
-      "badge": "年終特惠",
-      "tone": "gold",
-      "title": "家樂福量販店年終大特賣指定家電與年節禮盒優惠",
-      "summary": "家樂福量販與線上購物同步推出年終強檔，指定家電、日用百貨及禮盒滿額現折，會員同享點數加倍。",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "飛利浦智能萬用鍋",
-          "sub": "型號HD2179",
-          "price": "特價3,990元",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "指定進口年節禮盒",
-          "sub": "綜合餅乾禮盒",
-          "price": "第二件5折",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "日系多功能微波爐",
-          "sub": "20L",
-          "price": "特價2,490元",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "大容量洗衣精補充包",
-          "sub": "1.5kg x4入",
-          "price": "特價199元",
-          "image": "",
-          "url": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-31",
-      "url": "https://www.carrefour.com.tw/",
-      "source": "家樂福官網DM",
-      "score": 88
     },
     {
       "id": "dp_20261225_66",
