@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-28T04:39:00+08:00",
+  "updatedAt": "2026-12-28T10:08:00+08:00",
   "dateStr": "2026-12-28",
-  "count": 71,
+  "count": 70,
   "deals": [
     {
       "id": "dp_20261228_20",
@@ -14,7 +14,7 @@
       "badge": "爆款 7.6折起",
       "tone": "hot",
       "title": "好市多｜當期必買爆款 Top 24（最高現省 $8,540）",
-      "summary": "從好市多全站 159 款線上特惠中去重精選最划算爆款，點開直接看 24 款商品圖與直達連結！",
+      "summary": "從好市多全站 196 款線上特惠中去重精選最划算爆款，點開直接看 24 款商品圖與直達連結！",
       "detailText": "好市多當期精選 Top 24 爆款特惠（已自動過濾重複尺寸，依折扣力道與熱門度排序，點擊任一商品直接前往好市多購買頁）：",
       "coverImage": "https://www.costco.com.tw/medias/sys_master/images/h91/hf5/298414209073182.jpg",
       "images": [
@@ -134,7 +134,7 @@
           "sub": "約 8 折 · 現省 $240",
           "price": "特價 $959",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h32/hd7/503356624928798.jpg",
-          "url": "https://www.costco.com.tw/p/693235"
+          "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/VT-PDRN-Essence-100-50-ml-30-ml/p/693235"
         },
         {
           "name": "AHC 瞬效保濕B5玻尿酸精華液組 30毫升 X 2入",
@@ -142,6 +142,27 @@
           "price": "特價 $619",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h5e/h84/69782791454750.jpg",
           "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/AHC-Premium-Hydra-B5-Soother-30-ml-X-2-Count/p/132775"
+        },
+        {
+          "name": "星巴克 佛羅娜綜合咖啡豆 1.13公斤",
+          "sub": "約 8.1 折 · 現省 $200",
+          "price": "特價 $835",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h85/hbb/226392004198430.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Verona-Coffee-Bean-113-kg/p/408462"
+        },
+        {
+          "name": "海倫仙度絲 Head Spa 頭皮頭髮煥活洗護組 洗髮露 435公克 X 1入 + 護髮精華 435公克 X 1入",
+          "sub": "約 7.9 折 · 現省 $140",
+          "price": "特價 $535",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hec/h62/520917126676510.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/Head-Shoulders-Anti-Aging-Head-Spa-Set-Shampoo-435-g-X-1-Pack-Treatment-435-g-X-1-Pack/p/252997"
+        },
+        {
+          "name": "Ello 不鏽鋼保冷保溫瓶 946毫升 X 2件組",
+          "sub": "約 8 折 · 現省 $134",
+          "price": "特價 $525",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h00/h0b/366001868996638.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/Ello-Stainless-Steel-Thermal-Bottle-946-ml-X-2-Piece-Set/p/153155"
         },
         {
           "name": "西雅圖二合一咖啡 21公克 X 100入",
@@ -170,27 +191,6 @@
           "price": "特價 $539",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h6f/h7b/206972373663774.jpg",
           "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Strawberry-Flavored-Milk-Drink-200-ml-X-24-Pack/p/298720"
-        },
-        {
-          "name": "Binggrae 香蕉牛奶 保久調味乳 200毫升 X 24入",
-          "sub": "約 8.1 折 · 現省 $130",
-          "price": "特價 $539",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/hcb/h25/208447579815966.jpg",
-          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Banana-Flavored-Milk-Drink-200-ml-X-24-Pack/p/289755"
-        },
-        {
-          "name": "Swiss Miss 即溶可可粉 香醇巧克力 31公克 X 50入",
-          "sub": "約 7.7 折 · 現省 $90",
-          "price": "特價 $309",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h09/174614820356126.jpg",
-          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Swiss-Miss-Hot-Cocoa-Mix-Dark-Chocolate-31-g-X-50-Pack/p/97494"
-        },
-        {
-          "name": "Toblerone 含餡牛奶巧克力分享包 Lotus 蓮花牌脆餅口味 495克",
-          "sub": "約 8.1 折 · 現省 $100",
-          "price": "特價 $429",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h69/483940908662814.jpg",
-          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Toblerone-Lotus-Biscoff-Pralines-495-g/p/2066426"
         }
       ],
       "codes": [],
@@ -481,7 +481,7 @@
           "sub": "約 8.1 折 · 現省 $74",
           "price": "特價 $325",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h02/h1f/488918704357406.jpg",
-          "url": "https://www.costco.com.tw/Household-Baby-Toys/p/162447"
+          "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Farcent-Fridge-Odor-Remover-150-g-X-8-Count/p/162447"
         },
         {
           "name": "ALC I11 CarPlay AI 車用多媒體盒",
@@ -754,6 +754,13 @@
           "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Centrum-Probiotics-Powder-Regular-90-Pack/p/145212"
         },
         {
+          "name": "星巴克 佛羅娜綜合咖啡豆 1.13公斤",
+          "sub": "約 8.1 折 · 現省 $200",
+          "price": "特價 $835",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h85/hbb/226392004198430.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Verona-Coffee-Bean-113-kg/p/408462"
+        },
+        {
           "name": "西雅圖二合一咖啡 21公克 X 100入",
           "sub": "約 8.1 折 · 現省 $150",
           "price": "特價 $629",
@@ -796,6 +803,13 @@
           "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Swiss-Miss-Hot-Cocoa-Mix-Dark-Chocolate-31-g-X-50-Pack/p/97494"
         },
         {
+          "name": "Nescafe Excella 雀巢無糖黑咖啡 900毫升 X 12 入",
+          "sub": "約 8.1 折 · 現省 $114",
+          "price": "特價 $485",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hc1/hef/470130472321054.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Nescafe-Excella-Black-Coffee-No-Sugar-900-ml-X-12-Count/p/161342"
+        },
+        {
           "name": "Toblerone 含餡牛奶巧克力分享包 Lotus 蓮花牌脆餅口味 495克",
           "sub": "約 8.1 折 · 現省 $100",
           "price": "特價 $429",
@@ -808,6 +822,13 @@
           "price": "特價 $31,599",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h6f/hbf/27140123721758.jpg",
           "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Grains-Nuts-Snacks/Trygoodz-Rice-Crackers-with-Almonds-600-g-X-150-Case/p/121593"
+        },
+        {
+          "name": "Kewpie 焙煎胡麻醬１公升",
+          "sub": "約 7.4 折 · 現省 $59",
+          "price": "特價 $166",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hea/h1e/434799000879134.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022"
         },
         {
           "name": "義美 益生菌果汁 QQ糖 40公克 X 18包",
@@ -857,27 +878,6 @@
           "price": "特價 $879",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h89/h2e/505689097764894.jpg",
           "url": "https://www.costco.com.tw/Food-Dining/Groceries/Food/A-Core-One-Rice-Gift-Pack-3-kg-X-3-Case/p/108431"
-        },
-        {
-          "name": "正官庄 28D高麗蔘活力飲 100毫升 X 20瓶",
-          "sub": "約 7.9 折 · 現省 $200",
-          "price": "特價 $769",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/hd3/h64/156752513990686.jpg",
-          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/CKJ-Korean-Ginseng-Essence-100-ml-X-20-Bottle/p/86999"
-        },
-        {
-          "name": "桂淳 烏龍茶 300公克 X 2包",
-          "sub": "約 7.5 折 · 現省 $175",
-          "price": "特價 $524",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/h51/hf7/51290115342366.jpg",
-          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Tea/Blossom-Oolong-Tea-300-g-X-2-Pack/p/210916"
-        },
-        {
-          "name": "克寧 銀養高鈣全效奶粉 呵護配方 1.9公斤",
-          "sub": "約 8 折 · 現省 $160",
-          "price": "特價 $655",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/hee/hfc/434798988591134.jpg",
-          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/KLIM-Senior-Milk-Powder-Multicare-19-kg/p/224757"
         }
       ],
       "codes": [],
@@ -1751,7 +1751,7 @@
           "sub": "約 8 折 · 現省 $240",
           "price": "特價 $959",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h32/hd7/503356624928798.jpg",
-          "url": "https://www.costco.com.tw/p/693235"
+          "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/VT-PDRN-Essence-100-50-ml-30-ml/p/693235"
         },
         {
           "name": "AHC 瞬效保濕B5玻尿酸精華液組 30毫升 X 2入",
@@ -1759,6 +1759,20 @@
           "price": "特價 $619",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h5e/h84/69782791454750.jpg",
           "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/AHC-Premium-Hydra-B5-Soother-30-ml-X-2-Count/p/132775"
+        },
+        {
+          "name": "海倫仙度絲 Head Spa 頭皮頭髮煥活洗護組 洗髮露 435公克 X 1入 + 護髮精華 435公克 X 1入",
+          "sub": "約 7.9 折 · 現省 $140",
+          "price": "特價 $535",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hec/h62/520917126676510.jpg",
+          "url": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/Head-Shoulders-Anti-Aging-Head-Spa-Set-Shampoo-435-g-X-1-Pack-Treatment-435-g-X-1-Pack/p/252997"
+        },
+        {
+          "name": "Ello 不鏽鋼保冷保溫瓶 946毫升 X 2件組",
+          "sub": "約 8 折 · 現省 $134",
+          "price": "特價 $525",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h00/h0b/366001868996638.jpg",
+          "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/Ello-Stainless-Steel-Thermal-Bottle-946-ml-X-2-Piece-Set/p/153155"
         },
         {
           "name": "La Belle 雙人特大300織純棉刺繡被套床包4件組 180公分 X 210公分 藤蔓款",
@@ -1794,6 +1808,13 @@
           "price": "特價 $2,259",
           "image": "https://www.costco.com.tw/medias/sys_master/images/hbf/h80/422090923311134.jpg",
           "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Palladium-Ladies-Vibram-Traction-Lug-Shoe/p/156947"
+        },
+        {
+          "name": "SWISS MILITARY 24吋行李箱",
+          "sub": "約 8.1 折 · 現省 $600",
+          "price": "特價 $2,489",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/hc5/h93/188147733463070.jpg",
+          "url": "https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Luggage/SWISS-MILITARY-24-inch-Luggage/p/615812"
         },
         {
           "name": "New Balance 男U996慢跑鞋",
@@ -1864,27 +1885,6 @@
           "price": "特價 $855",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/he5/61939707805726.jpg",
           "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Hotel-Grand-White-Goose-Feather-and-Down-Pillow-2-Pack-45-cm-X-66-cm-X-5-cm/p/130667"
-        },
-        {
-          "name": "Calvin Klein 女無鋼圈內衣兩入組",
-          "sub": "約 8 折 · 現省 $210",
-          "price": "特價 $839",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/h96/hee/503697459511326.jpg",
-          "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Calvin-Klein-Ladies-Balance-Wirefree-Bra-2-Pack-Set/p/1869167"
-        },
-        {
-          "name": "32 Degrees 女絎縫連帽外套",
-          "sub": "約 7.9 折 · 現省 $200",
-          "price": "特價 $749",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/ha7/h4d/508719913304094.jpg",
-          "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Quilted-Hooded-Jacket/p/2010460"
-        },
-        {
-          "name": "Scotch & Soda 女牛仔外套",
-          "sub": "約 7.6 折 · 現省 $200",
-          "price": "特價 $649",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/hbd/h17/489268214595614.jpg",
-          "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Scotch-Soda-Ladies-Denim-Jacket/p/158489"
         }
       ],
       "codes": [],
@@ -3085,6 +3085,54 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
+      "title": "全家｜隨時預約取 · 隨買跨店取",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-28",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261228_58",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜行憲聰明消費學 · 聖誕5天滿額送好禮！再享萬點回饋",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-28",
+      "endDate": "",
+      "url": "https://pse.is/smart20261225",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261228_59",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
       "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
@@ -3101,7 +3149,7 @@
       "score": 78
     },
     {
-      "id": "dp_20261228_58",
+      "id": "dp_20261228_60",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3121,54 +3169,6 @@
       "startDate": "2026-12-28",
       "endDate": "",
       "url": "https://nevent.family.com.tw/the5MealLifeTOY/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261228_59",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜新春福袋 · 2027潮流福袋 抽百萬💰",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-28",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/2027luckybag/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261228_60",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜隨時預約取 · 隨買跨店取",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-28",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
       "source": "全家官網",
       "score": 78
     },
@@ -3205,18 +3205,18 @@
       "category": "超商",
       "badge": "全家活動",
       "tone": "blue",
-      "title": "全家｜行憲聰明消費學 · 聖誕5天滿額送好禮！再享萬點回饋",
+      "title": "全家｜新春福袋 · 2027潮流福袋 抽百萬💰",
       "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
       "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg",
       "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/5_1223_%E8%A1%8C%E6%86%B2%E8%81%B0%E6%98%8E%E6%B6%88%E8%B2%BB%E5%AD%B8.jpg"
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/3_1223_%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B.jpg"
       ],
       "items": [],
       "codes": [],
       "startDate": "2026-12-28",
       "endDate": "",
-      "url": "https://pse.is/smart20261225",
+      "url": "https://nevent.family.com.tw/2027luckybag/",
       "source": "全家官網",
       "score": 78
     },
@@ -3245,58 +3245,58 @@
       "score": 78
     },
     {
-      "id": "dp_20261228_80",
+      "id": "dp_20261228_83",
       "brand": "肯德基",
       "domains": [
-        "kfcclub.com.tw"
+        "kfc.com.tw"
       ],
       "category": "餐飲咖啡",
-      "badge": "5碼優惠",
+      "badge": "省錢優惠",
       "tone": "hot",
-      "title": "肯德基人氣5碼優惠券！炸雞與蛋撻組合超省",
-      "summary": "肯德基推出跨年歡聚5碼優惠代碼，多款炸雞、QQ球及原味蛋撻超值組合下殺。",
+      "title": "肯德基年末狂歡5碼優惠套餐組合",
+      "summary": "肯德基推出跨年限定5碼優惠，多款炸雞、蛋撻組合超值下殺，最高享5折優惠。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
           "name": "咔啦脆雞",
-          "sub": "2塊",
-          "price": "$115",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "原味蛋撻",
-          "sub": "2顆",
-          "price": "$72",
+          "sub": "6塊雞+原味蛋撻",
+          "price": "$388",
           "image": "",
           "url": ""
         },
         {
           "name": "上校雞塊",
-          "sub": "4塊",
-          "price": "$45",
+          "sub": "8塊加一元多一件",
+          "price": "$49",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "原味蛋撻",
+          "sub": "雙色蛋撻禮盒",
+          "price": "$255",
           "image": "",
           "url": ""
         },
         {
           "name": "香酥脆薯",
-          "sub": "小",
-          "price": "$33",
+          "sub": "大份買一送一",
+          "price": "$58",
           "image": "",
           "url": ""
         }
       ],
       "codes": [
-        "40456",
-        "13579"
+        "40562",
+        "24512"
       ],
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "endDate": "2027-01-10",
       "url": "https://www.kfcclub.com.tw/coupon",
-      "source": "官方優惠公告",
-      "score": 96
+      "source": "肯德基官方網站",
+      "score": 94
     },
     {
       "id": "dp_20261228_64",
@@ -3321,102 +3321,60 @@
       "score": 92
     },
     {
-      "id": "dp_20261228_75",
-      "brand": "全家便利商店",
+      "id": "dp_20261228_84",
+      "brand": "必勝客",
       "domains": [
-        "family.com.tw"
+        "pizzahut.com.tw"
       ],
-      "category": "超商",
-      "badge": "康康五",
-      "tone": "hot",
-      "title": "全家康康五週末五六日指定商品買一送一",
-      "summary": "全家便利商店熱門康康五優惠，多款人氣飲品與冰品限時買一送一！",
-      "detailText": "",
-      "coverImage": "",
-      "images": [],
-      "items": [
-        {
-          "name": "Fami!ce 霜淇淋",
-          "sub": "不限口味，憑全家會員",
-          "price": "第二件10元",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "Let's Café 特濃美式",
-          "sub": "大杯，同品項",
-          "price": "買一送一",
-          "image": "",
-          "url": ""
-        },
-        {
-          "name": "指定進口氣泡水",
-          "sub": "500ml，同品項",
-          "price": "買一送一",
-          "image": "",
-          "url": ""
-        }
-      ],
-      "codes": [],
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "url": "https://www.family.com.tw/",
-      "source": "全家便利商店官網",
-      "score": 92
-    },
-    {
-      "id": "dp_20261228_79",
-      "brand": "家樂福",
-      "domains": [
-        "carrefour.com.tw"
-      ],
-      "category": "超市量販",
-      "badge": "買一送一",
+      "category": "餐飲咖啡",
+      "badge": "買大送大",
       "tone": "gold",
-      "title": "家樂福量販年終大檔，精選百貨商品買一送一",
-      "summary": "家樂福量販店推出年終採購優惠，涵蓋食品、清潔用品與家電，指定商品享買一送一或超低折扣。",
+      "title": "必勝客大比薩買大送大與跨年優惠",
+      "summary": "必勝客外帶/外送大比薩同享經典買大送大，再加碼跨年多人套餐優惠代碼。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
-          "name": "進口巧克力",
-          "sub": "100g",
-          "price": "買一送一",
+          "name": "經典大比薩",
+          "sub": "外帶買大送大",
+          "price": "$620起",
           "image": "",
           "url": ""
         },
         {
-          "name": "濃縮洗衣精",
-          "sub": "2.5L",
-          "price": "買一送一",
+          "name": "厚燒醬烤BBQ",
+          "sub": "4翅4腿加購價",
+          "price": "$159",
           "image": "",
           "url": ""
         },
         {
-          "name": "不沾湯鍋",
-          "sub": "28cm",
-          "price": "特價599元",
+          "name": "薯金幣",
+          "sub": "大份特惠",
+          "price": "$55",
           "image": "",
           "url": ""
         },
         {
-          "name": "指定罐頭禮盒",
-          "sub": "6入裝",
-          "price": "85折",
+          "name": "巴斯克起司蛋糕",
+          "sub": "6吋嚐鮮價",
+          "price": "$388",
           "image": "",
           "url": ""
         }
       ],
-      "codes": [],
+      "codes": [
+        "13567"
+      ],
       "startDate": "2026-12-28",
       "endDate": "2027-01-04",
-      "url": "https://www.carrefour.com.tw/",
-      "source": "家樂福線上購物官網",
+      "url": "https://www.pizzahut.com.tw/promotions/",
+      "source": "必勝客官方網站",
       "score": 92
     },
     {
-      "id": "dp_20261228_81",
+      "id": "dp_20261228_82",
       "brand": "麥當勞",
       "domains": [
         "mcdonalds.com"
@@ -3424,41 +3382,41 @@
       "category": "餐飲咖啡",
       "badge": "歡樂送",
       "tone": "gold",
-      "title": "麥當勞歡樂送網路訂餐！專屬深夜與即時優惠代碼",
-      "summary": "使用麥當勞歡樂送網路訂餐，輸入指定優惠代碼享特定點心免費送或買一送一。",
+      "title": "麥當勞歡樂送網路訂餐專屬優惠",
+      "summary": "使用麥當勞歡樂送網路訂餐，輸入指定優惠碼即享深夜食堂與人氣點心買一送一。",
       "detailText": "",
       "coverImage": "",
       "images": [],
       "items": [
         {
           "name": "地瓜條",
-          "sub": "奈斯",
-          "price": "買一送一",
+          "sub": "歡樂送專屬買一送一",
+          "price": "$68",
           "image": "",
           "url": ""
         },
         {
-          "name": "經典鷄塊",
-          "sub": "6塊",
-          "price": "買一送一",
+          "name": "經典那堤",
+          "sub": "那堤買一送一",
+          "price": "$75",
           "image": "",
           "url": ""
         },
         {
-          "name": "蜂蜜紅茶",
-          "sub": "冰",
-          "price": "買一送一",
+          "name": "Oreo冰炫風",
+          "sub": "指定時段加碼",
+          "price": "$55",
           "image": "",
           "url": ""
         }
       ],
       "codes": [
-        "1234"
+        "2601"
       ],
-      "startDate": "2026-12-27",
-      "endDate": "2027-01-31",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-05",
       "url": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
-      "source": "官方歡樂送公告",
+      "source": "麥當勞歡樂送",
       "score": 90
     },
     {
