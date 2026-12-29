@@ -1,17 +1,17 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-28T21:03:00+08:00",
-  "dateStr": "2026-12-28",
-  "count": 71,
+  "updatedAt": "2026-12-29T08:37:00+08:00",
+  "dateStr": "2026-12-29",
+  "count": 74,
   "deals": [
     {
-      "id": "dp_20261228_22",
+      "id": "dp_20261229_22",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
       ],
       "category": "超市量販",
-      "badge": "爆款 7.6折起",
+      "badge": "爆款 6.2折起",
       "tone": "hot",
       "title": "好市多｜當期必買爆款 Top 24（最高現省 $8,540）",
       "summary": "從好市多全站 197 款線上特惠中去重精選最划算爆款，點開直接看 24 款商品圖與直達連結！",
@@ -137,6 +137,13 @@
           "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/VT-PDRN-Essence-100-50-ml-30-ml/p/693235"
         },
         {
+          "name": "Toblerone 含餡牛奶巧克力分享包 Lotus 蓮花牌脆餅口味 495克",
+          "sub": "約 6.2 折 · 現省 $200",
+          "price": "特價 $329",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h69/483940908662814.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Toblerone-Lotus-Biscoff-Pralines-495-g/p/2066426"
+        },
+        {
           "name": "AHC 瞬效保濕B5玻尿酸精華液組 30毫升 X 2入",
           "sub": "約 7.8 折 · 現省 $170",
           "price": "特價 $619",
@@ -184,24 +191,17 @@
           "price": "特價 $585",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h8b/h44/328848186376222.jpg",
           "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/UCC-Drip-Coffee-7-g-X-75-Count/p/398703"
-        },
-        {
-          "name": "麥提莎 麥芽脆心牛奶巧克力分享包 528公克",
-          "sub": "約 8 折 · 現省 $100",
-          "price": "特價 $399",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/h69/hf4/263832344920094.jpg",
-          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/MALTESERS-Milk-Chocolate-Bag-528-g/p/137722"
         }
       ],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 97
     },
     {
-      "id": "dp_20261228_9",
+      "id": "dp_20261229_9",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -394,7 +394,7 @@
       "score": 96
     },
     {
-      "id": "dp_20261228_23",
+      "id": "dp_20261229_23",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -463,18 +463,18 @@
           "url": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Tescom-Negative-Ion-Hair-Dryer-TD570TW/p/152520"
         },
         {
-          "name": "TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K",
-          "sub": "約 8 折 · 現省 $5,000",
-          "price": "特價 $19,989",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/h15/ha2/438072177033246.jpg",
-          "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537"
-        },
-        {
           "name": "Hisense 50吋 4K HSR 120 Hi-QLED 量子點杜比影音雙認證 AI 語音 VIDAA 智慧連網影遊顯示器 50Q6",
           "sub": "約 8 折 · 現省 $3,200",
           "price": "特價 $12,799",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h6c/hb6/504582377996318.jpg",
           "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/50-59-TVs/Hisense-50-inch-4K-HSR-120-Hi-QLED-with-Dolby-Vision-Dolby-Atmos-AI-Voice-VIDAA-Smart-Connect-Monitor-50Q6S/p/163476"
+        },
+        {
+          "name": "TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K",
+          "sub": "約 8 折 · 現省 $5,000",
+          "price": "特價 $19,989",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h15/ha2/438072177033246.jpg",
+          "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537"
         },
         {
           "name": "去味大師 冰箱消臭劑 150公克 X 8入",
@@ -488,18 +488,18 @@
           "sub": "約 8 折 · 現省 $1,090",
           "price": "特價 $4,339",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h68/h79/523257658114078.jpg",
-          "url": "https://www.costco.com.tw/Automotive/p/163031"
+          "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/ALC-I11-CarPlay-AI-Box/p/163031"
         }
       ],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 95
     },
     {
-      "id": "dp_20261228_7",
+      "id": "dp_20261229_7",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -692,7 +692,7 @@
       "score": 94
     },
     {
-      "id": "dp_20261228_24",
+      "id": "dp_20261229_24",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -752,6 +752,13 @@
           "price": "特價 $1,069",
           "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/hba/241738463772702.jpg",
           "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Centrum-Probiotics-Powder-Regular-90-Pack/p/145212"
+        },
+        {
+          "name": "Toblerone 含餡牛奶巧克力分享包 Lotus 蓮花牌脆餅口味 495克",
+          "sub": "約 6.2 折 · 現省 $200",
+          "price": "特價 $329",
+          "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h69/483940908662814.jpg",
+          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Toblerone-Lotus-Biscoff-Pralines-495-g/p/2066426"
         },
         {
           "name": "星巴克 佛羅娜綜合咖啡豆 1.13公斤",
@@ -817,13 +824,6 @@
           "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Nescafe-Excella-Black-Coffee-No-Sugar-900-ml-X-12-Count/p/161342"
         },
         {
-          "name": "Toblerone 含餡牛奶巧克力分享包 Lotus 蓮花牌脆餅口味 495克",
-          "sub": "約 8.1 折 · 現省 $100",
-          "price": "特價 $429",
-          "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h69/483940908662814.jpg",
-          "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Toblerone-Lotus-Biscoff-Pralines-495-g/p/2066426"
-        },
-        {
           "name": "翠果子 綜合米果 600公克 X 150箱",
           "sub": "約 7.9 折 · 現省 $8,400",
           "price": "特價 $31,599",
@@ -881,14 +881,14 @@
         }
       ],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 94
     },
     {
-      "id": "dp_20261228_0",
+      "id": "dp_20261229_0",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -999,7 +999,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261228_1",
+      "id": "dp_20261229_1",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1080,7 +1080,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261228_2",
+      "id": "dp_20261229_2",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1154,7 +1154,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261228_3",
+      "id": "dp_20261229_3",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1257,7 +1257,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261228_4",
+      "id": "dp_20261229_4",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -1339,7 +1339,7 @@
       "score": 93
     },
     {
-      "id": "dp_20261228_32",
+      "id": "dp_20261229_32",
       "brand": "漢堡王",
       "domains": [
         "burgerking.com.tw"
@@ -1356,14 +1356,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.burgerking.com.tw/coupon",
       "source": "漢堡王官網",
       "score": 93
     },
     {
-      "id": "dp_20261228_14",
+      "id": "dp_20261229_14",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1387,7 +1387,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261228_15",
+      "id": "dp_20261229_15",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1411,7 +1411,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261228_16",
+      "id": "dp_20261229_16",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1435,7 +1435,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261228_17",
+      "id": "dp_20261229_17",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1459,7 +1459,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261228_18",
+      "id": "dp_20261229_18",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1483,7 +1483,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261228_19",
+      "id": "dp_20261229_19",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1507,7 +1507,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261228_20",
+      "id": "dp_20261229_20",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1531,7 +1531,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261228_21",
+      "id": "dp_20261229_21",
       "brand": "7-ELEVEN",
       "domains": [
         "7-11.com.tw"
@@ -1555,7 +1555,7 @@
       "score": 91
     },
     {
-      "id": "dp_20261228_26",
+      "id": "dp_20261229_26",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1572,14 +1572,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-Espresso-Coffee-Machine-EP2331/p/146253",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261228_27",
+      "id": "dp_20261229_27",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1596,14 +1596,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Overall-Capacity-350-500-L/SHARP-457-L-5-Door-J-Tech-Inverter-Refrigerator-SJ-MW45CT-S/p/161802",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261228_28",
+      "id": "dp_20261229_28",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1620,14 +1620,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Electrolux-12-L-Ultimate-Home-500-Air-Purifying-Dehumidifier-ED1251DD/p/154926",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261228_29",
+      "id": "dp_20261229_29",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1644,14 +1644,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Sony-31-Channel-BRAVIA-Theatre-Bar-5-Soundbar-with-Wireless-Subwoofer-HT-B500/p/162420",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261228_30",
+      "id": "dp_20261229_30",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1668,14 +1668,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Philips-Airfryer-NA341/p/153312",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261228_31",
+      "id": "dp_20261229_31",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1692,14 +1692,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/TETSU-Nitriding-Iron-Wok-30-cm/p/136446",
       "source": "好市多官網",
       "score": 91
     },
     {
-      "id": "dp_20261228_25",
+      "id": "dp_20261229_25",
       "brand": "好市多",
       "domains": [
         "costco.com.tw"
@@ -1888,14 +1888,14 @@
         }
       ],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.costco.com.tw/c/hot-buys",
       "source": "好市多官網",
       "score": 90
     },
     {
-      "id": "dp_20261228_33",
+      "id": "dp_20261229_74",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -1919,7 +1919,7 @@
       "score": 90
     },
     {
-      "id": "dp_20261228_34",
+      "id": "dp_20261229_75",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -1943,7 +1943,7 @@
       "score": 90
     },
     {
-      "id": "dp_20261228_35",
+      "id": "dp_20261229_76",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -1967,7 +1967,7 @@
       "score": 90
     },
     {
-      "id": "dp_20261228_37",
+      "id": "dp_20261229_77",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -1991,7 +1991,7 @@
       "score": 90
     },
     {
-      "id": "dp_20261228_38",
+      "id": "dp_20261229_78",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -2015,7 +2015,7 @@
       "score": 90
     },
     {
-      "id": "dp_20261228_39",
+      "id": "dp_20261229_79",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -2039,7 +2039,7 @@
       "score": 90
     },
     {
-      "id": "dp_20261228_40",
+      "id": "dp_20261229_80",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -2063,7 +2063,7 @@
       "score": 90
     },
     {
-      "id": "dp_20261228_41",
+      "id": "dp_20261229_33",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2080,14 +2080,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.facebook.com/share/p/1AMKmpXCSs/",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261228_42",
+      "id": "dp_20261229_34",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2104,14 +2104,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.facebook.com/share/p/1eAv5Sxayo/",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261228_43",
+      "id": "dp_20261229_35",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2128,14 +2128,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.facebook.com/share/p/19ogUpUHxs/",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261228_44",
+      "id": "dp_20261229_36",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2152,14 +2152,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.sushiro.com.tw/Menu?name=%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261228_45",
+      "id": "dp_20261229_37",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2176,14 +2176,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.sushiro.com.tw/Menu?name=%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261228_46",
+      "id": "dp_20261229_38",
       "brand": "壽司郎",
       "domains": [
         "sushiro.com.tw"
@@ -2200,14 +2200,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.facebook.com/share/p/18xmkoYWxs/",
       "source": "壽司郎官網",
       "score": 89
     },
     {
-      "id": "dp_20261228_5",
+      "id": "dp_20261229_5",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2330,7 +2330,7 @@
       "score": 88
     },
     {
-      "id": "dp_20261228_6",
+      "id": "dp_20261229_6",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2523,7 +2523,7 @@
       "score": 88
     },
     {
-      "id": "dp_20261228_8",
+      "id": "dp_20261229_8",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2716,7 +2716,7 @@
       "score": 88
     },
     {
-      "id": "dp_20261228_10",
+      "id": "dp_20261229_10",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -2725,22 +2725,22 @@
       "badge": "天天省更多",
       "tone": "gold",
       "title": "全聯當期DM｜天天省更多",
-      "summary": "檔期 2026-12-28～當期，內含全聯官方 DM 商品圖與特價明細，點開即可直接瀏覽比價。",
-      "detailText": "全聯福利中心《天天省更多》官方線上 DM 精選商品一覽（檔期 2026-12-28 ～ ，實際價格與庫存以門市現場為準）：",
+      "summary": "檔期 2026-12-29～當期，內含全聯官方 DM 商品圖與特價明細，點開即可直接瀏覽比價。",
+      "detailText": "全聯福利中心《天天省更多》官方線上 DM 精選商品一覽（檔期 2026-12-29 ～ ，實際價格與庫存以門市現場為準）：",
       "coverImage": "https://www.pxmart.com.tw/Api/Images/uploads/1301x488_EDLP_02_6deb015600.webp",
       "images": [
         "https://www.pxmart.com.tw/Api/Images/uploads/1301x488_EDLP_02_6deb015600.webp"
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.pxmart.com.tw/campaign/life-will/best-buy/%E5%A4%A9%E5%A4%A9%E7%9C%81%E6%9B%B4%E5%A4%9A",
       "source": "全聯官方DM",
       "score": 88
     },
     {
-      "id": "dp_20261228_47",
+      "id": "dp_20261229_39",
       "brand": "石二鍋",
       "domains": [
         "12hotpot.com.tw"
@@ -2758,14 +2758,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.12hotpot.com.tw/news.php?url_name=pokemon",
       "source": "石二鍋官網",
       "score": 88
     },
     {
-      "id": "dp_20261228_49",
+      "id": "dp_20261229_44",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2782,14 +2782,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/misc/razer-cs23set-261228/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_50",
+      "id": "dp_20261229_45",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2806,14 +2806,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/monitor/msi-qd-oled/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_51",
+      "id": "dp_20261229_46",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2830,14 +2830,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/laptop/genuine-15v-20261225ad/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_52",
+      "id": "dp_20261229_47",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2854,14 +2854,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/misc/razer-viperv4profaker-261225/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_53",
+      "id": "dp_20261229_48",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2878,14 +2878,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/branpc/genuine-nuc15ai-minig-mk250/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_54",
+      "id": "dp_20261229_49",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2902,14 +2902,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/branpc/msi-infinite-s3-white/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_55",
+      "id": "dp_20261229_50",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2926,14 +2926,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/misc/sony-dualsense-xmas/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_56",
+      "id": "dp_20261229_51",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2950,14 +2950,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/misc/logitech-sanrio-261223/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_57",
+      "id": "dp_20261229_52",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2974,14 +2974,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/monitor/acer-monitor-2/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_58",
+      "id": "dp_20261229_53",
       "brand": "原價屋 Coolpc",
       "domains": [
         "coolpc.com.tw"
@@ -2998,14 +2998,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.coolpc.com.tw/tw/shop/monitor/aoc-q27g40zdf-gh210/",
       "source": "原價屋官網",
       "score": 86
     },
     {
-      "id": "dp_20261228_11",
+      "id": "dp_20261229_11",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -3029,7 +3029,7 @@
       "score": 84
     },
     {
-      "id": "dp_20261228_12",
+      "id": "dp_20261229_12",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -3053,7 +3053,7 @@
       "score": 84
     },
     {
-      "id": "dp_20261228_13",
+      "id": "dp_20261229_13",
       "brand": "全聯福利中心",
       "domains": [
         "pxmart.com.tw"
@@ -3077,7 +3077,7 @@
       "score": 84
     },
     {
-      "id": "dp_20261228_48",
+      "id": "dp_20261229_40",
       "brand": "星巴克",
       "domains": [
         "starbucks.com.tw"
@@ -3101,7 +3101,55 @@
       "score": 83
     },
     {
-      "id": "dp_20261228_36",
+      "id": "dp_20261229_41",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "星巴克活動",
+      "tone": "gold",
+      "title": "星巴克｜OPENPOINT 指定春節禮盒享OPENPOINT點數10倍回饋",
+      "summary": "OPENPOINT 指定春節禮盒享OPENPOINT點數10倍回饋 2026/12/30(三)-2027/1/6(三)",
+      "detailText": "OPENPOINT 指定春節禮盒享OPENPOINT點數10倍回饋 2026/12/30(三)-2027/1/6(三)",
+      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026122414131424_19.jpg",
+      "images": [
+        "https://www.starbucks.com.tw/objects/images/storeevent/2026122414131424_19.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06",
+      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5513",
+      "source": "星巴克官網",
+      "score": 83
+    },
+    {
+      "id": "dp_20261229_43",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "星巴克活動",
+      "tone": "gold",
+      "title": "星巴克｜冬日下午茶套餐",
+      "summary": "冬日下午茶套餐 2026/12/29(二) -2027/1/24(日) 每日13:00 - 18:00",
+      "detailText": "冬日下午茶套餐 2026/12/29(二) -2027/1/24(日) 每日13:00 - 18:00",
+      "coverImage": "https://www.starbucks.com.tw/objects/images/storeevent/2026122417302869_90.jpg",
+      "images": [
+        "https://www.starbucks.com.tw/objects/images/storeevent/2026122417302869_90.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-24",
+      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5573",
+      "source": "星巴克官網",
+      "score": 83
+    },
+    {
+      "id": "dp_20261229_81",
       "brand": "必勝客",
       "domains": [
         "pizzahut.com.tw"
@@ -3125,79 +3173,7 @@
       "score": 82
     },
     {
-      "id": "dp_20261228_59",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-28",
-      "endDate": "",
-      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261228_60",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜隨時預約取 · 隨買跨店取",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-28",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261228_61",
-      "brand": "全家 FamilyMart",
-      "domains": [
-        "family.com.tw"
-      ],
-      "category": "超商",
-      "badge": "全家活動",
-      "tone": "blue",
-      "title": "全家｜鮮食娃仔 · 全家一日五食，全家鮮食造型娃仔新登場！",
-      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
-      "detailText": "",
-      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg",
-      "images": [
-        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg"
-      ],
-      "items": [],
-      "codes": [],
-      "startDate": "2026-12-28",
-      "endDate": "",
-      "url": "https://nevent.family.com.tw/the5MealLifeTOY/",
-      "source": "全家官網",
-      "score": 78
-    },
-    {
-      "id": "dp_20261228_62",
+      "id": "dp_20261229_54",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3214,14 +3190,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://pse.is/smart20261225",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261228_63",
+      "id": "dp_20261229_55",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3238,14 +3214,62 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://nevent.family.com.tw/2027luckybag/",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261228_64",
+      "id": "dp_20261229_56",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜隨時預約取 · 隨買跨店取",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/7_1209_%E9%9A%A8%E6%99%82%E9%A0%90%E7%B4%84%E5%8F%96.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-29",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/261209_Preorderevent/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261229_57",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜1123 · 金羊滿席 · 金羊滿席 年菜預購",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/1123_%E9%87%91%E7%BE%8A%E6%BB%BF%E5%B8%AD.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-29",
+      "endDate": "",
+      "url": "https://pasfwd.family.com.tw/edm-product-list.htm",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261229_58",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3262,14 +3286,38 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://nevent.family.com.tw/2027newyeargift/",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261228_65",
+      "id": "dp_20261229_59",
+      "brand": "全家 FamilyMart",
+      "domains": [
+        "family.com.tw"
+      ],
+      "category": "超商",
+      "badge": "全家活動",
+      "tone": "blue",
+      "title": "全家｜鮮食娃仔 · 全家一日五食，全家鮮食造型娃仔新登場！",
+      "summary": "全家便利商店官方當期重點行銷／兌點活動，點開可直接檢視官方海報圖與前往活動頁。",
+      "detailText": "",
+      "coverImage": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg",
+      "images": [
+        "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/4_1223_%E9%AE%AE%E9%A3%9F%E5%A8%83%E4%BB%94.jpg"
+      ],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-29",
+      "endDate": "",
+      "url": "https://nevent.family.com.tw/the5MealLifeTOY/",
+      "source": "全家官網",
+      "score": 78
+    },
+    {
+      "id": "dp_20261229_60",
       "brand": "全家 FamilyMart",
       "domains": [
         "family.com.tw"
@@ -3286,14 +3334,14 @@
       ],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://nevent.family.com.tw/2026hotpot",
       "source": "全家官網",
       "score": 78
     },
     {
-      "id": "dp_20261228_77",
+      "id": "dp_20261229_82",
       "brand": "肯德基",
       "domains": [
         "kfc.com.tw"
@@ -3347,7 +3395,7 @@
       "score": 94
     },
     {
-      "id": "dp_20261228_66",
+      "id": "dp_20261229_61",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
@@ -3362,14 +3410,14 @@
       "images": [],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://www.instagram.com/lopia_taiwan_official/",
       "source": "LOPIA 台灣官方 IG",
       "score": 92
     },
     {
-      "id": "dp_20261228_78",
+      "id": "dp_20261229_83",
       "brand": "麥當勞",
       "domains": [
         "mcdonalds.com"
@@ -3415,7 +3463,29 @@
       "score": 90
     },
     {
-      "id": "dp_20261228_67",
+      "id": "dp_20261229_42",
+      "brand": "星巴克",
+      "domains": [
+        "starbucks.com.tw"
+      ],
+      "category": "餐飲咖啡",
+      "badge": "星巴克活動",
+      "tone": "gold",
+      "title": "星巴克｜星巴克珍食計畫｜晚間7點後指定糕點七折，為環境永續一起努力 2023年1月1日起，每日19:00過後",
+      "summary": "星巴克珍食計畫｜晚間7點後指定糕點七折，為環境永續一起努力 2023年1月1日起，每日19:00過後",
+      "detailText": "星巴克珍食計畫｜晚間7點後指定糕點七折，為環境永續一起努力 2023年1月1日起，每日19:00過後",
+      "coverImage": "",
+      "images": [],
+      "items": [],
+      "codes": [],
+      "startDate": "2026-12-29",
+      "endDate": "",
+      "url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=2313",
+      "source": "星巴克官網",
+      "score": 83
+    },
+    {
+      "id": "dp_20261229_62",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
@@ -3430,14 +3500,14 @@
       "images": [],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mU3hQdVBQRFFlZDhPVzFPejhuWTRkLVZFQVF2OVVXbGJNR0htR2ZraG1DWjNWNnVIazVoSUV5djdqMEIwclFpZVVOXzlEQQ?oc=5",
       "source": "LOPIA 台灣快訊",
       "score": 82
     },
     {
-      "id": "dp_20261228_68",
+      "id": "dp_20261229_63",
       "brand": "LOPIA",
       "domains": [
         "instagram.com"
@@ -3452,9 +3522,9 @@
       "images": [],
       "items": [],
       "codes": [],
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQUtkN0p1NFRvTFdZT214endOdUd6SzFnVkxEWmM0RC02SlBMTFZVLUx5WFItZ1dyNHBxX1JBREhYN3lKYjFwMElVMko3OEE1S3RNdGVJN0lvTmNRdXRZ0gFkQVVfeXFMUGN0MjlLZlZlMTZBbEFsZlZOUGNTUnRFNmJ6LWVHZkxDM3ZENFE2eFptNGpqRGZLNHdycGZ1UFlsdGVJM1BXUmhXU0FSYnJuaVFhTVpzR2hYZVd4V1g5WmkyVlVyRg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EdF9UNzRVamczcERQNXVKNTZWY1N2LXBrcmlWeG50NkxWOEJnQ2I3Skx3MnFra2Z0ZTd4YWpGdTdQMGg5aXZHUy1PZHlielFxM1FyWTdVRzU?oc=5",
       "source": "LOPIA 台灣快訊",
       "score": 82
     }
